@@ -10,7 +10,6 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.content.pm.ServiceInfo
-import android.os.Build
 import android.os.Handler
 import android.os.IBinder
 import android.os.Looper
@@ -44,7 +43,12 @@ class LocationKeepAlive : Service() {
 
     override fun onBind(intent: Intent?): IBinder? = null
 
+    /** For the log: whether positions still reach myCar, and when the phone locks (see [LocationWatch]). */
+    private var watch: LocationWatch? = null
+
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        // Already running: a start again from myCar's screen (see [retry]), so Android grants what it lends.
+        val renewing = state == State.ON
         val manager = getSystemService(NotificationManager::class.java)
         manager.createNotificationChannel(
             NotificationChannel(CHANNEL, Words.get(R.string.car_host_location_channel), NotificationManager.IMPORTANCE_LOW),
@@ -60,7 +64,8 @@ class LocationKeepAlive : Service() {
         runCatching {
             startForeground(NOTIFICATION_ID, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION)
         }.onSuccess {
-            MyCarLog.i("location keep-alive: running (${phoneState(this)})")
+            MyCarLog.i("location keep-alive: ${if (renewing) "started again" else "running"} (${phoneState(this)})")
+            if (watch == null) watch = LocationWatch(this).also { it.start() }
             settle(State.ON)
             // Every hold went while it was starting: stop now, as it may only once in the foreground.
             main.post {
@@ -70,6 +75,11 @@ class LocationKeepAlive : Service() {
                 }
             }
         }.onFailure {
+            if (renewing) {
+                // The service from before is still in the foreground: a refused renewal doesn't stop it.
+                MyCarLog.w("location keep-alive: could not start it again, it keeps running as it was (${phoneState(this)}) - ${it.message}")
+                return START_NOT_STICKY
+            }
             MyCarLog.w("location keep-alive: could not start the foreground service (${phoneState(this)}) - ${it.message}")
             refused(NoPosition.LOCKED)
             settle(State.FAILED)
@@ -79,6 +89,8 @@ class LocationKeepAlive : Service() {
     }
 
     override fun onDestroy() {
+        watch?.stop()
+        watch = null
         if (state == State.ON) state = State.OFF
         super.onDestroy()
     }
@@ -284,9 +296,9 @@ class LocationKeepAlive : Service() {
          * Tries again after a refusal, while something holds the service: myCar on screen, or its
          * accessibility service just switched on, makes Android let it start.
          *
-         * On Android 12 and 13 a start from the background isn't refused: the service runs, with no
-         * location to lend, and nothing shows it. Started once more from here, Android gives the
-         * running service what it lends for the rest of the drive.
+         * A start from the background may not be refused but run with no location to lend, and nothing
+         * shows it: on Android 12 and 13, and seen on Android 16 too. Started once more from here, Android
+         * gives the running service what it lends for the rest of the drive.
          */
         fun retry(context: Context, why: String = "myCar is on screen") {
             main.post {
@@ -303,8 +315,12 @@ class LocationKeepAlive : Service() {
                             begin(app)
                         }
                     }
-                } else if (holders > 0 && state == State.ON && Build.VERSION.SDK_INT < Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+                } else if (holders > 0 && state == State.ON) {
+                    // Also from Android 14: a start from the background may run with nothing to lend instead
+                    // of being refused (Ford Transit, Galaxy S24 Ultra, Android 16: car maps lost the position
+                    // as the phone locked, with the service "running"). Started again from here, it lends.
                     val app = context.applicationContext
+                    MyCarLog.i("location keep-alive: $why, starting it again so it has the position to lend")
                     runCatching { app.startForegroundService(Intent(app, LocationKeepAlive::class.java)) }
                         .onFailure { MyCarLog.w("location keep-alive: $why, but couldn't start it again - ${it.message}") }
                 }
@@ -316,14 +332,13 @@ class LocationKeepAlive : Service() {
          * and the phone locked. That screen isn't created again, so Android gave this service no 10 s:
          * the start was refused and the map had no position until myCar was opened. A screen of its
          * own, [LocationStartActivity] (nothing shown, gone at once), is created for it, and with it
-         * the service starts ([retry]). Only with a car map and the permission, the service not
-         * running yet (on Android 12 and 13 always: there a start from the background runs with
-         * nothing to lend), and the phone locked or its screen off: unlocked and on, myCar's screen
+         * the service starts, or starts again if it runs already ([retry]: a start from the background
+         * may run with nothing to lend). Only with a car map and the permission, and the phone locked
+         * or its screen off: unlocked and on, myCar's screen
          * comes to the front and does it itself (onResume).
          */
         fun screenForArrival(context: Context, evenIfLit: Boolean = false) {
             val app = context.applicationContext
-            if (state == State.ON && Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) return
             val locked = runCatching { app.getSystemService(KeyguardManager::class.java)?.isKeyguardLocked }.getOrNull() == true
             // Screen off and not locked yet (the lock waits a while after the screen goes off): myCar's
             // screen brought to the front doesn't resume either.
