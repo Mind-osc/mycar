@@ -107,6 +107,12 @@
     <string name="car_settings_screen_fit">Screen fit</string>
     <string name="car_settings_fit_top">Top</string>
     <string name="car_settings_fit_bottom">Bottom</string>
+    <string name="car_settings_fit_left">Left</string>
+    <string name="car_settings_fit_right">Right</string>
+    <string name="car_settings_crop_title">Where the car cuts the picture</string>
+    <string name="car_settings_crop_center">Both sides evenly</string>
+    <string name="car_settings_crop_end">Right and bottom only</string>
+    <string name="car_settings_crop_none">Nowhere: it shows all of it</string>
     <!-- %1$d: the height myCar draws in, in pixels; %2$d: the screen's whole height -->
     <string name="car_settings_usable_height">Usable height %1$dpx of %2$d</string>
     <!-- %1$d: a number of pixels -->

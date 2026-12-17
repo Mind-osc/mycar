@@ -46,7 +46,7 @@ internal object MyCarLinks {
     /** myCar's Bitcoin address (native SegWit). */
     const val BITCOIN = "bc1qu8q2sc5kuccjj3zpzzfpj85xn7szp73nae9xlx"
     const val MATRIX = "https://matrix.to/#/!mf0_mgBd5KqKpc9FfX_wHp1jFCcwAtPrndIn_oGIyMk?via=matrix.org"
-    const val SOURCE = "https://github.com/sirionero/mycar"
+    const val SOURCE = "https://github.com/Mind-osc/mycar"
     const val LICENSE = "$SOURCE/blob/main/LICENSE"
     /** Gearslip, the project myCar is a modified version of. */
     const val UPSTREAM = "https://github.com/twinksoftware/gearslip"

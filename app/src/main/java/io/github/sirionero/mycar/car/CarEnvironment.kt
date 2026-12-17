@@ -58,9 +58,37 @@ object CarEnvironment {
         insetsFlow.value = insets
     }
 
-    fun setVehicle(name: String, insets: io.github.sirionero.mycar.Insets) {
+    fun setVehicle(
+        name: String,
+        insets: io.github.sirionero.mycar.Insets,
+        cropX: io.github.sirionero.mycar.Crop = io.github.sirionero.mycar.Crop.CENTER,
+        cropY: io.github.sirionero.mycar.Crop = io.github.sirionero.mycar.Crop.CENTER,
+    ) {
         vehicleFlow.value = name
         insetsFlow.value = insets
+        cropFlow.value = cropX to cropY
+    }
+
+    /** The car's announced margins of the frame being sent (width, height), for fitting its screen. */
+    data class Margins(val width: Int, val height: Int)
+
+    private val marginsFlow = MutableStateFlow(Margins(0, 0))
+    val margins: StateFlow<Margins> = marginsFlow
+
+    fun setMargins(width: Int, height: Int) {
+        marginsFlow.value = Margins(width, height)
+    }
+
+    private val cropFlow = MutableStateFlow(io.github.sirionero.mycar.Crop.CENTER to io.github.sirionero.mycar.Crop.CENTER)
+
+    /** Where the car crops its width and height margins (see Crop): read for every tap. */
+    val crop: StateFlow<Pair<io.github.sirionero.mycar.Crop, io.github.sirionero.mycar.Crop>> = cropFlow
+
+    /** Live from the phone's Screen fit; the UI's insets follow the new crop of the car's margins. */
+    fun setCrop(x: io.github.sirionero.mycar.Crop, y: io.github.sirionero.mycar.Crop) {
+        cropFlow.value = x to y
+        val m = marginsFlow.value
+        insetsFlow.value = io.github.sirionero.mycar.Crop.insets(m.width, m.height, x, y)
     }
 
     @Volatile private var sensorNight: Boolean? = null

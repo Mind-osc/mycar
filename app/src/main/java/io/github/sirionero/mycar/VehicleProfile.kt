@@ -29,6 +29,9 @@ data class VehicleProfile(
     val resolution: String?,
     /** Null when the file gives none: the car's own margins apply. All 0 means no margins at all. */
     val insets: Insets?,
+    /** Where the car crops its width and height margins off the frame (see [Crop]). */
+    val cropX: Crop = Crop.CENTER,
+    val cropY: Crop = Crop.CENTER,
 )
 
 object VehicleProfiles {
@@ -49,13 +52,59 @@ object VehicleProfiles {
         }
     """.trimIndent()
 
+    /**
+     * Cars myCar knows without a file, after the file's own profiles so an edited one wins. The
+     * 2024 Ford Transit's SYNC 4.0 cuts its whole width margin off the right (see [Crop]).
+     */
+    val BUILT_IN = listOf(
+        VehicleProfile(
+            name = "Ford SYNC 4.0",
+            match = mapOf("headUnitMake" to "Ford", "headUnitModel" to "SYNC 4.0"),
+            resolution = null,
+            insets = null,
+            cropX = Crop.END,
+        ),
+    )
+
     /** Reads the file, writing the default one first if there is none so there is something to edit. */
     fun load(context: Context): List<VehicleProfile> {
-        val file = context.getExternalFilesDir(null)?.let { File(it, FILE) } ?: return emptyList()
+        val file = context.getExternalFilesDir(null)?.let { File(it, FILE) } ?: return BUILT_IN
         if (!file.isFile) runCatching { file.writeText(DEFAULT_JSON) }
         return runCatching { parse(file.readText()) }
             .onFailure { MyCarLog.e("could not read $FILE - ignoring vehicle profiles", it) }
-            .getOrDefault(emptyList())
+            .getOrDefault(emptyList()) + BUILT_IN
+    }
+
+    /**
+     * Writes [insets] and the crop into the profile called [name], adding it with [match] when the
+     * file has none by that name (a built-in profile, or a car no profile matched).
+     */
+    fun saveFit(context: Context, name: String, insets: Insets, cropX: Crop, cropY: Crop, match: Map<String, String>): Boolean {
+        val file = context.getExternalFilesDir(null)?.let { File(it, FILE) } ?: return false
+        return runCatching {
+            if (!file.isFile) file.writeText(DEFAULT_JSON)
+            val root = JSONObject(file.readText())
+            val vehicles = root.optJSONArray("vehicles") ?: JSONArray().also { root.put("vehicles", it) }
+            var entry: JSONObject? = null
+            for (i in 0 until vehicles.length()) {
+                val v = vehicles.getJSONObject(i)
+                if (v.optString("name") == name) entry = v
+            }
+            if (entry == null) {
+                if (match.isEmpty()) return@runCatching false
+                entry = JSONObject().put("name", name).put("match", JSONObject(match))
+                vehicles.put(entry)
+            }
+            entry.put(
+                "insets",
+                JSONObject()
+                    .put("top", insets.top).put("bottom", insets.bottom)
+                    .put("left", insets.left).put("right", insets.right),
+            )
+            entry.put("crop", JSONObject().put("x", cropX.key).put("y", cropY.key))
+            file.writeText(root.toString(2))
+            true
+        }.onFailure { MyCarLog.e("could not save the screen fit to $FILE", it) }.getOrDefault(false)
     }
 
     /** Writes [insets] into the profile called [name] in the file, leaving everything else as it was. */
@@ -94,6 +143,8 @@ object VehicleProfiles {
                 match = match,
                 resolution = v.optString("resolution").ifEmpty { null },
                 insets = ins?.let { Insets(it.optInt("top"), it.optInt("bottom"), it.optInt("left"), it.optInt("right")) },
+                cropX = Crop.of(v.optJSONObject("crop")?.optString("x")),
+                cropY = Crop.of(v.optJSONObject("crop")?.optString("y")),
             )
         }
     }

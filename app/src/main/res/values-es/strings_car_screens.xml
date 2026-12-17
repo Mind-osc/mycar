@@ -70,6 +70,12 @@
     <string name="car_settings_screen_fit">Ajuste de pantalla</string>
     <string name="car_settings_fit_top">Arriba</string>
     <string name="car_settings_fit_bottom">Abajo</string>
+    <string name="car_settings_fit_left">Izquierda</string>
+    <string name="car_settings_fit_right">Derecha</string>
+    <string name="car_settings_crop_title">Dónde recorta el coche la imagen</string>
+    <string name="car_settings_crop_center">Igual por ambos lados</string>
+    <string name="car_settings_crop_end">Solo a la derecha y abajo</string>
+    <string name="car_settings_crop_none">En ningún sitio: la muestra entera</string>
     <string name="car_settings_usable_height">Altura útil %1$dpx de %2$d</string>
     <string name="car_settings_pixels">%1$dpx</string>
     <string name="car_settings_saved_to">Guardado en %1$s</string>

@@ -610,7 +610,15 @@ class MyCarRunner(
         } else {
             log.i("no vehicle profile matched - default display settings (add one to vehicles.json)")
         }
-        CarEnvironment.setVehicle(profile?.name ?: "Unknown vehicle", profile?.insets ?: Insets.NONE)
+        CarEnvironment.setVehicle(
+            profile?.name ?: "Unknown vehicle",
+            profile?.insets ?: Insets.NONE,
+            profile?.cropX ?: Crop.CENTER,
+            profile?.cropY ?: Crop.CENTER,
+        )
+        if (profile != null && (profile.cropX != Crop.CENTER || profile.cropY != Crop.CENTER)) {
+            log.i("the car crops its margins: x=${profile.cropX.key} y=${profile.cropY.key}")
+        }
         SessionStatus.connecting(R.string.connection_stage_picture)
 
         startVideoChannel(body)
@@ -1035,7 +1043,12 @@ class MyCarRunner(
                 // y=6, which is inside the cropped band, and the Uconnect's never passed 351 on a
                 // 480-high frame with a 130 margin. Without this every tap landed 120 px too high
                 // and the VW couldn't press past its first screen.
-                val shift = config?.marginInsets() ?: Insets.NONE
+                // Where the car crops (see Crop): the 2024 Ford Transit cuts its whole width margin off
+                // the right, so its taps start at the frame's own left edge and need no shift there.
+                val (cropX, cropY) = CarEnvironment.crop.value
+                val shift = config?.let {
+                    Insets(left = cropX.start(it.widthMargin), top = cropY.start(it.heightMargin))
+                } ?: Insets.NONE
                 val points = pointers.mapIndexedNotNull { index, pointer ->
                     val fields = Wire.fields(pointer)
                     val rawX = Wire.varint(fields, 1)?.toInt() ?: return@mapIndexedNotNull null
@@ -1229,8 +1242,10 @@ class MyCarRunner(
         }
         // The car crops its margins off the frame, so keep the UI out of them unless a vehicle
         // profile has its own tuned insets (all 0 too: the profile says the car shows the whole frame).
+        CarEnvironment.setMargins(config.widthMargin, config.heightMargin)
         if (vehicleProfile?.insets == null) {
-            val insets = config.marginInsets()
+            val (cropX, cropY) = CarEnvironment.crop.value
+            val insets = Crop.insets(config.widthMargin, config.heightMargin, cropX, cropY)
             CarEnvironment.setInsets(insets)
             if (insets != Insets.NONE) log.i("keeping the UI clear of the car's margins: $insets")
         }

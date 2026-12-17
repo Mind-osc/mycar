@@ -506,7 +506,9 @@ private fun ScreenFit(vehicle: String) {
         )
         GsButton(
             onClick = {
-                val ok = io.github.sirionero.mycar.VehicleProfiles.saveInsets(context, vehicle, insets)
+                val (cropX, cropY) = CarEnvironment.crop.value
+                val match = io.github.sirionero.mycar.VehicleProfiles.BUILT_IN.firstOrNull { it.name == vehicle }?.match.orEmpty()
+                val ok = io.github.sirionero.mycar.VehicleProfiles.saveFit(context, vehicle, insets, cropX, cropY, match)
                 saved = if (ok) savedText else notSavedText
             },
             enabled = known,

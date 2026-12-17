@@ -1,0 +1,83 @@
+name: Build and release
+
+# Every push to main builds the release APK, runs the unit tests and the translations check, and
+# publishes it as the release v<versionName> with the file myCar.apk, so the newest one is always at
+# https://github.com/Mind-osc/mycar/releases/latest/download/myCar.apk
+#
+# Signing: the repository's KEYSTORE_* secrets (Settings > Secrets and variables > Actions) when set,
+# so every build installs over the last. Without them a one-off key signs the build: it installs, but
+# the next build only installs after uninstalling this one.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Signing key
+        id: key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_STORE_PASSWORD: ${{ secrets.KEYSTORE_STORE_PASSWORD }}
+          KEYSTORE_KEY_ALIAS: ${{ secrets.KEYSTORE_KEY_ALIAS }}
+          KEYSTORE_KEY_PASSWORD: ${{ secrets.KEYSTORE_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > mycar-release.jks
+            printf 'storeFile=mycar-release.jks\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' \
+              "$KEYSTORE_STORE_PASSWORD" "$KEYSTORE_KEY_ALIAS" "$KEYSTORE_KEY_PASSWORD" > keystore.properties
+            echo "note=Signed with the repository's key." >> "$GITHUB_OUTPUT"
+          else
+            pw=$(openssl rand -hex 16)
+            keytool -genkeypair -storetype PKCS12 -keystore oneoff.p12 -alias oneoff -keyalg RSA -keysize 2048 \
+              -validity 10000 -storepass "$pw" -keypass "$pw" -dname "CN=myCar fork one-off" >/dev/null
+            printf 'storeFile=oneoff.p12\nstorePassword=%s\nkeyAlias=oneoff\nkeyPassword=%s\n' "$pw" "$pw" > keystore.properties
+            echo "note=Signed with a one-off key: uninstall the previous build before installing this one." >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build and test
+        run: ./gradlew :app:assembleRelease :app:testDebugUnitTest --no-daemon --stacktrace
+
+      - name: Translations
+        run: python3 tools/check_strings.py
+
+      - name: Version
+        id: v
+        run: |
+          name=$(sed -n 's/.*?: "\(.*\)"$/\1/p' app/build.gradle.kts | head -1)
+          test -n "$name"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+          cp build/myCar-release.apk build/myCar.apk
+
+      - name: Publish
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.v.outputs.name }}
+          target_commitish: ${{ github.sha }}
+          name: myCar ${{ steps.v.outputs.name }}
+          body: |
+            myCar (fork of SirioNero/MyCar), built from ${{ github.sha }}.
+            ${{ steps.key.outputs.note }}
+            Download: https://github.com/Mind-osc/mycar/releases/latest/download/myCar.apk
+          files: build/myCar.apk
+          make_latest: true
+          prerelease: false

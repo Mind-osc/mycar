@@ -70,6 +70,12 @@
     <string name="car_settings_screen_fit">屏幕适配</string>
     <string name="car_settings_fit_top">顶部</string>
     <string name="car_settings_fit_bottom">底部</string>
+    <string name="car_settings_fit_left">左侧</string>
+    <string name="car_settings_fit_right">右侧</string>
+    <string name="car_settings_crop_title">车机在哪里裁切画面</string>
+    <string name="car_settings_crop_center">两侧平均</string>
+    <string name="car_settings_crop_end">仅右侧和底部</string>
+    <string name="car_settings_crop_none">不裁切：显示完整画面</string>
     <string name="car_settings_usable_height">可用高度 %1$dpx，共 %2$d</string>
     <string name="car_settings_pixels">%1$dpx</string>
     <string name="car_settings_saved_to">已保存到 %1$s</string>

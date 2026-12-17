@@ -46,8 +46,10 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import io.github.sirionero.mycar.AppSettings
+import io.github.sirionero.mycar.Crop
 import io.github.sirionero.mycar.Insets
 import io.github.sirionero.mycar.R
+import io.github.sirionero.mycar.SessionReport
 import io.github.sirionero.mycar.SessionStatus
 import io.github.sirionero.mycar.VehicleProfiles
 import io.github.sirionero.mycar.car.AppTheme
@@ -368,11 +370,16 @@ private fun CarScreenFitSection() {
     val vehicle by CarEnvironment.vehicle.collectAsState()
     val insets by CarEnvironment.insets.collectAsState()
     val frame by CarEnvironment.frame.collectAsState()
+    val crop by CarEnvironment.crop.collectAsState()
     val context = LocalContext.current.applicationContext
     var saved by remember { mutableStateOf<String?>(null) }
     val live = status.phase == SessionStatus.Phase.PROJECTING && vehicle.isNotEmpty()
+    // A car no profile matched gets one of its own, named after it, matched by its head unit.
+    val info = SessionReport.headUnitInfo
     val known = vehicle.isNotEmpty() && vehicle != UNKNOWN_VEHICLE
-    val savedText = stringResource(R.string.car_settings_saved_to, vehicle)
+    val saveName = if (known) vehicle else info?.let { listOf(it.carModel, it.carYear, it.headUnitModel).filter(String::isNotBlank).joinToString(" ") }.orEmpty()
+    val canSave = saveName.isNotBlank()
+    val savedText = stringResource(R.string.car_settings_saved_to, saveName)
     val notSavedText = stringResource(R.string.car_settings_save_failed)
     val dim = MaterialTheme.colorScheme.onSurfaceVariant
 
@@ -385,6 +392,19 @@ private fun CarScreenFitSection() {
         if (!live) {
             SettingsRow(stringResource(R.string.settings_car_fit_offline), titleColor = dim)
         } else {
+            CropPicker(crop.first) {
+                saved = null
+                CarEnvironment.setCrop(it, crop.second)
+            }
+            SettingsDivider()
+            FitStepper(stringResource(R.string.car_settings_fit_left), insets.left) {
+                change(insets.copy(left = (insets.left + it).coerceAtLeast(0)))
+            }
+            SettingsDivider()
+            FitStepper(stringResource(R.string.car_settings_fit_right), insets.right) {
+                change(insets.copy(right = (insets.right + it).coerceAtLeast(0)))
+            }
+            SettingsDivider()
             FitStepper(stringResource(R.string.car_settings_fit_top), insets.top) {
                 change(insets.copy(top = (insets.top + it).coerceAtLeast(0)))
             }
@@ -399,16 +419,48 @@ private fun CarScreenFitSection() {
             )
             SettingsDivider()
             SettingsRow(
-                stringResource(if (known) R.string.car_settings_save_for_vehicle else R.string.car_settings_no_vehicle_profile),
-                if (known) {
+                stringResource(if (canSave) R.string.car_settings_save_for_vehicle else R.string.car_settings_no_vehicle_profile),
+                if (canSave) {
                     Modifier.clickable {
-                        saved = if (VehicleProfiles.saveInsets(context, vehicle, insets)) savedText else notSavedText
+                        val match = VehicleProfiles.BUILT_IN.firstOrNull { it.name == saveName }?.match
+                            ?: info?.let { mapOf("headUnitMake" to it.headUnitMake, "headUnitModel" to it.headUnitModel, "carModel" to it.carModel) }
+                                ?.filterValues(String::isNotBlank)
+                            ?: emptyMap()
+                        val ok = VehicleProfiles.saveFit(context, saveName, insets, crop.first, crop.second, match)
+                        if (ok && !known) CarEnvironment.setVehicle(saveName, insets, crop.first, crop.second)
+                        saved = if (ok) savedText else notSavedText
                     }
                 } else {
                     Modifier
                 },
-                titleColor = if (known) MaterialTheme.colorScheme.primary else dim,
+                titleColor = if (canSave) MaterialTheme.colorScheme.primary else dim,
             )
+        }
+    }
+}
+
+/** Where the car cuts the sides of the picture: both evenly, only the right, or nowhere. */
+@Composable
+private fun CropPicker(chosen: Crop, onPick: (Crop) -> Unit) {
+    Column(
+        Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Text(stringResource(R.string.car_settings_crop_title), style = MaterialTheme.typography.bodyLarge)
+        listOf(
+            Crop.CENTER to R.string.car_settings_crop_center,
+            Crop.END to R.string.car_settings_crop_end,
+            Crop.NONE to R.string.car_settings_crop_none,
+        ).forEach { (crop, label) ->
+            Row(
+                Modifier
+                    .fillMaxWidth()
+                    .selectable(selected = crop == chosen, role = Role.RadioButton, onClick = { onPick(crop) }),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                RadioButton(selected = crop == chosen, onClick = null)
+                Text(stringResource(label), Modifier.padding(start = 12.dp), style = MaterialTheme.typography.bodyMedium)
+            }
         }
     }
 }

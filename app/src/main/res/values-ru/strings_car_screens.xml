@@ -70,6 +70,12 @@
     <string name="car_settings_screen_fit">Подгонка экрана</string>
     <string name="car_settings_fit_top">Сверху</string>
     <string name="car_settings_fit_bottom">Снизу</string>
+    <string name="car_settings_fit_left">Слева</string>
+    <string name="car_settings_fit_right">Справа</string>
+    <string name="car_settings_crop_title">Где машина обрезает изображение</string>
+    <string name="car_settings_crop_center">Поровну с обеих сторон</string>
+    <string name="car_settings_crop_end">Только справа и снизу</string>
+    <string name="car_settings_crop_none">Нигде: показывает всё</string>
     <string name="car_settings_usable_height">Полезная высота: %1$d из %2$d пикс.</string>
     <string name="car_settings_pixels">%1$d пикс.</string>
     <string name="car_settings_saved_to">Сохранено для %1$s</string>
