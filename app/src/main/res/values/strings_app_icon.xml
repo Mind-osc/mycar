@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- myCar's icon in the phone's launcher, Settings > General (ui/AppIconSettings.kt, ui/AppIcons.kt). -->
+<resources>
+    <string name="settings_app_icon_title">App icon</string>
+    <string name="settings_app_icon_note">The phone\'s launcher can take a moment to show the new icon. If myCar\'s old icon stays on the home screen, remove it and add myCar again from the list of apps.</string>
+    <string name="settings_app_icon_after_drive">It can be changed when myCar isn\'t connected to the car</string>
+    <string name="app_icon_classic">Classic</string>
+    <string name="app_icon_black_white">Black and white</string>
+    <string name="app_icon_white">White</string>
+    <string name="app_icon_monokai">Monokai</string>
+    <string name="app_icon_roger">Roger</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_app_icon_title">App-Symbol</string>
+    <string name="settings_app_icon_note">Der Launcher des Handys braucht vielleicht einen Moment, bis er das neue Symbol zeigt. Bleibt das alte myCar-Symbol auf dem Startbildschirm, entferne es und füge myCar aus der App-Liste neu hinzu.</string>
+    <string name="settings_app_icon_after_drive">Lässt sich ändern, wenn myCar nicht mit dem Auto verbunden ist</string>
+    <string name="app_icon_classic">Klassisch</string>
+    <string name="app_icon_black_white">Schwarz-Weiß</string>
+    <string name="app_icon_white">Weiß</string>
+    <string name="app_icon_monokai">Monokai</string>
+    <string name="app_icon_roger">Roger</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A page in the car asking for the phone's location (WebLocationCard), and the sites allowed it in the phone's Cinema settings. -->
+    <string name="web_location_ask">Esta página quer a localização do telefone</string>
+    <string name="web_location_allowed">Pode usar a localização do telefone no carro</string>
+    <string name="web_location_forget">Parar de dar a localização a %1$s</string>
+</resources>

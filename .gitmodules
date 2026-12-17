@@ -1,0 +1,4 @@
+[submodule "third-party/mgba"]
+	path = third-party/mgba
+	url = https://github.com/mgba-emu/mgba.git
+	shallow = true

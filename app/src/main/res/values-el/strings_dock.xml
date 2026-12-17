@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Where the dock goes on the car's screen (car/DockPlace.kt): in the car's Settings and on the phone, Car screen -->
+    <string name="car_dock_place">Θέση του Dock</string>
+    <string name="car_dock_place_left">Αριστερά</string>
+    <string name="car_dock_place_right">Δεξιά</string>
+    <string name="car_dock_place_top">Πάνω</string>
+    <string name="car_dock_place_bottom">Κάτω</string>
+    <!-- No bar: each of the dock's buttons a bubble over the screen, moved by holding it (car/DockBubbles.kt) -->
+    <string name="car_dock_place_bubbles">Roger</string>
+    <string name="car_dock_bubbles_note">Χωρίς μπάρα: κάθε κουμπί του Dock είναι μια φυσαλίδα πάνω από την οθόνη. Κρατήστε μία πατημένη και σύρετέ την όπου θέλετε· αν την κρατήσετε και την αφήσετε, κάνει ό,τι κάνει το παρατεταμένο πάτημα στο Dock. Έξω από τους πίνακες μαζεύονται κάτω σε μια μεγάλη φυσαλίδα.</string>
+    <!-- Every bubble back where it starts, down the left as the dock -->
+    <string name="car_dock_bubbles_reset">Επαναφορά των φυσαλίδων</string>
+    <!-- Under the pictures on the phone -->
+    <string name="car_dock_place_detail">Το Dock με το ρολόι, τις εφαρμογές, τον φωνητικό βοηθό και το πλέγμα εφαρμογών: στη μία πλευρά της οθόνης του αυτοκινήτου, πάνω, κάτω, ή σε φυσαλίδες όπου θέλετε πάνω από την οθόνη. Ένα αυτοκίνητο με δικές του ρυθμίσεις κρατά τη δική του.</string>
+    <!-- Roger's welcome on the car screen, after picking Roger: two lines, the second in gold -->
+    <string name="car_roger_motto_top">Εσείς επιλέγετε τα πάντα:</string>
+    <string name="car_roger_motto_bottom">το αυτοκίνητό σας είναι η πορεία σας.</string>
+</resources>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Games (car/GamesApp.kt, ui/GamesSettings.kt, ui/GameActivity.kt). -->
+<resources>
+    <string name="car_apps_games">Juegos</string>
+    <string name="games_playing_now">En curso</string>
+    <string name="games_free_games">Juegos gratis</string>
+    <string name="games_empty">Aún no hay juegos. Toca Juegos gratis, o añade los tuyos en el teléfono en Ajustes &gt; Juegos.</string>
+    <string name="games_catalog_credit">Juegos gratis de Homebrew Hub (gbdev), compartidos por quienes los hicieron, cada uno con su licencia.</string>
+    <string name="games_download_failed">%1$s no se ha descargado. Revisa la conexión y vuelve a intentarlo.</string>
+    <string name="games_continue">Continuar</string>
+    <string name="games_pause">Pausa</string>
+    <string name="games_restart">Reiniciar</string>
+    <string name="games_restart_confirm">Toca otra vez para reiniciar el juego</string>
+    <string name="games_open_failed">El juego no se ha abierto: %1$s</string>
+    <string name="games_paused">En pausa</string>
+    <string name="games_sound_busy">El sonido del teléfono está ocupado, quizá por una llamada. Toca para volver a intentarlo.</string>
+    <string name="games_tap_to_continue">Toca para continuar</string>
+    <string name="games_parked_title">Juegos solo con el coche aparcado</string>
+    <string name="games_parked_text">El juego espera mientras el coche se mueve. Un pasajero puede jugarlo en el teléfono.</string>
+    <string name="games_also_on_car">También en el coche</string>
+    <string name="games_licence">Licencia: %1$s</string>
+    <string name="games_play">Jugar</string>
+    <string name="games_get">Descargar</string>
+    <string name="games_size">Tamaño: %1$s</string>
+    <string name="games_project_page">Página del proyecto</string>
+    <string name="settings_group_games_detail">Juegos de Game Boy y Game Boy Advance, también gratis para descargar</string>
+    <string name="settings_games_footer">Los juegos funcionan en myCar con el emulador mGBA. Añade solo juegos que tengas derecho a usar: los gratis de aquí, o los tuyos.</string>
+    <string name="settings_games_add_files">Añadir juegos del teléfono</string>
+    <string name="settings_games_add_files_detail">Archivos .gb, .gbc y .gba, o un .zip que contenga uno</string>
+    <string name="settings_games_parked_only">Juegos solo con el coche aparcado</string>
+    <string name="settings_games_parked_only_on">En el coche, un juego espera mientras el coche se mueve. En el teléfono siempre se juega</string>
+    <string name="settings_games_parked_only_off">Desactivado: los juegos se ven en la pantalla del coche también con el coche en marcha</string>
+    <string name="settings_games_yours">Tus juegos</string>
+    <string name="settings_games_none">Aún no hay juegos</string>
+    <string name="settings_games_none_detail">Descarga un juego gratis, o añade tus archivos</string>
+    <string name="settings_games_warning_title">¿Juegos mientras conduces?</string>
+    <string name="settings_games_warning_text">myCar lo desaconseja encarecidamente. Jugar mientras conduces es peligroso para ti y para los demás en la carretera, y en muchos países es ilegal.\n\nCon la protección desactivada, los juegos se ven en la pantalla del coche también con el coche en marcha, y la responsabilidad es solo del conductor.</string>
+    <string name="settings_games_play_here">Jugar en el teléfono</string>
+    <string name="settings_games_play_on_car">Jugar en la pantalla del coche</string>
+    <string name="settings_games_forget">Empezar de nuevo</string>
+    <string name="settings_games_forget_text">Se borran las partidas guardadas y el punto donde lo dejaste. El juego se queda en el teléfono.</string>
+    <string name="settings_games_remove_text">El juego, sus partidas guardadas y el punto donde lo dejaste se borran del teléfono.</string>
+    <string name="games_phone_keys">Controles en el teléfono</string>
+    <string name="games_keys_on_phone">Juegas con los botones del teléfono</string>
+    <string name="games_keys_show_here">Botones también aquí</string>
+    <string name="games_phone_keys_look">Mira el teléfono: se juega con sus botones</string>
+    <string name="games_music_goes_on">La música sigue, el juego queda en silencio</string>
+    <string name="games_sound_on">Sonido del juego activado</string>
+    <string name="games_sound_off">Sonido del juego desactivado</string>
+    <string name="games_pick">Elige un juego</string>
+    <string name="games_full_screen">Pantalla completa</string>
+    <string name="games_part_empty">Aún no hay juegos en el teléfono.</string>
+    <string name="games_controller_title">%1$s · mando</string>
+    <string name="games_play_here">Jugar aquí</string>
+    <string name="games_controller_no_car">El juego no está en la pantalla del coche</string>
+    <string name="games_controller_no_car_text">Ábrelo en la pantalla del coche o juega aquí en el teléfono.</string>
+    <string name="games_on_car_title">Hay un juego en la pantalla del coche</string>
+    <plurals name="settings_games_catalog_detail">
+        <item quantity="one">%d juego gratis de Homebrew Hub</item>
+        <item quantity="other">%d juegos gratis de Homebrew Hub</item>
+    </plurals>
+    <plurals name="games_added">
+        <item quantity="one">%d juego añadido</item>
+        <item quantity="other">%d juegos añadidos</item>
+    </plurals>
+    <plurals name="games_already">
+        <item quantity="one">%d juego ya estaba</item>
+        <item quantity="other">%d juegos ya estaban</item>
+    </plurals>
+    <plurals name="games_not_games">
+        <item quantity="one">%d archivo no es un juego de Game Boy</item>
+        <item quantity="other">%d archivos no son juegos de Game Boy</item>
+    </plurals>
+    <string name="about_games_credits">Créditos de los juegos</string>
+    <string name="about_games_credits_detail">Emulación de Game Boy y Game Boy Advance con mGBA (MPL-2.0), con blip_buf (LGPL-2.1) e inih (BSD-3-Clause). Los juegos gratis vienen de Homebrew Hub de gbdev, cada uno con su licencia, y se descargan solo cuando lo pides</string>
+</resources>

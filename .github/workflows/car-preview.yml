@@ -1,0 +1,154 @@
+name: Car preview
+
+# Runs the car UI in an Android emulator through the debug-only CarPreviewActivity and pushes the
+# screenshots to the ci/car-preview branch (replaced on every run), so a change to the car screen
+# can be looked at without a car - and from environments that can fetch git but not artifacts.
+on:
+  push:
+    branches: ["design/**"]
+  workflow_dispatch:
+    inputs:
+      shots:
+        description: "Only these shots, by name, space-separated (all when empty)"
+        required: false
+        default: ""
+      api:
+        description: "Android API level of the emulator (37.0 for Android 17's local network shots)"
+        required: false
+        default: "34"
+      target:
+        description: "Its system image (google_apis; google_apis_ps16k where only that one exists)"
+        required: false
+        default: "google_apis"
+      plancia_ref:
+        description: "The Plancia app built from this branch of its own, not its latest release (the bridge shots)"
+        required: false
+        default: ""
+      xonos_ref:
+        description: "The Xonos app built from this branch of its own, not its latest release (the bridge shots)"
+        required: false
+        default: ""
+      xonos_server:
+        description: "With xonos_ref: also Music Assistant for the phone, the package Xonos downloads (any text; the phone-xonos shot)"
+        required: false
+        default: ""
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # mGBA (third-party/mgba), compiled into the app for Games.
+          submodules: true
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # Kotlin's compile daemon stays on after --no-daemon and holds gigabytes the emulator needs next
+      # (as build-apps.sh says): the emulator went away in two runs in a row with it on.
+      - name: Build the debug app
+        run: |
+          ./gradlew :app:assembleDebug --no-daemon
+          pkill -f KotlinCompileDaemon || true
+          free -m || true
+
+      # Car apps to try myCar with, from their latest releases: Vela Maps (navigation), Plancia
+      # (Home Assistant; its debug build, the one that accepts any car screen) and Xonos (Music
+      # Assistant). One that fails to download is just left out of the shots.
+      - name: Download car apps to try
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p third-party
+          get() { curl -fsSL -o "third-party/$1" "$2" || { echo "could not download $1"; rm -f "third-party/$1"; }; }
+          get plancia.apk https://github.com/SirioNero/Home-Assistant-on-Gearslip/releases/latest/download/Plancia-debug.apk
+          get xonos.apk https://github.com/SirioNero/Music-Assistant-on-Gearslip/releases/latest/download/Xonos.apk
+          # Vela's APK names change between releases: take the newest release that has one, and
+          # among its APKs an x86_64 or universal build if there is one.
+          apks=$(curl -fsSL -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/PimpinPumpkin/Vela/releases?per_page=10" |
+            jq -r '[.[] | select(any(.assets[]; .name | endswith(".apk")))][0].assets[] | select(.name | endswith(".apk")) | .browser_download_url' || true)
+          echo "Vela APKs: $apks"
+          vela=$(grep -i -m1 'x86_64' <<< "$apks" || grep -i -m1 'universal' <<< "$apks" || head -n1 <<< "$apks")
+          [ -n "$vela" ] && get vela.apk "$vela"
+          ls -l third-party
+
+      # Music Assistant for the phone packs a Python 3.13 (Chaquopy), which wants the same one on the
+      # machine that builds it.
+      - name: Python 3.13 for Music Assistant on the phone
+        if: inputs.xonos_server != ''
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      # The Plancia and Xonos apps from a branch of theirs, when asked: what myCar does with them
+      # that no release has yet - the bridge shots, myCar's connections through them.
+      - name: Build the Plancia and Xonos apps from their branches
+        if: inputs.plancia_ref != '' || inputs.xonos_ref != ''
+        env:
+          PLANCIA_REF: ${{ inputs.plancia_ref }}
+          XONOS_REF: ${{ inputs.xonos_ref }}
+          XONOS_SERVER: ${{ inputs.xonos_server }}
+        run: bash .github/build-apps.sh
+
+      # Plancia's shots run against a Home Assistant of the run's own, in Docker beside the
+      # emulator. If it won't start, the other shots still run, and Plancia's are left out.
+      - name: Start Home Assistant for Plancia
+        if: inputs.shots == '' || contains(inputs.shots, 'plancia') || contains(inputs.shots, 'bridge') || contains(inputs.shots, 'brain') || contains(inputs.shots, 'crash-') || contains(inputs.shots, 'jolly')
+        continue-on-error: true
+        run: bash .github/home-assistant.sh
+
+      # Xonos inside myCar against a Music Assistant of the run's own, the same way.
+      - name: Start Music Assistant for Xonos
+        if: inputs.shots == '' || contains(inputs.shots, 'xonos-') || contains(inputs.shots, 'bridge')
+        continue-on-error: true
+        run: bash .github/music-assistant.sh
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      # Newer Android versions name their packages "android-37.0" and the like: what this API level
+      # offers, in the log, for when the emulator can't find its image.
+      - name: SDK packages for the emulator
+        if: inputs.api != '' && inputs.api != '34'
+        continue-on-error: true
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --list 2>/dev/null | grep -E "android-${{ inputs.api }}|android-${{ inputs.api }}\\.0" | sort -u | head -40
+
+      - name: Render the car screen
+        uses: reactivecircus/android-emulator-runner@v2
+        env:
+          ONLY: ${{ inputs.shots }}
+          PLANCIA_REF: ${{ inputs.plancia_ref }}
+          XONOS_REF: ${{ inputs.xonos_ref }}
+          XONOS_SERVER: ${{ inputs.xonos_server }}
+        with:
+          api-level: ${{ inputs.api || 34 }}
+          arch: x86_64
+          target: ${{ inputs.target || 'google_apis' }}
+          script: bash .github/car-preview.sh
+
+      # Whatever was shot, even when the emulator went away or the run ran out of time.
+      - name: Publish to the ci/car-preview branch
+        if: always()
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p previews
+          cd previews
+          printf '# Car preview\n\nCommit %s on %s.\n' "$GITHUB_SHA" "$GITHUB_REF_NAME" > README.md
+          git init -q -b ci/car-preview
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Car preview of ${GITHUB_SHA::7} ($GITHUB_REF_NAME)"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ci/car-preview

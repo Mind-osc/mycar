@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="car_settings_map_suggestions">Kartenvorschläge beim Start</string>
+    <string name="car_settings_map_suggestions_detail">Aus: Die Karten-App öffnet sich nur mit der Karte, ihre Vorschlagsliste wartet hinter einer Taste über der Karte.</string>
+    <string name="car_map_suggestions_open">Vorschläge</string>
+</resources>

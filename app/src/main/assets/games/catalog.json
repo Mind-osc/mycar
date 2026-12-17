@@ -1,0 +1,1933 @@
+{
+ "version": 1,
+ "generated": "2026-12-05",
+ "raw": "https://raw.githubusercontent.com/{repo}/{commit}/entries/{slug}/{name}",
+ "sources": [
+  {
+   "id": "gb",
+   "repo": "gbdev/database",
+   "commit": "5a3138f7cb668677411b70e9f6237661bc4c48b9"
+  },
+  {
+   "id": "gba",
+   "repo": "gbadev-org/games",
+   "commit": "fa2a53895c130c37d4a49533f8f28b559b0618a8"
+  }
+ ],
+ "games": [
+  {
+   "slug": "2048gb",
+   "source": "gb",
+   "title": "2048gb",
+   "developer": "Sanqui",
+   "platform": "GB",
+   "license": "Zlib",
+   "tags": [
+    "Open Source",
+    "Puzzle"
+   ],
+   "rom": "2048.gb",
+   "size": 32768,
+   "sha256": "3ea2376b15b34bd26b10e6b31d2753bf8b086098dbdb5ee84d9c0f03d66d3d7f",
+   "screenshots": [
+    "1.png",
+    "2.png"
+   ],
+   "repository": "https://github.com/Sanqui/2048-gb"
+  },
+  {
+   "slug": "5-mazes",
+   "source": "gb",
+   "title": "5 mazes",
+   "developer": "godai / Gniazdo Światów",
+   "platform": "GB",
+   "license": "CC-BY-SA 4.0",
+   "tags": [
+    "Puzzle"
+   ],
+   "rom": "5 mazes.gb",
+   "size": 262144,
+   "sha256": "4cb6a4a021056164dfad11ba041cb1c36d7453d2ebe6bb7fa9fe4b3eadbc4c60",
+   "screenshots": [
+    "5_mazes.jpg",
+    "5_mazes_cover.png"
+   ],
+   "description": "Help Alice get through mazes, each one larger and more difficult!",
+   "repository": "https://github.com/godai78/5-Mazes"
+  },
+  {
+   "slug": "5-mazes-master-levels",
+   "source": "gb",
+   "title": "5 mazes: Master levels",
+   "developer": "godai / Gniazdo Światów",
+   "platform": "GB",
+   "license": "CC-BY-SA 4.0",
+   "tags": [
+    "Puzzle"
+   ],
+   "rom": "5 mazes Master levels.gb",
+   "size": 524288,
+   "sha256": "abc7cb1a6f83a8770822c189dc2a978116a025cd393106791e1b6c977c8b4034",
+   "screenshots": [
+    "5_mazes_master_levels.jpg",
+    "5_mazes_master_levels_cover.png"
+   ],
+   "description": "Help Alice get the ultimate set of largest mazes!",
+   "repository": "https://github.com/godai78/5-mazes-Master-levels"
+  },
+  {
+   "slug": "5-more-mazes",
+   "source": "gb",
+   "title": "5 more mazes",
+   "developer": "godai / Gniazdo Światów",
+   "platform": "GB",
+   "license": "CC-BY-SA 4.0",
+   "tags": [
+    "Puzzle"
+   ],
+   "rom": "5 more mazes.gb",
+   "size": 262144,
+   "sha256": "95d095823ecbf9f31482e7981a06e34a1d5b966d4a5b62bf89f4f89b2f1cf318",
+   "screenshots": [
+    "5_more_mazes.jpg",
+    "5_more_mazes_cover.png"
+   ],
+   "description": "Help Alice get through mazes, each one larger and more difficult!",
+   "repository": "https://github.com/godai78/5-more-mazes"
+  },
+  {
+   "slug": "corrib75",
+   "source": "gb",
+   "title": "<corrib75>",
+   "developer": "gearfo",
+   "platform": "GB",
+   "license": "GPL-3.0",
+   "tags": [
+    "gbcompo21",
+    "Open Source",
+    "gbcompo21-shortlist"
+   ],
+   "rom": "corrib75.gb",
+   "size": 131072,
+   "sha256": "9ef17859e70db0adb10f4e7b843f4228a4369acc51ec4b8142515937d7a58ff8",
+   "screenshots": [
+    "hF1TSm.png",
+    "kN+9MK.png",
+    "9Ntb4r.png",
+    "WERJke.png"
+   ],
+   "repository": "https://github.com/gearoidfox/corrib75",
+   "website": "https://gearfo.itch.io/corrib75",
+   "date": "1633053600"
+  },
+  {
+   "slug": "a-slime-travel",
+   "source": "gb",
+   "title": "A Slime Travel",
+   "developer": "Dribble Studios",
+   "platform": "GBC",
+   "license": "Zlib",
+   "tags": [
+    "Platform"
+   ],
+   "rom": "aslimetravel.gbc",
+   "size": 262144,
+   "sha256": "a92919a1e0d78683f0a245de55d3fc1a0fc07df74a758084ab2e552cb3bc115c",
+   "screenshots": [
+    "aslimetravel0.png"
+   ]
+  },
+  {
+   "slug": "aevilia",
+   "source": "gb",
+   "title": "Aevilia",
+   "developer": "ISSOtm, Kai, Parzival, Charmy",
+   "platform": "GBC",
+   "license": "Apache-2.0",
+   "tags": [
+    "Open Source",
+    "RPG"
+   ],
+   "rom": "aevilia.gbc",
+   "size": 131072,
+   "sha256": "67e784ed61846bc84bfe9f45b9da343371eec6b896ed1b945b64c0aec7aa735b",
+   "screenshots": [
+    "aevilia1.png"
+   ],
+   "repository": "https://github.com/ISSOtm/Aevilia-GB"
+  },
+  {
+   "slug": "airaki",
+   "source": "gb",
+   "title": "Airaki",
+   "developer": "furrtek",
+   "platform": "GBC",
+   "license": "GPL-3.0-or-later",
+   "tags": [
+    "RPG",
+    "Puzzle",
+    "Open Source"
+   ],
+   "rom": "airaki.gb",
+   "size": 32768,
+   "sha256": "fd8fe6e023d9969935e05e7469c0f687f34a430d1a71fdeb5bb30183ce1ea2dd",
+   "screenshots": [
+    "screenshot.png"
+   ],
+   "repository": "https://github.com/furrtek/Airaki"
+  },
+  {
+   "slug": "airplanz",
+   "source": "gb",
+   "title": "AIRPLANZ",
+   "developer": "NotImplementedLife",
+   "platform": "GB",
+   "license": "GPL-3.0-only",
+   "tags": [
+    "Open Source",
+    "Puzzle"
+   ],
+   "rom": "AIRPLANZ.gb",
+   "size": 32768,
+   "sha256": "736b821e17f5509d9b0088289977e1232e18338cad923f3e5588300d8622a662",
+   "screenshots": [
+    "screenshot.png"
+   ],
+   "description": "Battleship-like game for Gameboy written in Assembly",
+   "repository": "https://github.com/NotImplementedLife/AIRPLANZ"
+  },
+  {
+   "slug": "alien-invasion",
+   "source": "gb",
+   "title": "Alien Invasion",
+   "developer": "FerrantePescara",
+   "platform": "GB",
+   "license": "GPL-3.0-only",
+   "tags": [
+    "Action",
+    "gbcompo21"
+   ],
+   "rom": "Alien-Invasion.gb",
+   "size": 32768,
+   "sha256": "78cbb13080f587c108d8a18661db7d7b4a5c14c730f5bb86794a41132035fbf0",
+   "screenshots": [
+    "cover.png",
+    "JVXuZ0.png"
+   ],
+   "description": "Save the earth from an Alien Invasion in this Game Boy game.",
+   "repository": "https://github.com/NiliusJulius/Alien-Invasion",
+   "website": "https://ferrantepescara.itch.io/alien-invasion"
+  },
+  {
+   "slug": "apotris",
+   "source": "gba",
+   "title": "Apotris",
+   "developer": "akouzoukos",
+   "platform": "GBA",
+   "license": "GPL-3.0",
+   "tags": [
+    "Open Source",
+    "Puzzle"
+   ],
+   "rom": "Apotris.gba",
+   "size": 4194304,
+   "sha256": "e5e7b124407d97cb1268b3bde4239bd2f018e133b1cb7990a635fc01937e78f6",
+   "screenshots": [
+    "cover.gif",
+    "demo1.gif",
+    "demo2.gif",
+    "demo3.png"
+   ],
+   "description": "A Block Stacking Game for the GBA",
+   "repository": "https://gitea.com/akouzoukos/apotris",
+   "website": "https://akouzoukos.com/apotris"
+  },
+  {
+   "slug": "attack-on-voxelburg",
+   "source": "gba",
+   "title": "Attack on Voxelburg",
+   "developer": "nuclear",
+   "platform": "GBA",
+   "license": "GPL-3.0-or-later",
+   "tags": [
+    "Action",
+    "gbajam22"
+   ],
+   "rom": "voxelburg_jam.gba",
+   "size": 827676,
+   "sha256": "9522f3e7a89640616c5397cf259785a85839692df9099a6caf73cc8a422a80ec",
+   "screenshots": [
+    "cover.png",
+    "LZEDoI.png",
+    "R2B3RA.png",
+    "Mji6hR.png"
+   ],
+   "description": "GameBoy Advance terrain shooter game for the gbajam22",
+   "repository": "https://github.com/MutantStargoat/voxelburg",
+   "website": "https://nuclear.itch.io/attack-on-voxelburg",
+   "date": "2022-10-31T23:43:00"
+  },
+  {
+   "slug": "afska_beat-beast",
+   "source": "gba",
+   "title": "BeatBeast",
+   "developer": "Multiple authors",
+   "platform": "GBA",
+   "license": "MIT",
+   "tags": [
+    "Rhythm",
+    "Boss battle",
+    "Shooter"
+   ],
+   "rom": "files/BeatBeast_jam.gba",
+   "size": 33506864,
+   "sha256": "2a4986bdf6bd65601f1ae08f471d0aafc3e23d57f594162f77f351a1150e43eb",
+   "screenshots": [
+    "cover.gif",
+    "screenshots/4GGZMp.gif"
+   ],
+   "repository": "https://github.com/afska/beat-beast",
+   "website": "https://afska.itch.io/beat-beast"
+  },
+  {
+   "slug": "big2small",
+   "source": "gb",
+   "title": "Big2Small",
+   "developer": "mdsteele",
+   "platform": "GB",
+   "license": "GPL-3.0-or-later",
+   "tags": [
+    "Open Source",
+    "Puzzle"
+   ],
+   "rom": "big2small.gb",
+   "size": 65536,
+   "sha256": "59c096333f93c12c8eb25a5fcffa2be15001abcd5d20b9a82c2bc2dae7e625b2",
+   "screenshots": [
+    "screenshot1.png",
+    "screenshot2.png",
+    "screenshot3.png",
+    "screenshot4.png"
+   ],
+   "repository": "https://github.com/mdsteele/big2small",
+   "website": "https://mdsteele.games/big2small/",
+   "date": "2021-10-22"
+  },
+  {
+   "slug": "bit_bang",
+   "source": "gb",
+   "title": "Bit Bang",
+   "developer": "StudioGuma",
+   "platform": "GB",
+   "license": "GPL-3.0-or-later",
+   "tags": [
+    "Open Source",
+    "Puzzle"
+   ],
+   "rom": "bit_bang.gb",
+   "size": 32768,
+   "sha256": "2a4e25370cab3fa7b76a7ca630321b585be70aa4030ac776228c0641154c7735",
+   "screenshots": [
+    "bit_bang_logo.png"
+   ],
+   "description": "A numbers game",
+   "repository": "https://github.com/StudioGuma/bit_bang",
+   "date": "2024-06-09"
+  },
+  {
+   "slug": "brekstascat",
+   "source": "gb",
+   "title": "Breksta's Cat",
+   "developer": "NotImplementedLife",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Puzzle",
+    "gbcompo21"
+   ],
+   "rom": "brekstascat_1_3.gb",
+   "size": 131072,
+   "sha256": "e46dc09ce51b0bf3ca5c4539350ab7e2d4ea4d428329540605aa0a978ac3ece8",
+   "screenshots": [
+    "cover.png",
+    "V2XmLk.png",
+    "gg0dQS.png",
+    "OeYhqb.png"
+   ],
+   "repository": "https://github.com/NotImplementedLife/brekstascat",
+   "website": "https://notimplementedlife.itch.io/brekstascat"
+  },
+  {
+   "slug": "carazu",
+   "source": "gb",
+   "title": "Carazu",
+   "developer": "Martin Holtkamp",
+   "platform": "GB",
+   "license": "GPL-3.0-or-later",
+   "tags": [
+    "Platform",
+    "Open Source"
+   ],
+   "rom": "carazu.gb",
+   "size": 262144,
+   "sha256": "eef9dea9ecba15be7b21f3495e8c8bad937a0b2245cac09eec8baf61dfc91fb5",
+   "screenshots": [],
+   "repository": "https://github.com/mholtkamp/carazu"
+  },
+  {
+   "slug": "crossconnect",
+   "source": "gb",
+   "title": "CrossConnect",
+   "developer": "quinnp",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Puzzle",
+    "Open Source"
+   ],
+   "rom": "CrossConnect.gbc",
+   "size": 32768,
+   "sha256": "5465e7b4aa37ee0d630d2e63a026f282e8d17c213a2bd9f087417e68061e8b95",
+   "screenshots": [
+    "title.png",
+    "gamecgb.png",
+    "gamedmg.png"
+   ],
+   "repository": "https://github.com/QuinnPainter/CrossConnect",
+   "date": "2022-05-13"
+  },
+  {
+   "slug": "crystal-lake",
+   "source": "gb",
+   "title": "Crystal Lake",
+   "developer": "VHVS",
+   "platform": "GB",
+   "license": "Zlib",
+   "tags": [
+    "Action",
+    "Puzzle"
+   ],
+   "rom": "CrystalLake.gb",
+   "size": 1048576,
+   "sha256": "1688e11265c729eecbd26e46c4090dfcdcb79637800b8ca92d6c3170684826c5",
+   "screenshots": [
+    "crystallake-1.png",
+    "crystallake-2.png",
+    "crystallake-3.png"
+   ],
+   "website": "https://www.becomingthebeast.com/vhvs/index.html",
+   "date": "2020/05/11"
+  },
+  {
+   "slug": "dd-character-sheet-demade",
+   "source": "gb",
+   "title": "D&D Character Sheet DEMADE",
+   "developer": "Psy",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "RPG",
+    "gbcompo21"
+   ],
+   "rom": "game.gb",
+   "size": 262144,
+   "sha256": "7b2f62e0f4bf6dc90e7d7a0ca36ab830b670009f1dcd52c43204736901434dda",
+   "screenshots": [
+    "cover.png",
+    "YUsxLe.png"
+   ],
+   "description": "A character sheet generator for the table-top RPG D&D 5E",
+   "repository": "https://github.com/trumanhess27/GB_Character_Sheet",
+   "website": "https://trupsy.itch.io/dd-character-sheet-demade"
+  },
+  {
+   "slug": "dashy-no-witch",
+   "source": "gb",
+   "title": "Dashy No Witch",
+   "developer": "voxel",
+   "platform": "GB",
+   "license": "0BSD",
+   "tags": [],
+   "rom": "DashyHalloween2019.gb",
+   "size": 65536,
+   "sha256": "102e04c6559afec6d007c1ded5c32c14492a1fa680b86384e3fb8100e189bdf1",
+   "screenshots": []
+  },
+  {
+   "slug": "dawn-will-come",
+   "source": "gb",
+   "title": "Dawn Will Come",
+   "developer": "eishiya",
+   "platform": "GB",
+   "license": "MIT / CC-BY-4.0 (Assets)",
+   "tags": [
+    "gbcompo21",
+    "Open Source",
+    "gbcompo21-shortlist"
+   ],
+   "rom": "DawnWillCome.gb",
+   "size": 2097152,
+   "sha256": "3a3b9881b5a3a3708e217efd73f443f6a97782d3b0d3a2086e1a00ac176e5e9f",
+   "screenshots": [
+    "JOo2Kj.png",
+    "Zj4fsM.png",
+    "Zr7YbC.png",
+    "_F4nad.png"
+   ],
+   "repository": "https://github.com/eishiya/DawnWillCome",
+   "website": "https://eishiya.itch.io/dawn-will-come",
+   "date": "1633053600"
+  },
+  {
+   "slug": "deep-scan",
+   "source": "gb",
+   "title": "Deep Scan for GBC",
+   "developer": "TeamKNOx",
+   "platform": "GBC",
+   "license": "MIT",
+   "tags": [],
+   "rom": "dscan.gb",
+   "size": 32768,
+   "sha256": "eda9b4caa0bddf091f4ea78254abbea7c3dcd384fb472752221620cd09f56d6a",
+   "screenshots": [
+    "dscan-0.png"
+   ],
+   "repository": "https://gitlab.com/teamknox/gbcdeepscan",
+   "website": "http://home.att.ne.jp/gamma/TeamKNOx/gameboy/gb_softe.html"
+  },
+  {
+   "slug": "domination",
+   "source": "gb",
+   "title": "Domination",
+   "developer": "Graham Coulby (IonicLimb)",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Puzzle"
+   ],
+   "rom": "domination.gb",
+   "size": 65536,
+   "sha256": "3e87c6be7de03ecb97690a5dbcffac312344807eaae31ceaec71df9d24c0c133",
+   "screenshots": [],
+   "description": "A player-vs-ai puzzle card game",
+   "repository": "https://github.com/gcoulby/Domination",
+   "date": "2021-06-28"
+  },
+  {
+   "slug": "dorotea",
+   "source": "gb",
+   "title": "Dorotea",
+   "developer": "Pasquale 'Pasqui industry' Pignataro",
+   "platform": "GB",
+   "license": "CC-BY-NC-ND-4.0",
+   "tags": [
+    "Adventure"
+   ],
+   "rom": "pasquiindustry_dorotea_en_v_1_1_0.gb",
+   "size": 524288,
+   "sha256": "d5da803ac2c0f79417e0a9dcebf92621d33f91cbb52500b5cfe7b895bfbe7073",
+   "screenshots": [
+    "pasquiindustry_dorotea_screenshot_2.png",
+    "pasquiindustry_dorotea_screenshot_3.png",
+    "pasquiindustry_dorotea_screenshot_4.png",
+    "pasquiindustry_dorotea_screenshot_5.png"
+   ],
+   "description": "Dorotea is a researcher specializing in the history of her hometown of Conversano, a real city near Bari, in italy. An important event is just a few days away. Her job involves cataloging and archiving books and artifacts dating back to the 1600s, stored in a room that hasn't been opened for decades. But the past never stops watching her...",
+   "date": "2025-10-11"
+  },
+  {
+   "slug": "dusky-dungeon",
+   "source": "gb",
+   "title": "Dusky Dungeon",
+   "developer": "invertedHat",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Action",
+    "gbcompo21"
+   ],
+   "rom": "DuskyDungeon-0.1.0.gb",
+   "size": 262144,
+   "sha256": "e57c333cbddee9e47ee078936be9804a1d9fb95c3fd7a36d2689e26d526f4428",
+   "screenshots": [
+    "cover.gif",
+    "lODJLi.gif",
+    "XQmvOv.gif",
+    "g2F312Bf.gif"
+   ],
+   "description": "Dusky Dungeon is a simple Dungeon Crawler for the Game Boy (Color)",
+   "repository": "https://github.com/inverted-hat/duskyDungeon",
+   "website": "https://invertedhat.itch.io/dusky-dungeon"
+  },
+  {
+   "slug": "el-dueloroso",
+   "source": "gb",
+   "title": "El Dueloroso",
+   "developer": "Adrián JG",
+   "platform": "GB",
+   "license": "GPL-3.0",
+   "tags": [
+    "gbcompo21",
+    "Open Source",
+    "gbcompo21-shortlist"
+   ],
+   "rom": "ElDueloroso.gb",
+   "size": 65536,
+   "sha256": "21b8c78aec985c9c9335db154b186adde9e2aaba32fc7ed76c9cf37cb8ffcf3c",
+   "screenshots": [
+    "b_JIo3.png",
+    "ADqjE1.png",
+    "bBaSkR.png",
+    "SA1+e2.png"
+   ],
+   "repository": "https://github.com/ajgalan/el-dueloroso",
+   "website": "https://adrianjg.itch.io/el-dueloroso",
+   "date": "1633053600"
+  },
+  {
+   "slug": "mateusdigital_el-jamon-volador",
+   "source": "gb",
+   "title": "El Jamon Volador",
+   "developer": "mateus.digital",
+   "platform": "GB",
+   "license": "GPL-3.0-only",
+   "tags": [
+    "Action",
+    "Flappy Bird"
+   ],
+   "rom": "files/el-jamon-volador_1.2.1.gb",
+   "size": 32768,
+   "sha256": "c2868703b46215ca13fec107a02875dab04e0ee639515fb116a48d07d34e5a15",
+   "screenshots": [
+    "cover.gif",
+    "screenshots/Eljamonvolador.png"
+   ],
+   "repository": "https://github.com/mateusdigital/el_jamon_volador",
+   "website": "https://mateusdigital.itch.io/el-jamon-volador",
+   "date": "2023-06-02T03:00:00"
+  },
+  {
+   "slug": "escape-obliterizer-dx",
+   "source": "gb",
+   "title": "Escape Obliterizer Deluxe",
+   "developer": "João Godinho",
+   "platform": "GBC",
+   "license": "GPL-3.0",
+   "tags": [],
+   "rom": "ESCAPE_OBLITERIZER_DX.gb",
+   "size": 32768,
+   "sha256": "7784d2e829ece4c6da154701051c1881f49c9c069667f7b6a65e666849750e81",
+   "screenshots": [
+    "ESCAPE_OBLITERIZER_DX.png"
+   ],
+   "repository": "https://github.com/jcnmsg/escape-obliterizer-gbc",
+   "date": "2020-05-17"
+  },
+  {
+   "slug": "europa-rescue",
+   "source": "gb",
+   "title": "Europa rescue!",
+   "developer": "godai / Gniazdo Światów",
+   "platform": "GBC",
+   "license": "CC-BY-SA 4.0",
+   "tags": [
+    "Adventure",
+    "Puzzle"
+   ],
+   "rom": "Europa Rescue.gbc",
+   "size": 1048576,
+   "sha256": "96ed044ab6bb97683bd4369a749e8f07679feb1b02decb92f14e9b79afc6b82c",
+   "screenshots": [
+    "spaceship.jpg",
+    "panels.jpg"
+   ],
+   "description": "Repair a defunct space station. Single-handedly.",
+   "repository": "https://github.com/godai78/europa"
+  },
+  {
+   "slug": "flooder",
+   "source": "gb",
+   "title": "Flooder",
+   "developer": "Oliver Balfour",
+   "platform": "GBC",
+   "license": "MIT",
+   "tags": [
+    "Puzzle"
+   ],
+   "rom": "flooder.gb",
+   "size": 32768,
+   "sha256": "fc5b3c68dc9a8685eabe3dc69f937a0e703a236821b3d710bc60c797a85957e4",
+   "screenshots": [
+    "1.png",
+    "2.png",
+    "3.png"
+   ],
+   "description": "Can you flood the entire screen with a single color in less than 25 moves? Test your wits with this fun puzzle game.",
+   "repository": "https://github.com/Obalfour/Flooder"
+  },
+  {
+   "slug": "origamiscienceguy_galactic-quest",
+   "source": "gba",
+   "title": "Galactic Quest",
+   "developer": "origamiscienceguy",
+   "platform": "GBA",
+   "license": "GPL-3.0-only",
+   "tags": [
+    "Turn-based Strategy",
+    "Retro",
+    "Strategy"
+   ],
+   "rom": "files/Galactic_Quest_jam.gba",
+   "size": 2687076,
+   "sha256": "fc998703b8abd960e718c76facab75ed89fa4e7eb3ff8fad6ebf9ea23475770a",
+   "screenshots": [
+    "cover.png",
+    "screenshots/mVM6nJ.png",
+    "screenshots/t2BNl4p5.png",
+    "screenshots/t2Bint22.png"
+   ],
+   "repository": "https://github.com/origamiscienceguy/Galactic_Quest",
+   "website": "https://origamiscienceguy.itch.io/galactic-quest"
+  },
+  {
+   "slug": "game_boy_of_life",
+   "source": "gb",
+   "title": "Game (Boy) of Life",
+   "developer": "StudioGuma",
+   "platform": "GB",
+   "license": "GPL-3.0-or-later",
+   "tags": [
+    "Open Source"
+   ],
+   "rom": "life.gb",
+   "size": 32768,
+   "sha256": "d491f5d18f0fad55e660277210d1a07a7b52b65c480927e5c78f2f70d824895a",
+   "screenshots": [
+    "cover_image.png"
+   ],
+   "description": "Port of Conway's Game of Life",
+   "repository": "https://github.com/StudioGuma/game_boy_of_life",
+   "date": "2024-02-13"
+  },
+  {
+   "slug": "gb-corp",
+   "source": "gb",
+   "title": "GB Corp.",
+   "developer": "Dr. Ludos",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "gbcompo21",
+    "Open Source",
+    "gbcompo21-shortlist"
+   ],
+   "rom": "gbcorp.gb",
+   "size": 32768,
+   "sha256": "5a39926a23ff50448859b2d924d8bba5a8c68db91563783f0c593a3aa8e7bad3",
+   "screenshots": [
+    "RlyOn7.gif",
+    "Q_4GuS.png",
+    "_L0KJh.png",
+    "cSsMp2.png"
+   ],
+   "repository": "https://github.com/drludos/GBcorp",
+   "website": "https://drludos.itch.io/gb-corp",
+   "date": "1633053600"
+  },
+  {
+   "slug": "gb-wordyl",
+   "source": "gb",
+   "title": "GB-Wordyl",
+   "developer": "bbbbbr",
+   "platform": "GB",
+   "license": "GPL-3.0",
+   "tags": [
+    "Open Source",
+    "Puzzle"
+   ],
+   "rom": "GBWORDYL_0.85_en.gb",
+   "size": 32768,
+   "sha256": "acc12e3e920e0c432606846da60a5ca9bba21f8012304e8de4a26f88273d14de",
+   "screenshots": [
+    "1.png",
+    "2.png"
+   ],
+   "repository": "https://github.com/bbbbbr/gb-wordle"
+  },
+  {
+   "slug": "breadmakesyoufull_gbadev-containers",
+   "source": "gba",
+   "title": "GBADEV Containers",
+   "developer": "BreadMakesYouFull",
+   "platform": "GBA",
+   "license": "Zlib",
+   "tags": [
+    "demo",
+    "Educational",
+    "Butano"
+   ],
+   "rom": "files/gbadev-containers_jam.gba",
+   "size": 2593252,
+   "sha256": "d33fcfe3cdf70316550e7b29a4caa16c2104c6fd8fa6ecc31752a702210b7438",
+   "screenshots": [
+    "cover.png",
+    "screenshots/fq5C4v.jpg",
+    "screenshots/r1Xhmu.png",
+    "screenshots/UCHUBe.png"
+   ],
+   "repository": "https://github.com/BreadMakesYouFull/gbadev-containers",
+   "website": "https://breadmakesyoufull.itch.io/gbadev-containers"
+  },
+  {
+   "slug": "gbatris",
+   "source": "gba",
+   "title": "GBAtris",
+   "developer": "John Tsiombikas, Greig Stewart",
+   "platform": "GBA",
+   "license": "GPL-3.0-or-later",
+   "tags": [
+    "puzzle",
+    "open-source"
+   ],
+   "rom": "gbatris.gba",
+   "size": 2343292,
+   "sha256": "607ba9f6ad2a3b7af9863bc8ee979fe77c77619119c22e8ab04cfa4729255c67",
+   "screenshots": [
+    "gameplay.png",
+    "hardware.jpg"
+   ],
+   "description": "A classic-style falling block puzzle game. It shares some code with the author's earlier terminal game, termtris, and keeps a high score table with name entry. The background music is a short loop from Greig Stewart's laser harp performance of Korobeiniki. Controls: D-pad left/right moves the block, D-pad down makes it fall faster, B or D-pad up drops it immediately, A rotates it. START pauses, S…",
+   "repository": "https://github.com/jtsiomb/gbatris",
+   "date": "2019-02-19"
+  },
+  {
+   "slug": "gbhack",
+   "source": "gb",
+   "title": "GBHack",
+   "developer": "statico",
+   "platform": "GBC",
+   "license": "MIT",
+   "tags": [
+    "RPG",
+    "Open Source"
+   ],
+   "rom": "gbhack.gbc",
+   "size": 262144,
+   "sha256": "f93a27e8b6272771bbba96105a2754f27ffc3f8317d71c063bdbd60dd0d74527",
+   "screenshots": [
+    "cover.png",
+    "screenshot-1.png"
+   ],
+   "description": "A roguelike dungeon crawler for the Game Boy Color inspired by NetHack. Descend 15 procedurally generated dungeon levels through permadeath, unidentified items, hunger, pets, shops, and traps to retrieve the Amulet of Yendor. Runs on original GBC hardware. Written in C with GBDK and generated with Claude Code.",
+   "repository": "https://github.com/statico/gbhack",
+   "date": "2026-04-16"
+  },
+  {
+   "slug": "geometrix",
+   "source": "gb",
+   "title": "Geometrix",
+   "developer": "AntonioND",
+   "platform": "GBC",
+   "license": "GPL-3.0-or-later",
+   "tags": [
+    "Open Source",
+    "Puzzle"
+   ],
+   "rom": "geometrix.gbc",
+   "size": 32768,
+   "sha256": "f13575af6bf87003c3eef8c2cab67a49ca6b02aa23ff6a31a38beb96d6eb1795",
+   "screenshots": [],
+   "repository": "https://github.com/AntonioND/geometrix",
+   "date": "01-29-2016"
+  },
+  {
+   "slug": "grimlight",
+   "source": "gba",
+   "title": "GRIMLIGHT: The Hollow Bell",
+   "developer": "retroromrunner",
+   "platform": "GBA",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Puzzle",
+    "Horror",
+    "Atmospheric",
+    "Dark"
+   ],
+   "rom": "grimlight-v14.gba",
+   "size": 51716,
+   "sha256": "440759f57cde56652713421c1d537c9742363981fe5a3190960962a46f6f8132",
+   "screenshots": [
+    "title.png",
+    "gameplay-manor.png",
+    "gameplay-belfry.png",
+    "gameplay-deepbell.png"
+   ],
+   "description": "A turn-based gothic puzzle game for the Game Boy Advance. On Halloween night, the Hollow Bell of Grimlight Manor tolls for the dead - and something has stolen the manor's soul relics. You are the last lantern-keeper: cross 30 rooms in six chapters, from the manor, crypt, and belfry down to the Deep Bell, the Ember Deep, and the Molten Choir, recover every relic, and lay the haunting to rest. Ever…",
+   "repository": "https://github.com/retroromrunner/grimlight",
+   "website": "https://retroromrunner.itch.io/grimlight",
+   "date": "2026-10-16"
+  },
+  {
+   "slug": "grub-glide",
+   "source": "gb",
+   "title": "Grub Glide",
+   "developer": "Ethan Hazel",
+   "platform": "GB",
+   "license": "Zlib",
+   "tags": [
+    "Open Source",
+    "Action"
+   ],
+   "rom": "GrubGlide.gb",
+   "size": 65536,
+   "sha256": "7cb3d8ae5dd5d042436982f0e78a5daab4d99620eb50adb260cab9b37221b9c0",
+   "screenshots": [
+    "1.png",
+    "2.png",
+    "3.png"
+   ],
+   "repository": "https://github.com/Exetric/GrubGlide"
+  },
+  {
+   "slug": "jp",
+   "source": "gb",
+   "title": "JP",
+   "developer": "Graham Coulby (IonicLimb)",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Platform"
+   ],
+   "rom": "jp.gb",
+   "size": 65536,
+   "sha256": "417fa2e7287fb26f27bc90f51e36c3edb7f5a6745654af870b2cb6fa587bdc8a",
+   "screenshots": [],
+   "description": "A casual jumping platform game",
+   "repository": "https://github.com/gcoulby/JP",
+   "date": "2021-06-15"
+  },
+  {
+   "slug": "labirinth",
+   "source": "gb",
+   "title": "Labirinth",
+   "developer": "godai / Gniazdo Światów",
+   "platform": "GBC",
+   "license": "CC-BY-SA 4.0",
+   "tags": [
+    "Adventure",
+    "RPG"
+   ],
+   "rom": "Labirinth.gbc",
+   "size": 524288,
+   "sha256": "b0a2efc53c9d1770e75cbdbb410e96fdf2bc6ea049249ea269bc1da0f4d92f8a",
+   "screenshots": [
+    "potatoes.jpg",
+    "town.jpg"
+   ],
+   "description": "Lost in a strange world, proceed by helping the poeple you meet on your way",
+   "repository": "https://github.com/godai78/labirinth"
+  },
+  {
+   "slug": "libbet",
+   "source": "gb",
+   "title": "Libbet and the Magic Floor",
+   "developer": "Damian Yerrick",
+   "platform": "GB",
+   "license": "Zlib",
+   "tags": [
+    "Open Source",
+    "Puzzle"
+   ],
+   "rom": "libbet.gb",
+   "size": 32768,
+   "sha256": "079d161bf2bff4f3baec01339b4f6f02ff6f966c69456885a165b97aac11fa12",
+   "screenshots": [
+    "libbet6x4.png"
+   ],
+   "repository": "https://github.com/pinobatch/libbet",
+   "date": "2018-10-16"
+  },
+  {
+   "slug": "madpews-battlegrounds",
+   "source": "gb",
+   "title": "madpews battlegrounds",
+   "developer": "madpew",
+   "platform": "GB",
+   "license": "Unlicense",
+   "tags": [
+    "Open Source"
+   ],
+   "rom": "battlegrounds.gb",
+   "size": 32768,
+   "sha256": "6aa0bfb4223def21034226ce61550ed1efb64da72a2b41a2f7d702a902ece4f3",
+   "screenshots": [
+    "title.png",
+    "game.png"
+   ],
+   "description": "A short game about cats throwing rocks in a backyard.",
+   "repository": "https://github.com/madpew/hello-asm",
+   "date": "2020-02-28"
+  },
+  {
+   "slug": "maxpirate",
+   "source": "gb",
+   "title": "Max Pirate",
+   "developer": "Lemmy Hawkins",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Action"
+   ],
+   "rom": "maxpirate.gb",
+   "size": 32768,
+   "sha256": "ade748a976cc87d382cf538daf441a3545c324c81d5fcda1f89ec0511b227d7a",
+   "screenshots": [
+    "cover.png",
+    "screen1.png",
+    "screen2.png"
+   ],
+   "description": "A small action game. Smash zombies with your anchor and your cannon Bessie. Made with GBDK-2020.",
+   "repository": "https://github.com/MWehrstedt/MaxPirate",
+   "date": "2024-05-11"
+  },
+  {
+   "slug": "maxpirateeb",
+   "source": "gb",
+   "title": "Max Pirate Extra Boom",
+   "developer": "Lemmy Hawkins",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Action"
+   ],
+   "rom": "maxpirateeb.gb",
+   "size": 65536,
+   "sha256": "11320e82aea34d56c3b8b5cabd3c15122ff0bbb281ec397d39b3f80a0bda688c",
+   "screenshots": [
+    "cover.png",
+    "crows-extra-1.png",
+    "crows-extra-2.png",
+    "crows-extra-3.png"
+   ],
+   "description": "Updated re-release for the original game. Smash zombies with your anchor and your cannon Bessie. Made with GBDK-2020.",
+   "repository": "https://github.com/MWehrstedt/MaxPirateExtra",
+   "date": "2025-12-30"
+  },
+  {
+   "slug": "meteorain-gba-jam-2021",
+   "source": "gba",
+   "title": "MeteoRain (GBA Jam 2021)",
+   "developer": "Dr. Ludos",
+   "platform": "GBA",
+   "license": "MIT",
+   "tags": [
+    "Action",
+    "gbajam21"
+   ],
+   "rom": "MeteoRain.gba",
+   "size": 1710503,
+   "sha256": "ce45d4624c385bf2aa4545aee8613cfff5f4b1f3879a0c704dfc5e349f64798d",
+   "screenshots": [
+    "cover.gif",
+    "cNaRyT.png",
+    "m9CL2Bv.png",
+    "YRJKMp.png"
+   ],
+   "repository": "https://github.com/drludos/meteorain-gba",
+   "website": "https://drludos.itch.io/meteorain-gba-jam-2021"
+  },
+  {
+   "slug": "minicraft-gba",
+   "source": "gba",
+   "title": "Minicraft for GBA",
+   "developer": "Vulcalien",
+   "platform": "GBA",
+   "license": "GPL-3.0-or-later",
+   "tags": [],
+   "rom": "minicraft.gba",
+   "size": 131072,
+   "sha256": "d0a62b6457b0d6fab383c417dca7ce9bcb9e239ced4c047e5fcbd1e010844caf",
+   "screenshots": [
+    "cover.png",
+    "1.png",
+    "2.png",
+    "3.png"
+   ],
+   "repository": "https://github.com/Vulcalien/minicraft-gba",
+   "date": "2022-11-19T14:09:56Z"
+  },
+  {
+   "slug": "gunpey",
+   "source": "gb",
+   "title": "Namihey",
+   "developer": "TeamKNOx",
+   "platform": "GBC",
+   "license": "MIT",
+   "tags": [],
+   "rom": "namihey.gb",
+   "size": 65536,
+   "sha256": "d63f596767594c20bd276d5422b80f95304d35ede11271e0d54d8d968d6fbcfc",
+   "screenshots": [
+    "namihey-0.png"
+   ],
+   "repository": "https://gitlab.com/teamknox/gbcnamihey",
+   "website": "http://home.att.ne.jp/gamma/TeamKNOx/gameboy/gb_name.html"
+  },
+  {
+   "slug": "gbccardgame",
+   "source": "gb",
+   "title": "Pelmanism",
+   "developer": "TeamKNOx",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [],
+   "rom": "pelmanism.gb",
+   "size": 32768,
+   "sha256": "3dcfc0c06543f3006a2d8344661c9da94b5266c34a4e310d8f42b8f17ded6a0a",
+   "screenshots": [
+    "pelmanism-0.png",
+    "pelmanism-1.png"
+   ],
+   "repository": "https://gitlab.com/teamknox/gbccardgame",
+   "website": "https://gitlab.com/teamknox/gbccardgame"
+  },
+  {
+   "slug": "petris",
+   "source": "gb",
+   "title": "Petris",
+   "developer": "bbbbbr",
+   "platform": "GBC",
+   "license": "CC-BY-NC-SA",
+   "tags": [
+    "Open Source",
+    "Puzzle"
+   ],
+   "rom": "Petris_web.gbc",
+   "size": 32768,
+   "sha256": "4711b5cdaf3da8fb20b6296787dd11834d34fbc9fdad5a446c0ee0e563807d92",
+   "screenshots": [
+    "cartridge_sticker_petris_x300.png",
+    "petris_001.png",
+    "petris_002.png",
+    "petris_003.png"
+   ],
+   "description": "A puzzle game of shapely pets for the Game Boy Color (CGB)",
+   "repository": "https://github.com/bbbbbr/Petris",
+   "date": "2020-10-01"
+  },
+  {
+   "slug": "piugba",
+   "source": "gba",
+   "title": "piuGBA (demo)",
+   "developer": "Afska",
+   "platform": "GBA",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Action"
+   ],
+   "rom": "piuGBA_v1.10.0_demo.gba",
+   "size": 6614656,
+   "sha256": "9ddd3877b59f9dbeb745ebb6f69c6760ea1f129cdc93aee95eab09c329ee60c4",
+   "screenshots": [
+    "cover.gif",
+    "1.gif",
+    "2.gif",
+    "3.gif"
+   ],
+   "description": "A Pump It Up simulator for the GBA that plays SSC charts from StepMania",
+   "repository": "https://github.com/afska/piugba",
+   "website": "https://discord.com/invite/JE33cc2",
+   "date": "2020-08-30"
+  },
+  {
+   "slug": "zone-booth_pizza-palace",
+   "source": "gb",
+   "title": "Pizza Palace",
+   "developer": "Zone Booth",
+   "platform": "GB",
+   "license": "GPL-3.0-only",
+   "tags": [
+    "Short"
+   ],
+   "rom": "files/pizza_palace.gb",
+   "size": 262144,
+   "sha256": "40ae5e447079216af2a95ff446039aa3b65d42edaffee9e113305d1a4bf5ed33",
+   "screenshots": [
+    "cover.png",
+    "screenshots/RVN4NR.png",
+    "screenshots/x215uu.png",
+    "screenshots/RMPm2BH.png"
+   ],
+   "repository": "https://github.com/kinostl/Pizza-Palace",
+   "website": "https://zone-booth.itch.io/pizza-palace"
+  },
+  {
+   "slug": "plantboy",
+   "source": "gb",
+   "title": "PlantBoy",
+   "developer": "exezin",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Action"
+   ],
+   "rom": "PlantBoy.gb",
+   "size": 16384,
+   "sha256": "4b62569dfa8eda20912166b66306ff71885282916e78d760e2a7e3ec4ab3aa01",
+   "screenshots": [],
+   "repository": "https://github.com/exezin/PlantBoy",
+   "date": "12-13-2015"
+  },
+  {
+   "slug": "plutos-corner",
+   "source": "gb",
+   "title": "Pluto's Corner",
+   "developer": "bbbbbr",
+   "platform": "GB",
+   "license": "CC-BY-NC-SA",
+   "tags": [
+    "Platform",
+    "Open Source",
+    "Adventure"
+   ],
+   "rom": "PLUTOS_CORNER.gb",
+   "size": 65536,
+   "sha256": "1647c713b49641a69d719238dde2e7015699389adefbd1f4b340bc0b6cd41d68",
+   "screenshots": [
+    "pluto_001.png",
+    "pluto_002.png",
+    "pluto_003.png",
+    "pluto_004.png"
+   ],
+   "description": "A home-brew 2D platformer about Lil' Matchy's adventures. Built for the Game Boy (DMG) and will run on original hardware. Lil' Matchy the cat hears that the Cat King of the block, Pluto, is on the prowl. Matchy's got a lot to do! Help her complete the day's checklist, including a showdown with Pluto. Can she make it to the end and get a good nap?",
+   "repository": "https://github.com/bbbbbr/plutoscorner",
+   "date": "2019-06-19"
+  },
+  {
+   "slug": "pocket-dragster",
+   "source": "gb",
+   "title": "Pocket Dragster",
+   "developer": "Jaensche",
+   "platform": "GB",
+   "license": "GPL-3.0-only",
+   "tags": [
+    "racing",
+    "arcade",
+    "simulation",
+    "sports",
+    "open-source"
+   ],
+   "rom": "PocketDragster.gb",
+   "size": 32768,
+   "sha256": "94d39dfb37aa46c4d7d2523d0d518b0a9d2acbc1bc2d7c5fe73f990566896ff4",
+   "screenshots": [
+    "title.png",
+    "new-best.png",
+    "blown.png"
+   ],
+   "description": "A quarter-mile drag race for the original Game Boy, inspired by the LED handheld racing games of the early 1980s. You pick one of four car classes (Stock, Pro Mod, Funny and Top Fuel), start the engine, wait for the starting lights and launch on green. You then shift through four gears using the tachometer and the engine sound: shifting too early loses time, going past the red line blows the engi…",
+   "repository": "https://github.com/Jaensche/PocketDragster",
+   "date": "2026-11-10"
+  },
+  {
+   "slug": "porklike-gb",
+   "source": "gb",
+   "title": "Porklike GB",
+   "developer": "binji",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "gbcompo21",
+    "Open Source",
+    "gbcompo21-shortlist"
+   ],
+   "rom": "porklike.gb",
+   "size": 65536,
+   "sha256": "d4ee86833a580c92aa789aef03407b90a6cc6eb27e70d3477c41c970d0cf3f11",
+   "screenshots": [
+    "1oZHTl.gif",
+    "Np31XD.gif",
+    "Px_bEh.png",
+    "dgt2ME.gif"
+   ],
+   "repository": "https://github.com/binji/porklike.gb",
+   "website": "https://binji.itch.io/porklikegb",
+   "date": "1633053600"
+  },
+  {
+   "slug": "postbot",
+   "source": "gb",
+   "title": "PostBot",
+   "developer": "Tobias Rojahn",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Puzzle"
+   ],
+   "rom": "PostBot.gb",
+   "size": 65536,
+   "sha256": "65824d3d7df8003f19923b38055a0660c20542cc363894091da661d9d49d13ad",
+   "screenshots": [],
+   "repository": "https://github.com/MasterIV/PostBot"
+  },
+  {
+   "slug": "postie",
+   "source": "gb",
+   "title": "Postie",
+   "developer": "invertedHat",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Platform",
+    "gb-showdown-22"
+   ],
+   "rom": "Postie-1.1.gbc",
+   "size": 262144,
+   "sha256": "a2dfc32e5468fa0a8d2529bfc344528517b7615ad104f264e400c67c5b314a98",
+   "screenshots": [
+    "cover.png",
+    "SuLxOk.gif",
+    "1OGZ2F2.gif",
+    "7yer4m.gif"
+   ],
+   "repository": "https://github.com/inverted-hat/postie",
+   "website": "https://invertedhat.itch.io/postie",
+   "date": "2022-06-12T10:16:00"
+  },
+  {
+   "slug": "deved_potion-panic",
+   "source": "gb",
+   "title": "Potion Panic (Demo)",
+   "developer": "DevEd",
+   "platform": "GBC",
+   "license": "MIT",
+   "tags": [
+    "No AI",
+    "Pixel Art",
+    "2D",
+    "Female Protagonist",
+    "8-Bit",
+    "Platformer"
+   ],
+   "rom": "files/potionpanic_jam.gbc",
+   "size": 262144,
+   "sha256": "86922a48308031d5ca7e79cecbfbe3b4d41c8f094e0c2a5f90b6ced362d708f8",
+   "screenshots": [
+    "cover.png",
+    "screenshots/aAcb4L.png",
+    "screenshots/sXnR7J.png",
+    "screenshots/512Tev.png"
+   ],
+   "repository": "https://codeberg.org/DevEd/potion-panic/src/branch/gbcompo25",
+   "website": "https://deved.itch.io/potion-panic"
+  },
+  {
+   "slug": "plyr0_qulqy",
+   "source": "gb",
+   "title": "qulqy",
+   "developer": "plyr0",
+   "platform": "GBC",
+   "license": "BSD-3-Clause",
+   "tags": [
+    "2D",
+    "8-Bit",
+    "Puzzle",
+    "Singleplayer"
+   ],
+   "rom": "files/qulqy_jam.gbc",
+   "size": 32768,
+   "sha256": "bd133d953b54a86b75464e766ba767182758b1eb14399b8b0aac22ff16d3ee5a",
+   "screenshots": [
+    "cover.png",
+    "screenshots/i4iuyt.png",
+    "screenshots/EJ3L7F.png",
+    "screenshots/xx8TR8.png"
+   ],
+   "repository": "https://codeberg.org/plyr0/qulqy",
+   "website": "https://plyr0.itch.io/qulqy",
+   "date": "2025-08-21T09:32:00"
+  },
+  {
+   "slug": "rebound",
+   "source": "gb",
+   "title": "Rebound",
+   "developer": "DevEd",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "gbcompo21",
+    "Open Source",
+    "gbcompo21-shortlist"
+   ],
+   "rom": "Rebound.gbc",
+   "size": 131072,
+   "sha256": "195765b8ca3b0fb7d37b7b92d0242d6c7e01ec71f27f93e565fa081e449cbb92",
+   "screenshots": [
+    "reb.png",
+    "hjjY3s.png",
+    "mev1Pw.png",
+    "FZSTQ4.png"
+   ],
+   "repository": "https://github.com/DevEd2/ReboundGB/",
+   "website": "https://deved.itch.io/rebound",
+   "date": "1633053600"
+  },
+  {
+   "slug": "renegade-rush",
+   "source": "gb",
+   "title": "Renegade Rush",
+   "developer": "quinnp",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "gbcompo21",
+    "Open Source",
+    "gbcompo21-shortlist"
+   ],
+   "rom": "RenegadeRush.gb",
+   "size": 65536,
+   "sha256": "0511a3de1bb59a5bd8bcf4e1463df7ea03a2aae66f30542b85ee51aa25f527a6",
+   "screenshots": [
+    "1.png",
+    "nnLM3+.png",
+    "o6puoY.png",
+    "iS2_Dv.png"
+   ],
+   "repository": "https://github.com/QuinnPainter/Renegade-Rush",
+   "website": "https://quinnp.itch.io/renegade-rush",
+   "date": "2021-10-01"
+  },
+  {
+   "slug": "rex-run-v1-0",
+   "source": "gb",
+   "title": "Rex Run",
+   "developer": "el_seyf",
+   "platform": "GB",
+   "license": "GPL-3.0",
+   "tags": [],
+   "rom": "rex-run-v1.0.gb",
+   "size": 32768,
+   "sha256": "9e074f66648f709528e4fc908dd979d098d74ab54cb24d09a75fa69d674eccaf",
+   "screenshots": [
+    "rex-run-v1.0.png"
+   ],
+   "repository": "https://github.com/elseyf/rex-run-gb",
+   "date": "2019-10-19"
+  },
+  {
+   "slug": "rex-runner-gb",
+   "source": "gb",
+   "title": "Rex Runner GB",
+   "developer": "The Void",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Platform"
+   ],
+   "rom": "rex-runner.gb",
+   "size": 32768,
+   "sha256": "91bd12159d30e86cf4eb0312f28ff1c394e701085d6a8ca641ed92b2bcc8429c",
+   "screenshots": [
+    "screenshot_00.png",
+    "screenshot_01.png",
+    "screenshot_02.png",
+    "screenshot_03.png"
+   ],
+   "description": "A clone of Google Chrome's popular game built for the Game Boy",
+   "repository": "https://github.com/etdv-thevoid/rex-runner-gb",
+   "date": "2024-08-04"
+  },
+  {
+   "slug": "scorching-light",
+   "source": "gb",
+   "title": "Scorching Light",
+   "developer": "Pasquale 'Pasqui industry' Pignataro",
+   "platform": "GB",
+   "license": "CC-BY-NC-ND-4.0",
+   "tags": [
+    "Adventure"
+   ],
+   "rom": "pasquiindustry_scorchinglight_en_v1_0_1.gb",
+   "size": 262144,
+   "sha256": "52c3669a986b7d720480799a18d9ba717af95ecc7d6ce6650c72a31d3e52d261",
+   "screenshots": [
+    "pasquiindustry_scorchinglight_screenshot_0.png",
+    "pasquiindustry_scorchinglight_screenshot_1.png",
+    "pasquiindustry_scorchinglight_screenshot_2.png",
+    "pasquiindustry_scorchinglight_screenshot_3.png"
+   ],
+   "description": "Scorching Light is a horror-action-platformer Game Boy game with puzzle elements. You play as an individual in a mission to find the light world. Unfortunately, their dreams and hopes will became soon a nightmare.",
+   "date": "2026-7-19"
+  },
+  {
+   "slug": "shock-lobster",
+   "source": "gb",
+   "title": "Shock Lobster",
+   "developer": "tbsp",
+   "platform": "GB",
+   "license": "ZLib",
+   "tags": [
+    "gbcompo21",
+    "Open Source",
+    "gbcompo21-shortlist"
+   ],
+   "rom": "shocklobster.gb",
+   "size": 32768,
+   "sha256": "f14efd0340903b1b00d7e8b4b39687d4bc33355ac7742267ccfddfe92f54a611",
+   "screenshots": [
+    "sh.png",
+    "Ubg+0m.png",
+    "k5Mb8Z.png"
+   ],
+   "repository": "https://github.com/tbsp/shock-lobster",
+   "website": "https://tbsp.itch.io/shock-lobster",
+   "date": "1633053600"
+  },
+  {
+   "slug": "skyland",
+   "source": "gba",
+   "title": "Skyland",
+   "developer": "evanbowman",
+   "platform": "GBA",
+   "license": "MPL-2.0",
+   "tags": [
+    "Open Source",
+    "RPG",
+    "Adventure",
+    "gbajam21"
+   ],
+   "rom": "Skyland.gba",
+   "size": 24693968,
+   "sha256": "1446735f17c00d4a2d369160e7716a0c66ea9ea292f89fdf998783682a044044",
+   "screenshots": [
+    "windmill.gif",
+    "timeline_targetting.png",
+    "screenshot-1.png"
+   ],
+   "repository": "https://github.com/evanbowman/skyland"
+  },
+  {
+   "slug": "snake",
+   "source": "gb",
+   "title": "Snake",
+   "developer": "Yvar de Goffau",
+   "platform": "GB",
+   "license": "WTFPL-2.0",
+   "tags": [
+    "Open Source"
+   ],
+   "rom": "snake.gb",
+   "size": 32768,
+   "sha256": "eda9a5a9455ed13e496abca8fff765122c0f79b624fab736b407fd68c29adf7e",
+   "screenshots": [
+    "screenshot.png"
+   ],
+   "repository": "https://github.com/Yvar-deGoffau/GBSnake"
+  },
+  {
+   "slug": "solar-guard",
+   "source": "gba",
+   "title": "Solar Guard",
+   "developer": "Deft Spade",
+   "platform": "GBA",
+   "license": "GPL-3.0-only",
+   "tags": [
+    "Shooter",
+    "Action",
+    "gbajam21"
+   ],
+   "rom": "Solar_Guard_GBA_JAM_2021.gba",
+   "size": 4272776,
+   "sha256": "cfd07990e0fa05611fb36b3230d68cea4b65ae11482e822b5b6f97a32a8b88b0",
+   "screenshots": [
+    "cover.png",
+    "cVkpdp.png",
+    "xxBs3H.png",
+    "8tfXaP.png"
+   ],
+   "description": "A homebrew Game Boy Advance game made for GBA Jam 2021.",
+   "repository": "https://github.com/Deft-Spade/Solar-Guard",
+   "website": "https://deft-spade.itch.io/solar-guard"
+  },
+  {
+   "slug": "squishy-the-turtle",
+   "source": "gb",
+   "title": "Squishy the Turtle",
+   "developer": "Cppchriscpp",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [],
+   "rom": "squishy-magfest.gb",
+   "size": 131072,
+   "sha256": "ac1e2eff95cdcf71ed931bd16c88f080038977b8b9dcde433bc023ee6b86c021",
+   "screenshots": [
+    "squishy.png"
+   ],
+   "repository": "https://github.com/potatolain/SquishyTheTurtle",
+   "date": "2015-12-14"
+  },
+  {
+   "slug": "superconnard",
+   "source": "gb",
+   "title": "Super Connard",
+   "developer": "furrtek",
+   "platform": "GB",
+   "license": "CC-BY-NC-SA-4.0",
+   "tags": [
+    "Open Source"
+   ],
+   "rom": "sc_prod.gb",
+   "size": 32768,
+   "sha256": "3e81e30535d86b46b5002e9c63bc5ca9b7e6e5e28dbcf3ab81877fd294ef7db8",
+   "screenshots": [
+    "screenshot-1.png",
+    "screenshot-2.png"
+   ],
+   "repository": "http://furrtek.free.fr/superconnard/source.php"
+  },
+  {
+   "slug": "sushi-nights",
+   "source": "gb",
+   "title": "Sushi Nights",
+   "developer": "Zalo",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "gbcompo21",
+    "Open Source",
+    "gbcompo21-shortlist"
+   ],
+   "rom": "SushiNights.gb",
+   "size": 131072,
+   "sha256": "5b3203e60e8815acf75e25c5ae369815da047c0f46b81ad3bcc8513ce7167e25",
+   "screenshots": [
+    "su.png",
+    "CVI9vW.png",
+    "bGNAbw.gif"
+   ],
+   "repository": "https://github.com/Zal0/SushiNights",
+   "website": "https://zalo.itch.io/sushi-nights",
+   "date": "1633053600"
+  },
+  {
+   "slug": "the-hat-chooses-the-wizard",
+   "source": "gba",
+   "title": "The Hat Chooses the Wizard",
+   "developer": "Corwin Kuiper and Gwilym Kuiper",
+   "platform": "GBA",
+   "license": "MPL-2.0",
+   "tags": [
+    "Open Source",
+    "Platform"
+   ],
+   "rom": "the-hat-chooses-the-wizard.gba",
+   "size": 2097152,
+   "sha256": "77d180e4d4668256e7af39403d107ff522bdaa0ede27a206772ac05d5b36a066",
+   "screenshots": [
+    "1.png",
+    "2.png"
+   ],
+   "repository": "https://github.com/agbrs/agb/tree/master/examples/the-hat-chooses-the-wizard",
+   "website": "https://lostimmortal.itch.io/the-hat-chooses-the-wizard"
+  },
+  {
+   "slug": "the-purple-night",
+   "source": "gba",
+   "title": "The purple night",
+   "developer": "Corwin Kuiper and Gwilym Kuiper, with music by Sam Williams",
+   "platform": "GBA",
+   "license": "MPL-2.0",
+   "tags": [
+    "Open Source",
+    "Platform"
+   ],
+   "rom": "the-purple-night.gba",
+   "size": 8388608,
+   "sha256": "646c2a5d3405c82c7f165bfdff99e3ffd372b02f861017da9ec1f623cdfb3edc",
+   "screenshots": [
+    "1.png"
+   ],
+   "repository": "https://github.com/agbrs/agb/tree/master/examples/the-purple-night",
+   "website": "https://lostimmortal.itch.io/the-purple-night"
+  },
+  {
+   "slug": "tobutobugirl",
+   "source": "gb",
+   "title": "Tobu Tobu Girl",
+   "developer": "Tangram Games",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Action"
+   ],
+   "rom": "tobu.gb",
+   "size": 262144,
+   "sha256": "5d3871cae77db2287807e8914fd21f76203e73aa3fec20955489d45cb4571d8f",
+   "screenshots": [],
+   "repository": "https://github.com/SimonLarsen/tobutobugirl",
+   "date": "12/01/2017"
+  },
+  {
+   "slug": "tobutobugirldeluxe",
+   "source": "gb",
+   "title": "Tobu Tobu Girl Deluxe",
+   "developer": "Tangram Games",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Action"
+   ],
+   "rom": "tobudx.gb",
+   "size": 262144,
+   "sha256": "0a0e8018dbbc8d7f8cd99f05e7cdc7b4cc9e358ecfe9377ebfb2291a84c6e310",
+   "screenshots": [
+    "1.png",
+    "2.png",
+    "3.png"
+   ],
+   "repository": "https://github.com/SimonLarsen/tobutobugirl-dx"
+  },
+  {
+   "slug": "trabant",
+   "source": "gb",
+   "title": "Trabant",
+   "developer": "NotImplementedLife",
+   "platform": "GB",
+   "license": "GPL-3.0-only",
+   "tags": [
+    "Simulation",
+    "gbcompo21"
+   ],
+   "rom": "Trabant_1_3.gbc",
+   "size": 32768,
+   "sha256": "d8d89d8972b1282ca30d3d3603bed462ba2bd704d9e767769c373f713d858127",
+   "screenshots": [
+    "cover.png",
+    "GZRy2FB.png",
+    "Wr2BuoJ.png"
+   ],
+   "repository": "https://github.com/NotImplementedLife/Trabant",
+   "website": "https://notimplementedlife.itch.io/trabant"
+  },
+  {
+   "slug": "jeremyelkayam_trogba",
+   "source": "gba",
+   "title": "Trogdor for Game Boy Advance",
+   "developer": "Jeremy Elkayam",
+   "platform": "GBA",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Fangame",
+    "Arcade",
+    "Retro",
+    "Action",
+    "gbawinterjam25"
+   ],
+   "rom": "files/trogba.gba",
+   "size": 4854904,
+   "sha256": "0dffc8fadf30fad67942c35aa5996a2d0aa92da66be585ea52e3b5961770ca36",
+   "screenshots": [
+    "cover.png",
+    "screenshots/iyQSuA.png",
+    "screenshots/XqR6By.gif",
+    "screenshots/ZPuTC7.png"
+   ],
+   "repository": "http://github.com/jeremyelkayam/trogba",
+   "website": "https://jeremyelkayam.itch.io/trogba"
+  },
+  {
+   "slug": "tuff",
+   "source": "gb",
+   "title": "Tuff",
+   "developer": "BonsaiDen",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Open Source",
+    "Platform"
+   ],
+   "rom": "game.gb",
+   "size": 65536,
+   "sha256": "ca28220f7f04460cef5d652a6298989ff00efe92e2a08a67f874bc865d98f7a6",
+   "screenshots": [
+    "1.png"
+   ],
+   "repository": "https://github.com/BonsaiDen/Tuff.gb"
+  },
+  {
+   "slug": "ur4guys",
+   "source": "gb",
+   "title": "U R 4 GUYS",
+   "developer": "Wolfman Digital",
+   "platform": "GBC",
+   "license": "CC-BY-NC-4.0",
+   "tags": [
+    "Arcade",
+    "Action"
+   ],
+   "rom": "ur4guys.gbc",
+   "size": 262144,
+   "sha256": "d13633dc4e32875dd0fe2b23cbdb6045d3b58732f04eb128db74819701c1a22e",
+   "screenshots": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png"
+   ],
+   "description": "You are four guys, but you only have two buttons. An action/arcade game about frantic multitasking. You play as four characters simultaneously. Master the unique controls, climb the leaderboard, and clear the game to unlock a secret.",
+   "date": "2026-06-10"
+  },
+  {
+   "slug": "ucity",
+   "source": "gb",
+   "title": "uCity",
+   "developer": "AntonioND",
+   "platform": "GBC",
+   "license": "GPL-3.0-or-later",
+   "tags": [
+    "Open Source",
+    "RPG",
+    "Adventure"
+   ],
+   "rom": "ucity.gbc",
+   "size": 131072,
+   "sha256": "0d608db175dd8ba22780be5df5fc17bf135876f6964f58ee141e4f8d81c62947",
+   "screenshots": [
+    "screenshot1.png"
+   ],
+   "repository": "https://github.com/AntonioND/ucity"
+  },
+  {
+   "slug": "ucity-advance",
+   "source": "gba",
+   "title": "uCity Advance",
+   "developer": "AntonioND",
+   "platform": "GBA",
+   "license": "GPL-3.0-or-later",
+   "tags": [
+    "Open Source",
+    "RPG",
+    "Adventure",
+    "gbajam21"
+   ],
+   "rom": "ucity-advance-v1.0.1.gba",
+   "size": 1925124,
+   "sha256": "c94413b46c45af5d4ba050f69a53db0df7a4bd5f58b13e347f64f8eed03cff7a",
+   "screenshots": [
+    "screenshot-0.png",
+    "screenshot-1.png",
+    "screenshot-2.png",
+    "screenshot-3.png"
+   ],
+   "repository": "https://github.com/AntonioND/ucity-advance"
+  },
+  {
+   "slug": "unstoppable-knight",
+   "source": "gb",
+   "title": "Unstoppable Knight",
+   "developer": "Rafagars",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "gbcompo21"
+   ],
+   "rom": "knight2.gb",
+   "size": 32768,
+   "sha256": "42637b68a3d2806062ba410eb848e7ff2c021829a0fb616d15e3b56643f241fc",
+   "screenshots": [
+    "cover.png",
+    "O5lH8M.png",
+    "20Ji9w.png",
+    "ULT68e.png"
+   ],
+   "description": "A short and simple Game Boy game",
+   "repository": "https://github.com/Rafagars/Unstoppable-Knight-GB",
+   "website": "https://rafagars.itch.io/unstoppable-knight"
+  },
+  {
+   "slug": "waternet",
+   "source": "gb",
+   "title": "Waternet",
+   "developer": "Willems Davy",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "puzzle",
+    "open-source"
+   ],
+   "rom": "waternet.gbc",
+   "size": 32768,
+   "sha256": "76bfa37e0db237d5d50a3084fca9a876592aaabfd6a9533adadd2d356998423d",
+   "screenshots": [
+    "title_gbc.png",
+    "mode_select.png",
+    "rotate_gbc.png",
+    "title_dmg.png"
+   ],
+   "description": "A pipe-connecting puzzle game based on the Net and Netslide puzzles from Simon Tatham's Portable Puzzle Collection. In every mode the goal is to connect all the pipes so that water can flow through them from the source. There are three game modes: Rotate, where each pipe is turned in place; Slide, where whole rows and columns are shifted using the arrows around the board; and Roslid, which combin…",
+   "repository": "https://github.com/joyrider3774/waternet",
+   "website": "https://joyrider3774.itch.io/waternet",
+   "date": "2022-04-11"
+  },
+  {
+   "slug": "wyrmhole",
+   "source": "gb",
+   "title": "WYRMHOLE",
+   "developer": "quinnp",
+   "platform": "GB",
+   "license": "MIT",
+   "tags": [
+    "Shooter",
+    "gb-showdown-22"
+   ],
+   "rom": "Wyrmhole.gb",
+   "size": 32768,
+   "sha256": "a5e07f89119ee9c93aa50ec1ff828b2441781fa9b1a137f03af7b6c53ce03252",
+   "screenshots": [
+    "cover.png",
+    "3CzsYl.png",
+    "QM4jhv.png"
+   ],
+   "description": "A fast-paced tunnel shooter for Game Boy",
+   "repository": "https://github.com/QuinnPainter/Wyrmhole",
+   "website": "https://quinnp.itch.io/wyrmhole",
+   "date": "2022-06-12T10:00:00"
+  },
+  {
+   "slug": "xniq",
+   "source": "gba",
+   "title": "xniq",
+   "developer": "exelotl, Rik, Pyro_Pyro",
+   "platform": "GBA",
+   "license": "MIT",
+   "tags": [
+    "Puzzle",
+    "gbajam21"
+   ],
+   "rom": "xniq-alpha.gba",
+   "size": 1436448,
+   "sha256": "49da35070ebfc3760a07354a0f90a68c16bd0590046cc99d8a7dfcd947563cc1",
+   "screenshots": [
+    "cover.png",
+    "I240lS.png",
+    "42FpQtF.png",
+    "aEyGgh.png"
+   ],
+   "description": "a CROSSNIQ clone for the GBA (alpha)",
+   "repository": "https://git.sr.ht/~exelotl/xniq",
+   "website": "https://exelotl.itch.io/xniq"
+  }
+ ]
+}

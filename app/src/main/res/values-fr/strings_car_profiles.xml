@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cars_group">Mes voitures</string>
+    <string name="cars_group_detail">Des réglages propres à chaque voiture</string>
+    <string name="cars_intro">myCar se souvient des voitures auxquelles il se connecte. Activez les réglages propres d’une voiture : elle prend une copie des réglages actuels, puis les changements pour toutes les voitures ne la touchent plus, et ce que vous changez pour elle lui reste : taille de l’écran, apparence, pages, apps, musique et son.</string>
+    <string name="cars_none">Pas encore de voiture. Après un trajet avec myCar, la voiture apparaît ici.</string>
+    <string name="cars_unnamed">Voiture sans nom</string>
+    <string name="cars_connected_now">Connectée maintenant</string>
+    <string name="cars_last_drive">Dernier trajet : %1$s</string>
+    <string name="cars_own_on">Réglages propres</string>
+    <string name="cars_own_off">Comme toutes les voitures</string>
+    <string name="cars_own_detail">Activés, cette voiture garde sa propre copie des réglages : les changements pour toutes les voitures ne la touchent pas. Désactivés, elle utilise les réglages de toutes les voitures.</string>
+    <string name="cars_name">Nom</string>
+    <string name="cars_name_detail">Laissez vide pour le nom que la voiture se donne.</string>
+    <string name="cars_route_same">Comme toutes les voitures (%1$s)</string>
+    <string name="cars_edit_screen">Changer l’écran de cette voiture</string>
+    <string name="cars_edit_screen_detail">Taille, apparence, fond d’écran, pages, à côté de la carte, apps, bouton Jolly</string>
+    <string name="cars_edit_busy">Pendant un trajet, vous changez les réglages de la voiture connectée.</string>
+    <string name="cars_clear">Repartir des réglages de toutes les voitures</string>
+    <string name="cars_clear_detail">Ses réglages deviennent une copie de ceux de toutes les voitures, tels qu’ils sont maintenant</string>
+    <string name="cars_clear_confirm">Remplacer les réglages de %1$s par une copie de ceux de toutes les voitures ?</string>
+    <string name="cars_clear_yes">Remplacer</string>
+    <string name="cars_forget">Oublier cette voiture</string>
+    <string name="cars_forget_detail">Son nom, ses réglages propres et son audio. myCar s’en souvient de nouveau au prochain trajet.</string>
+    <string name="cars_forget_confirm">Oublier %1$s ?</string>
+    <string name="cars_forget_yes">Oublier</string>
+    <string name="cars_banner_editing">%1$s : ce que vous changez ici vaut pour cette voiture seulement.</string>
+    <string name="cars_banner_driving">%1$s est connectée et a des réglages propres : ce que vous changez ici vaut pour cette voiture seulement.</string>
+    <string name="cars_banner_all">Pour toutes les voitures, sauf celles qui ont des réglages propres : %1$s.</string>
+    <string name="settings_audio_my_cars">Les voitures qui ont des réglages propres dans Mes voitures gardent leur audio.</string>
+    <string name="car_settings_this_car">Réglages de cette voiture</string>
+    <string name="car_settings_this_car_all">Comme toutes les voitures</string>
+    <string name="car_settings_this_car_own">Propres</string>
+    <string name="car_settings_this_car_note">%1$s : ce que vous changez désormais reste à cette voiture. Sur le téléphone, Paramètres &gt; Mes voitures.</string>
+</resources>

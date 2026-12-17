@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="car_settings_map_suggestions">Προτάσεις του χάρτη στην εκκίνηση</string>
+    <string name="car_settings_map_suggestions_detail">Όταν είναι απενεργοποιημένες, η εφαρμογή χάρτη ανοίγει μόνο με τον χάρτη: η λίστα προτάσεων περιμένει πίσω από ένα κουμπί πάνω στον χάρτη.</string>
+    <string name="car_map_suggestions_open">Προτάσεις</string>
+</resources>

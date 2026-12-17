@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_app_icon_title">应用图标</string>
+    <string name="settings_app_icon_note">手机的启动器可能要过一会儿才会显示新图标。如果主屏幕上还留着 myCar 的旧图标，请将其移除，再从应用列表中重新添加 myCar。</string>
+    <string name="settings_app_icon_after_drive">myCar 未连接车辆时才能更换</string>
+    <string name="app_icon_classic">经典</string>
+    <string name="app_icon_black_white">黑白</string>
+    <string name="app_icon_white">白色</string>
+    <string name="app_icon_monokai">Monokai</string>
+    <string name="app_icon_roger">Roger</string>
+</resources>

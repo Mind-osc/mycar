@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_app_icon_title">Icône de l\'app</string>
+    <string name="settings_app_icon_note">Le lanceur du téléphone peut mettre un moment à afficher la nouvelle icône. Si l\'ancienne icône de myCar reste sur l\'écran d\'accueil, retirez-la et ajoutez à nouveau myCar depuis la liste des apps.</string>
+    <string name="settings_app_icon_after_drive">Modifiable quand myCar n\'est pas connecté à la voiture</string>
+    <string name="app_icon_classic">Classique</string>
+    <string name="app_icon_black_white">Noir et blanc</string>
+    <string name="app_icon_white">Blanc</string>
+    <string name="app_icon_monokai">Monokai</string>
+    <string name="app_icon_roger">Roger</string>
+</resources>

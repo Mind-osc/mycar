@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>myCar: download e richieste</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a maintainer's morning glance, calm and exact, like a newspaper's graphics desk.
+   IDEA: myCar's own car screen: raised panels on a dark ground, one blue accent.
+   PICTURE: the downloads of every version along time, with the newest one lit.
+   COLOUR and TYPE: myCar's palette (black, #1C1C1E panels, #3D8BFF) and its font, Inter.
+   LAYOUT: finding and Aggiorna on top, widgets, the two charts, then who waits for an answer. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#EEEEF1,#000);--panel:light-dark(#fff,#1C1C1E);--panel2:light-dark(#F4F4F6,#2A2A2D);
+  --line:light-dark(#DCDCE0,#3A3A3C);--ink:light-dark(#111114,#fff);--ink2:light-dark(#5F5F66,#9A9AA0);
+  --accent:light-dark(#1F6FEB,#3D8BFF);--muted:light-dark(#8A8A92,#9A9AA0);--ok:light-dark(#1A8F45,#32D46B);
+  --warn:light-dark(#9A6300,#FFB020);--shadow:light-dark(rgba(0,0,0,.08),rgba(0,0,0,.5))}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:clamp(16px,3vw,36px) max(4vw,12px) 48px}
+header{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+h1{font-size:clamp(28px,4.4vw,46px);line-height:1.05;margin:0;text-wrap:balance;font-weight:700;letter-spacing:-.03em}
+.sub{color:var(--ink2);margin:8px 0 0}
+button,.btn{font:600 16px Inter,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:14px;border:0;cursor:pointer;
+  background:var(--accent);color:#fff;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button:disabled{opacity:.6;cursor:progress}
+.btn.ghost{background:var(--panel2);color:var(--ink)}
+.panel{background:var(--panel);border-radius:24px;padding:20px;box-shadow:0 2px 8px var(--shadow);border-top:1px solid light-dark(transparent,rgba(255,255,255,.06))}
+.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));margin-bottom:8px}
+.k{font-size:14px;color:var(--ink2);margin:0}
+.big{font-size:clamp(40px,6vw,60px);font-weight:700;line-height:1;letter-spacing:-.04em;margin:6px 0 4px;font-variant-numeric:tabular-nums}
+.mid{font-size:30px;font-weight:700;line-height:1.1;margin:6px 0 4px;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--ink2);margin:0}
+.up{color:var(--ok);font-weight:600}
+.last4{display:grid;gap:6px;margin-top:10px}
+.row{display:grid;grid-template-columns:4.6em 1fr 3.4em;gap:8px;align-items:center;font-size:14px}
+.row b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:10px;border-radius:5px;background:var(--panel2);overflow:hidden}.bar i{display:block;height:100%;border-radius:5px;background:var(--muted)}
+.row.now .bar i{background:var(--accent)}
+.charts{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));margin-bottom:28px}
+h2{font-size:20px;margin:0 0 4px;letter-spacing:-.02em}
+.fig{position:relative;height:300px;margin-top:12px}.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--panel);font-size:13px;line-height:1.35;padding:6px 9px;border-radius:9px;white-space:nowrap;opacity:0;transform:translate(-50%,-110%);transition:opacity .12s}
+.tip.on{opacity:1}
+details{margin-top:12px}summary{cursor:pointer;color:var(--accent);font-weight:600;min-height:44px;display:flex;align-items:center}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto;max-height:340px}
+.empty{color:var(--ink2);padding:24px 0;text-align:center}
+section.req{margin-top:8px}
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:28px 0 10px}
+.sec h2{font-size:24px}.sec .count{color:var(--ink2);font-size:15px}
+.cards{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.card{display:flex;flex-direction:column;gap:8px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:14px;color:var(--ink2)}
+.tag{font-size:13px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--panel2);color:var(--ink)}
+.tag.gh{color:var(--accent)}.tag.hint{color:var(--ok)}
+.who{font-weight:600;color:var(--ink)}
+.where{font-weight:600;font-size:16px;margin:0;overflow-wrap:anywhere}
+.text{margin:0;font-size:15px;color:var(--ink);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.card .btn{align-self:flex-start;margin-top:auto;min-height:44px}
+.status{font-size:14px;color:var(--ink2);margin:6px 0 0}
+.err{color:var(--warn)}
+.lock{max-width:440px;margin:12vh auto 0;display:grid;gap:14px}
+.lock h1{font-size:clamp(28px,6vw,38px)}
+.lock input[type=password]{font:16px Inter,system-ui,sans-serif;min-height:48px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);width:100%}
+.lock input:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.lock label{display:flex;gap:10px;align-items:center;min-height:44px;color:var(--ink2);font-size:15px}
+.lock input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
+.hidden{display:none!important}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+footer{margin-top:36px;font-size:14px;color:var(--ink2)}
+footer a{color:var(--accent)}
+@media(max-width:600px){.panel{padding:16px;border-radius:20px}.fig{height:240px}}
+@media(prefers-reduced-motion:reduce){.tip{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <form class="panel lock" id="lock">
+    <h1>myCar: download e richieste</h1>
+    <p class="note">Pagina privata. Scrivi la frase che hai salvato come segreto <b>STATS_KEY</b> nel repository.</p>
+    <input type="password" id="pass" autocomplete="current-password" placeholder="Frase segreta" aria-label="Frase segreta" required>
+    <label><input type="checkbox" id="remember" checked> Ricordala su questo dispositivo</label>
+    <button type="submit" id="open">Apri</button>
+    <p class="note err" id="lock-msg" role="alert"></p>
+  </form>
+  <div id="dash" class="hidden">
+  <header>
+    <div>
+      <h1 id="title">myCar: download e richieste</h1>
+      <p class="sub" id="subtitle">Sto leggendo GitHub e il forum…</p>
+    </div>
+    <div>
+      <div class="actions"><button id="refresh" type="button">Aggiorna</button><button id="logout" type="button" class="btn ghost">Esci</button></div>
+      <p class="status" id="status"></p>
+    </div>
+  </header>
+
+  <div class="grid" id="widgets">
+    <div class="panel" id="w-latest"><p class="k">Ultima versione</p><p class="big" id="latest-n">—</p><p class="note" id="latest-note"></p></div>
+    <div class="panel" id="w-last4"><p class="k">Ultime 4 versioni</p><div class="last4" id="last4"></div></div>
+    <div class="panel" id="w-total"><p class="k">Tutte le versioni</p><p class="mid" id="total-n">—</p><p class="note" id="total-note"></p></div>
+    <div class="panel" id="w-wait"><p class="k">Aspettano una tua risposta</p><p class="mid" id="wait-n">—</p><p class="note" id="wait-note"></p></div>
+  </div>
+
+  <div class="charts">
+    <div class="panel" id="chart-versions">
+      <h2>Download di ogni versione</h2>
+      <p class="note">Una barra per versione, in ordine di uscita. In blu l'ultima.</p>
+      <div class="fig" id="fig-versions"><svg id="svg-versions" role="img" aria-label="Download per versione"></svg><div class="tip" id="tip-versions"></div></div>
+      <details><summary>Tabella delle versioni</summary><div class="scroll"><table><thead><tr><th>Versione</th><th>Uscita</th><th class="n">Download</th></tr></thead><tbody id="table-versions"></tbody></table></div></details>
+    </div>
+    <div class="panel" id="chart-time">
+      <h2 id="time-title">Andamento nel tempo</h2>
+      <p class="note" id="time-note"></p>
+      <div class="fig" id="fig-time"><svg id="svg-time" role="img" aria-label="Download nel tempo"></svg><div class="tip" id="tip-time"></div></div>
+    </div>
+  </div>
+
+  <section class="req" id="requests"></section>
+
+  <footer>
+    <p>GitHub si legge in diretta a ogni Aggiorna (al massimo 60 letture l'ora da questo indirizzo). Il forum di GrapheneOS non si lascia leggere da altre pagine: lo copia ogni 30 minuti il workflow <a href="https://github.com/SirioNero/MyCar/actions/workflows/stats.yml">Stats</a>, che tiene anche lo storico dei download.</p>
+    <p>Una richiesta è risolta quando, dopo il suo ultimo messaggio, rispondi tu: sul forum con un tuo messaggio che menziona la persona (@nome o Rispondi), su GitHub con un commento o chiudendo la issue.</p>
+    <p>I dati del forum e lo storico sono cifrati con la tua frase (AES-256): senza, questa pagina non mostra niente.</p>
+  </footer>
+  </div>
+</div>
+<script src="logic.js"></script>
+<script>
+{
+  const OWNER = 'SirioNero', REPO = 'SirioNero/MyCar';
+  const $ = (id) => document.getElementById(id);
+  const nf = new Intl.NumberFormat('it-IT');
+  const rtf = new Intl.RelativeTimeFormat('it', { numeric: 'auto' });
+  const dayFmt = new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'short' });
+  const fullFmt = new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  const timeFmt = new Intl.DateTimeFormat('it-IT', { hour: '2-digit', minute: '2-digit' });
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const short = (tag) => tag.replace(/^v/, '').replace(/-alpha$/, '');
+  const safeUrl = (u) => (/^https:\/\//.test(u) ? u : '#');
+  const signed = (n) => (n < 0 ? `−${nf.format(-n)}` : `+${nf.format(n)}`);
+
+  function ago(iso) {
+    const s = (Date.parse(iso) - Date.now()) / 1000;
+    const a = Math.abs(s);
+    if (a < 3600) return rtf.format(Math.round(s / 60), 'minute');
+    if (a < 86400) return rtf.format(Math.round(s / 3600), 'hour');
+    return rtf.format(Math.round(s / 86400), 'day');
+  }
+  function since(iso) {
+    const h = (Date.now() - Date.parse(iso)) / 3600e3;
+    if (h < 1) return 'nella prima ora';
+    if (h < 48) return `in ${Math.round(h)} ${Math.round(h) === 1 ? 'ora' : 'ore'}`;
+    return `in ${Math.round(h / 24)} giorni`;
+  }
+
+  async function getJson(url) {
+    const r = await fetch(url, { cache: 'no-store' });
+    if (!r.ok) {
+      const reset = r.headers.get('x-ratelimit-reset');
+      const err = new Error(r.status === 403 && reset ? `limite di GitHub, di nuovo dalle ${timeFmt.format(new Date(reset * 1000))}` : `${r.status}`);
+      throw err;
+    }
+    return r.json();
+  }
+  const KEY = 'mycar-stats-pass';
+  let passphrase = null;
+  function remembered() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function remember(p) { try { if (p) localStorage.setItem(KEY, p); else localStorage.removeItem(KEY); } catch (e) { /* private mode */ } }
+
+  // data.enc is `openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -salt`: "Salted__", 8 bytes
+  // of salt, then the text; key and IV are the 48 bytes PBKDF2 gives for the passphrase and salt.
+  async function decrypt(buf, pass) {
+    const raw = new Uint8Array(buf);
+    if (new TextDecoder().decode(raw.slice(0, 8)) !== 'Salted__') throw new Error('format');
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveBits']);
+    const bits = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: raw.slice(8, 16), iterations: 200000, hash: 'SHA-256' }, base, 384));
+    const key = await crypto.subtle.importKey('raw', bits.slice(0, 32), 'AES-CBC', false, ['decrypt']);
+    const plain = await crypto.subtle.decrypt({ name: 'AES-CBC', iv: bits.slice(32) }, key, raw.slice(16));
+    return JSON.parse(new TextDecoder().decode(plain));
+  }
+  async function bundle(pass) {
+    const r = await fetch(`data.enc?t=${Date.now()}`, { cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status === 404 ? 'missing' : String(r.status));
+    try { return await decrypt(await r.arrayBuffer(), pass); } catch (e) { throw new Error('wrong'); }
+  }
+  async function gh(path) { return getJson(`https://api.github.com/repos/${REPO}/${path}`); }
+  async function ghAll(path, pages) {
+    let out = [];
+    for (let p = 1; p <= pages; p++) {
+      const batch = await gh(`${path}${path.includes('?') ? '&' : '?'}per_page=100&page=${p}`);
+      out = out.concat(batch);
+      if (batch.length < 100) break;
+    }
+    return out;
+  }
+
+  const state = { releases: [], history: null, forum: null, gh: null, errors: [] };
+
+  async function load() {
+    $('refresh').disabled = true;
+    $('status').textContent = 'Aggiorno…';
+    state.errors = [];
+    const sinceIso = new Date(Date.now() - 150 * 864e5).toISOString();
+    const [data, rel, issues, comments] = await Promise.all([
+      bundle(passphrase).catch((e) => { state.errors.push(e.message === 'wrong' ? 'dati cifrati con un\'altra frase' : 'dati del workflow non trovati'); return null; }),
+      ghAll('releases', 3).catch((e) => { state.errors.push(`download: ${e.message}`); return null; }),
+      ghAll(`issues?state=all&since=${sinceIso}`, 3).catch((e) => { state.errors.push(`issue: ${e.message}`); return null; }),
+      ghAll(`issues/comments?since=${sinceIso}&sort=created&direction=asc`, 5).catch(() => null),
+    ]);
+    const history = data ? data.history : null, forum = data ? data.forum : null;
+    state.history = history;
+    state.forum = forum;
+    state.releases = rel ? MyCarStats.releaseRows(rel) : (history ? history.releases : []);
+    if (!rel && history) state.errors.push(`download dello storico (${ago(history.updatedAt)})`);
+    state.gh = issues && comments ? MyCarStats.githubPending(issues, comments, OWNER, state.releases) : null;
+    if (issues && !comments) state.errors.push('commenti di GitHub non letti');
+    if (forum && forum.error) state.errors.push('forum non letto all\'ultimo giro');
+    render();
+    $('refresh').disabled = false;
+    const bits = [`Aggiornato alle ${timeFmt.format(new Date())}`];
+    if (forum) bits.push(`forum copiato ${ago(forum.fetchedAt)}`);
+    $('status').textContent = bits.join(' · ');
+    if (state.errors.length) {
+      const e = document.createElement('span');
+      e.className = 'err';
+      e.textContent = ` · Non letto: ${state.errors.join(', ')}`;
+      $('status').append(e);
+    }
+  }
+
+  function requests() {
+    const forum = state.forum ? MyCarStats.forumPending(state.forum, 120) : [];
+    const ghp = state.gh ? state.gh.pending : [];
+    const all = forum.concat(ghp).sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
+    return {
+      reply: all.filter((x) => x.kind === 'reply'),
+      thanks: all.filter((x) => x.kind === 'thanks'),
+      mention: all.filter((x) => x.kind === 'mention'),
+      waiting: state.gh ? state.gh.waiting.sort((a, b) => Date.parse(a.at) - Date.parse(b.at)) : [],
+    };
+  }
+
+  function render() {
+    const rel = state.releases;
+    const req = requests();
+    if (rel.length) {
+      const latest = rel[rel.length - 1];
+      const total = rel.reduce((s, r) => s + r.downloads, 0);
+      const top = rel.reduce((a, b) => (b.downloads > a.downloads ? b : a));
+      $('title').textContent = `myCar ${short(latest.tag)}: ${nf.format(latest.downloads)} download ${since(latest.published)}`;
+      const waitN = req.reply.length;
+      $('subtitle').textContent = waitN
+        ? `${waitN} ${waitN === 1 ? 'richiesta aspetta' : 'richieste aspettano'} una tua risposta. In tutto ${nf.format(total)} download.`
+        : `Nessuno aspetta una tua risposta. In tutto ${nf.format(total)} download.`;
+      $('latest-n').textContent = nf.format(latest.downloads);
+      const day = deltaDay(latest.tag);
+      $('latest-note').innerHTML = `${esc(short(latest.tag))}, uscita ${esc(ago(latest.published))}` + (day != null ? ` · <span class="up">${esc(signed(day))} nelle ultime 24 ore</span>` : '');
+      const last4 = rel.slice(-4).reverse();
+      const max4 = Math.max(1, ...last4.map((r) => r.downloads));
+      $('last4').innerHTML = last4.map((r, i) => `<div class="row${i === 0 ? ' now' : ''}"><span>${esc(short(r.tag))}</span><span class="bar"><i style="width:${(r.downloads / max4 * 100).toFixed(1)}%"></i></span><b>${esc(nf.format(r.downloads))}</b></div>`).join('');
+      $('total-n').textContent = nf.format(total);
+      const totalDay = deltaTotal();
+      $('total-note').innerHTML = `${rel.length} versioni · la più scaricata è la ${esc(short(top.tag))} (${esc(nf.format(top.downloads))})` + (totalDay != null ? ` · <span class="up">${esc(signed(totalDay))} in 24 ore</span>` : '');
+      $('table-versions').innerHTML = rel.slice().reverse().map((r) => `<tr><td>${esc(short(r.tag))}</td><td>${esc(dayFmt.format(new Date(r.published)))}</td><td class="n">${esc(nf.format(r.downloads))}</td></tr>`).join('');
+    }
+    $('wait-n').textContent = String(req.reply.length);
+    const fN = req.reply.filter((x) => x.source === 'forum').length;
+    $('wait-note').textContent = `${fN} sul forum, ${req.reply.length - fN} su GitHub` + (req.thanks.length ? ` · ${req.thanks.length} solo ringraziamenti` : '');
+    drawVersions();
+    drawTime();
+    renderRequests(req);
+  }
+
+  function snapshots() {
+    const list = state.history ? state.history.snapshots.slice() : [];
+    if (state.releases.length) {
+      const c = {};
+      state.releases.slice(-6).forEach((r) => { c[r.tag] = r.downloads; });
+      list.push({ at: new Date().toISOString(), total: state.releases.reduce((s, r) => s + r.downloads, 0), c, live: true });
+    }
+    return list;
+  }
+  function before(list, hours) {
+    const cut = Date.now() - hours * 3600e3;
+    let found = null;
+    for (const s of list) if (!s.live && Date.parse(s.at) <= cut) found = s;
+    return found;
+  }
+  function deltaTotal() {
+    const list = snapshots();
+    const old = before(list, 24);
+    return old ? list[list.length - 1].total - old.total : null;
+  }
+  function deltaDay(tag) {
+    const list = snapshots();
+    const old = before(list, 24);
+    if (!old) return null;
+    const now = list[list.length - 1].c[tag];
+    const then = old.c && old.c[tag] != null ? old.c[tag] : (state.releases.find((r) => r.tag === tag) && Date.parse(state.releases.find((r) => r.tag === tag).published) > Date.parse(old.at) ? 0 : null);
+    return now != null && then != null ? now - then : null;
+  }
+
+  // ---- Charts ----
+  function axisTicks(max) {
+    const step = Math.pow(10, Math.floor(Math.log10(Math.max(1, max))));
+    const nice = [1, 2, 5, 10].map((m) => m * step).find((s) => max / s <= 5) || step * 10;
+    const out = [];
+    for (let v = 0; v <= max + nice * 0.001; v += nice) out.push(v);
+    if (out[out.length - 1] < max) out.push(out[out.length - 1] + nice);
+    return out;
+  }
+
+  function drawVersions() {
+    const svg = $('svg-versions'), tip = $('tip-versions'), rel = state.releases;
+    const W = svg.clientWidth, H = svg.clientHeight;
+    if (!W || !rel.length) { svg.innerHTML = ''; return; }
+    const narrow = W < 520;
+    const L = narrow ? 34 : 44, R = 6, T = 22, B = 30;
+    const ticks = axisTicks(Math.max(...rel.map((r) => r.downloads)));
+    const max = ticks[ticks.length - 1];
+    const step = (W - L - R) / rel.length;
+    const bw = Math.max(2, Math.min(28, step - 2));
+    const y = (v) => T + (H - T - B) * (1 - v / max);
+    let s = '';
+    for (const t of ticks) s += `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)" stroke-width="1"/><text x="${L - 8}" y="${y(t) + 4}" text-anchor="end" font-size="12" fill="var(--ink2)">${esc(nf.format(t))}</text>`;
+    let lastMonth = '';
+    const labelled = new Set();
+    const sorted = rel.map((r, i) => [r.downloads, i]).sort((a, b) => b[0] - a[0]).slice(0, narrow ? 2 : 3).map((x) => x[1]);
+    sorted.concat([rel.length - 1]).forEach((i) => labelled.add(i));
+    rel.forEach((r, i) => {
+      const x = L + i * step + (step - bw) / 2;
+      const top = y(r.downloads), h = Math.max(0, H - B - top);
+      const latest = i === rel.length - 1;
+      const rad = Math.min(4, bw / 2, h);
+      s += `<path d="M${x},${H - B}V${top + rad}q0,-${rad} ${rad},-${rad}h${bw - 2 * rad}q${rad},0 ${rad},${rad}V${H - B}Z" fill="${latest ? 'var(--accent)' : 'var(--muted)'}"/>`;
+      if (labelled.has(i)) s += `<text x="${x + bw / 2}" y="${top - 6}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">${esc(short(r.tag))}</text>`;
+      const d = new Date(r.published);
+      const m = `${d.getFullYear()}-${d.getMonth()}`;
+      if (m !== lastMonth) {
+        lastMonth = m;
+        s += `<text x="${x}" y="${H - 8}" font-size="12" fill="var(--ink2)">${esc(dayFmt.format(d))}</text>`;
+      }
+    });
+    s += `<line x1="${L}" x2="${W - R}" y1="${H - B}" y2="${H - B}" stroke="var(--ink2)" stroke-width="1"/>`;
+    s += `<rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent" id="hit-versions"/>`;
+    svg.innerHTML = s;
+    const hit = svg.querySelector('#hit-versions');
+    const show = (ev) => {
+      const rect = svg.getBoundingClientRect();
+      const i = Math.max(0, Math.min(rel.length - 1, Math.floor((ev.clientX - rect.left - L) / step)));
+      const r = rel[i];
+      tip.textContent = `${short(r.tag)} · ${nf.format(r.downloads)} download · ${dayFmt.format(new Date(r.published))}`;
+      tip.style.left = `${Math.max(90, Math.min(W - 90, L + i * step + step / 2))}px`;
+      tip.style.top = `${y(r.downloads)}px`;
+      tip.classList.add('on');
+    };
+    hit.addEventListener('pointermove', show);
+    hit.addEventListener('pointerdown', show);
+    hit.addEventListener('pointerleave', () => tip.classList.remove('on'));
+  }
+
+  function drawTime() {
+    const svg = $('svg-time'), tip = $('tip-time');
+    const list = snapshots();
+    const days = MyCarStats.perDay(list);
+    const W = svg.clientWidth, H = svg.clientHeight;
+    if (!W) return;
+    const narrow = W < 520;
+    const L = narrow ? 40 : 50, R = 10, T = 16, B = 30;
+    if (days.length >= 2) {
+      $('time-title').textContent = 'Download al giorno';
+      $('time-note').textContent = 'Nuovi download di tutte le versioni, giorno per giorno, dallo storico del workflow Stats.';
+      const data = days.slice(-60);
+      const ticks = axisTicks(Math.max(...data.map((d) => d.value)));
+      const max = ticks[ticks.length - 1];
+      const step = (W - L - R) / data.length, bw = Math.max(2, Math.min(28, step - 2));
+      const y = (v) => T + (H - T - B) * (1 - v / max);
+      let s = '';
+      for (const t of ticks) s += `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L - 8}" y="${y(t) + 4}" text-anchor="end" font-size="12" fill="var(--ink2)">${esc(nf.format(t))}</text>`;
+      const every = Math.ceil(data.length / (narrow ? 4 : 7));
+      data.forEach((d, i) => {
+        const x = L + i * step + (step - bw) / 2, top = y(d.value), h = Math.max(0, H - B - top), rad = Math.min(4, bw / 2, h);
+        s += `<path d="M${x},${H - B}V${top + rad}q0,-${rad} ${rad},-${rad}h${bw - 2 * rad}q${rad},0 ${rad},${rad}V${H - B}Z" fill="var(--accent)"/>`;
+        if (i % every === 0) s += `<text x="${x + bw / 2}" y="${H - 8}" text-anchor="middle" font-size="12" fill="var(--ink2)">${esc(dayFmt.format(new Date(d.at)))}</text>`;
+      });
+      s += `<line x1="${L}" x2="${W - R}" y1="${H - B}" y2="${H - B}" stroke="var(--ink2)"/><rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent" id="hit-time"/>`;
+      svg.innerHTML = s;
+      const hit = svg.querySelector('#hit-time');
+      const show = (ev) => {
+        const rect = svg.getBoundingClientRect();
+        const i = Math.max(0, Math.min(data.length - 1, Math.floor((ev.clientX - rect.left - L) / step)));
+        tip.textContent = `${dayFmt.format(new Date(data[i].at))} · +${nf.format(data[i].value)} download`;
+        tip.style.left = `${Math.max(80, Math.min(W - 80, L + i * step + step / 2))}px`;
+        tip.style.top = `${y(data[i].value)}px`;
+        tip.classList.add('on');
+      };
+      hit.addEventListener('pointermove', show);
+      hit.addEventListener('pointerdown', show);
+      hit.addEventListener('pointerleave', () => tip.classList.remove('on'));
+      return;
+    }
+    $('time-title').textContent = 'Download totali nel tempo';
+    if (list.length < 2) {
+      $('time-note').textContent = 'Lo storico parte con la prima corsa del workflow Stats: da lì un punto ogni 30 minuti, e dopo due giorni i download giorno per giorno.';
+      svg.innerHTML = '';
+      return;
+    }
+    $('time-note').textContent = 'Totale di tutte le versioni a ogni lettura. Dopo due giorni di storico diventano i download giorno per giorno.';
+    const t0 = Date.parse(list[0].at), t1 = Math.max(t0 + 60e3, Date.parse(list[list.length - 1].at));
+    const lo = Math.min(...list.map((p) => p.total)), hi = Math.max(...list.map((p) => p.total));
+    const pad = Math.max(2, Math.round((hi - lo) * 0.2));
+    const ticks = axisTicks(hi + pad - Math.max(0, lo - pad)).map((v) => v + Math.max(0, lo - pad));
+    const vmin = ticks[0], vmax = ticks[ticks.length - 1];
+    const x = (t) => L + (W - L - R) * (t - t0) / (t1 - t0);
+    const y = (v) => T + (H - T - B) * (1 - (v - vmin) / (vmax - vmin || 1));
+    let s = '';
+    for (const t of ticks) s += `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L - 8}" y="${y(t) + 4}" text-anchor="end" font-size="12" fill="var(--ink2)">${esc(nf.format(Math.round(t)))}</text>`;
+    const pts = list.map((p) => `${x(Date.parse(p.at)).toFixed(1)},${y(p.total).toFixed(1)}`);
+    s += `<polyline points="${pts.join(' ')}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>`;
+    const lastP = list[list.length - 1];
+    s += `<circle cx="${x(Date.parse(lastP.at))}" cy="${y(lastP.total)}" r="5" fill="var(--accent)" stroke="var(--panel)" stroke-width="2"/>`;
+    s += `<text x="${L}" y="${H - 8}" font-size="12" fill="var(--ink2)">${esc(fullFmt.format(new Date(t0)))}</text><text x="${W - R}" y="${H - 8}" text-anchor="end" font-size="12" fill="var(--ink2)">ora</text>`;
+    s += `<line x1="${L}" x2="${W - R}" y1="${H - B}" y2="${H - B}" stroke="var(--ink2)"/><line id="cross" x1="0" x2="0" y1="${T}" y2="${H - B}" stroke="var(--ink2)" stroke-dasharray="3 3" opacity="0"/><rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent" id="hit-time"/>`;
+    svg.innerHTML = s;
+    const hit = svg.querySelector('#hit-time'), cross = svg.querySelector('#cross');
+    const show = (ev) => {
+      const rect = svg.getBoundingClientRect();
+      const t = t0 + (ev.clientX - rect.left - L) / (W - L - R) * (t1 - t0);
+      let best = list[0];
+      for (const p of list) if (Math.abs(Date.parse(p.at) - t) < Math.abs(Date.parse(best.at) - t)) best = p;
+      const px = x(Date.parse(best.at));
+      cross.setAttribute('x1', px); cross.setAttribute('x2', px); cross.setAttribute('opacity', '1');
+      tip.textContent = `${best.live ? 'ora' : fullFmt.format(new Date(best.at))} · ${nf.format(best.total)} download`;
+      tip.style.left = `${Math.max(90, Math.min(W - 90, px))}px`;
+      tip.style.top = `${y(best.total)}px`;
+      tip.classList.add('on');
+    };
+    hit.addEventListener('pointermove', show);
+    hit.addEventListener('pointerdown', show);
+    hit.addEventListener('pointerleave', () => { tip.classList.remove('on'); cross.setAttribute('opacity', '0'); });
+  }
+
+  // ---- Requests ----
+  function card(x) {
+    const src = x.source === 'forum'
+      ? `<span class="tag">Forum GrapheneOS</span>`
+      : `<span class="tag gh">GitHub ${x.pr ? 'PR' : '#'}${esc(x.number)}</span>`;
+    const more = x.count > 1 ? ` · ${esc(x.count)} messaggi` : '';
+    const to = x.to && x.to.length ? ` · risponde a ${esc(x.to.join(', '))}` : '';
+    const opening = x.opening ? ' · ha aperto la issue' : '';
+    const hint = x.released ? `<span class="tag hint">La ${esc(x.released)} promessa è uscita: chiedi se ora va</span>` : '';
+    const who = x.kind === 'waiting' ? `Tocca a <span class="who">${esc(x.user)}</span> · tua risposta ${esc(ago(x.at))}` : `<span class="who">${esc(x.user)}</span> · ${esc(ago(x.at))}${more}${to}${opening}`;
+    const label = x.kind === 'waiting' ? 'Apri la issue' : (x.source === 'forum' ? 'Apri il messaggio' : 'Apri su GitHub');
+    return `<article class="panel card"><div class="meta">${src}${hint}</div><p class="where">${esc(x.where)}</p><div class="meta">${who}</div>${x.text ? `<p class="text">${esc(x.text)}</p>` : ''}<a class="btn ghost" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${label}</a></article>`;
+  }
+  function block(id, title, note, items, empty) {
+    const body = items.length ? `<div class="cards">${items.map(card).join('')}</div>` : `<p class="empty">${esc(empty)}</p>`;
+    return `<div id="${id}"><div class="sec"><h2>${esc(title)}</h2><span class="count">${items.length ? esc(note) : ''}</span></div>${body}</div>`;
+  }
+  function renderRequests(req) {
+    let s = block('req-reply', `Da rispondere (${req.reply.length})`, 'Domande e problemi, i più recenti prima', req.reply, 'Nessuno aspetta una tua risposta.');
+    if (req.thanks.length) s += block('req-thanks', `Solo ringraziamenti (${req.thanks.length})`, 'Non chiedono niente: rispondi se ti va', req.thanks, '');
+    if (req.mention.length) s += block('req-mention', `myCar nominata altrove (${req.mention.length})`, 'Altre discussioni del forum dove si parla di myCar e non hai ancora scritto', req.mention, '');
+    s += block('req-waiting', `In attesa di loro (${req.waiting.length})`, 'Issue aperte dove hai risposto per ultimo, le più vecchie prima', req.waiting, 'Nessuna issue aperta aspetta qualcuno.');
+    $('requests').innerHTML = s;
+  }
+
+  async function unlock(pass, save) {
+    $('open').disabled = true;
+    $('lock-msg').textContent = '';
+    try {
+      await bundle(pass);
+    } catch (e) {
+      $('open').disabled = false;
+      if (e.message === 'wrong') { remember(null); $('lock-msg').textContent = 'Frase sbagliata.'; return; }
+      if (e.message !== 'missing') { $('lock-msg').textContent = 'I dati non si leggono adesso: riprova tra poco.'; return; }
+    }
+    passphrase = pass;
+    if (save) remember(pass);
+    $('lock').classList.add('hidden');
+    $('dash').classList.remove('hidden');
+    $('open').disabled = false;
+    load();
+  }
+  $('lock').addEventListener('submit', (ev) => { ev.preventDefault(); unlock($('pass').value, $('remember').checked); });
+  $('logout').addEventListener('click', () => {
+    remember(null); passphrase = null; $('pass').value = '';
+    $('dash').classList.add('hidden'); $('lock').classList.remove('hidden');
+  });
+  $('refresh').addEventListener('click', load);
+  const ro = new ResizeObserver(() => { drawVersions(); drawTime(); });
+  ro.observe($('fig-versions'));
+  ro.observe($('fig-time'));
+  const saved = remembered();
+  if (saved) unlock(saved, true);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_app_icon_title">Icona dell\'app</string>
+    <string name="settings_app_icon_note">Il launcher del telefono può metterci un momento a mostrare la nuova icona. Se la vecchia icona di myCar resta nella schermata Home, toglila e aggiungi di nuovo myCar dall\'elenco delle app.</string>
+    <string name="settings_app_icon_after_drive">Si può cambiare quando myCar non è collegata all\'auto</string>
+    <string name="app_icon_classic">Classica</string>
+    <string name="app_icon_black_white">Bianco e nero</string>
+    <string name="app_icon_white">Bianca</string>
+    <string name="app_icon_monokai">Monokai</string>
+    <string name="app_icon_roger">Roger</string>
+</resources>

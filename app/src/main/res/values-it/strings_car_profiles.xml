@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cars_group">Le mie auto</string>
+    <string name="cars_group_detail">Impostazioni proprie per ogni auto</string>
+    <string name="cars_intro">myCar ricorda le auto a cui si collega. Accendi le impostazioni proprie di un\'auto: prende una copia di quelle di adesso, e da lì in poi le modifiche per tutte le auto non la toccano, e quello che cambi per lei resta suo: dimensione dello schermo, aspetto, pagine, app, musica e audio.</string>
+    <string name="cars_none">Ancora nessuna auto. Dopo un viaggio con myCar, l\'auto compare qui.</string>
+    <string name="cars_unnamed">Auto senza nome</string>
+    <string name="cars_connected_now">Collegata ora</string>
+    <string name="cars_last_drive">Ultimo viaggio: %1$s</string>
+    <string name="cars_own_on">Impostazioni proprie</string>
+    <string name="cars_own_off">Come tutte le auto</string>
+    <string name="cars_own_detail">Accese, quest\'auto tiene una sua copia delle impostazioni: le modifiche per tutte le auto non la toccano. Spente, usa le impostazioni di tutte le auto.</string>
+    <string name="cars_name">Nome</string>
+    <string name="cars_name_detail">Lascialo vuoto per il nome che l\'auto si dà da sola.</string>
+    <string name="cars_route_same">Come tutte le auto (%1$s)</string>
+    <string name="cars_edit_screen">Cambia lo schermo di quest\'auto</string>
+    <string name="cars_edit_screen_detail">Dimensione, aspetto, sfondo, pagine, accanto alla mappa, app, tasto Jolly</string>
+    <string name="cars_edit_busy">Durante un viaggio cambi le impostazioni dell\'auto collegata.</string>
+    <string name="cars_clear">Riparti dalle impostazioni di tutte le auto</string>
+    <string name="cars_clear_detail">Le sue impostazioni diventano una copia di quelle di tutte le auto, come sono adesso</string>
+    <string name="cars_clear_confirm">Sostituire le impostazioni di %1$s con una copia di quelle di tutte le auto?</string>
+    <string name="cars_clear_yes">Sostituisci</string>
+    <string name="cars_forget">Dimentica quest\'auto</string>
+    <string name="cars_forget_detail">Il nome, le impostazioni proprie e l\'audio. myCar la ricorda di nuovo al prossimo viaggio.</string>
+    <string name="cars_forget_confirm">Dimenticare %1$s?</string>
+    <string name="cars_forget_yes">Dimentica</string>
+    <string name="cars_banner_editing">%1$s: quello che cambi qui vale solo per quest\'auto.</string>
+    <string name="cars_banner_driving">%1$s è collegata e ha impostazioni proprie: quello che cambi qui vale solo per quest\'auto.</string>
+    <string name="cars_banner_all">Per tutte le auto, tranne quelle con impostazioni proprie: %1$s.</string>
+    <string name="settings_audio_my_cars">Le auto con impostazioni proprie in Le mie auto tengono il loro audio.</string>
+    <string name="car_settings_this_car">Impostazioni di quest\'auto</string>
+    <string name="car_settings_this_car_all">Come tutte le auto</string>
+    <string name="car_settings_this_car_own">Proprie</string>
+    <string name="car_settings_this_car_note">%1$s: quello che cambi da qui in poi resta di quest\'auto. Sul telefono, Impostazioni &gt; Le mie auto.</string>
+</resources>

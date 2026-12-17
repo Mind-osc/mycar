@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="car_settings_map_suggestions">Suggestions de la carte au départ</string>
+    <string name="car_settings_map_suggestions_detail">Désactivées, l\'app de carte s\'ouvre sur la carte seule : sa liste de suggestions attend derrière un bouton sur la carte.</string>
+    <string name="car_map_suggestions_open">Suggestions</string>
+</resources>

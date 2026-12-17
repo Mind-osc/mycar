@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cars_group">Meus carros</string>
+    <string name="cars_group_detail">Configurações próprias para cada carro</string>
+    <string name="cars_intro">O myCar lembra dos carros aos quais se conecta. Ative as configurações próprias de um carro: ele recebe uma cópia das atuais, e a partir daí as mudanças para todos os carros não o afetam, e o que você mudar para ele fica com ele: tamanho da tela, aparência, páginas, apps, música e som.</string>
+    <string name="cars_none">Ainda não há carros. Depois de uma viagem com o myCar, o carro aparece aqui.</string>
+    <string name="cars_unnamed">Carro sem nome</string>
+    <string name="cars_connected_now">Conectado agora</string>
+    <string name="cars_last_drive">Última viagem: %1$s</string>
+    <string name="cars_own_on">Configurações próprias</string>
+    <string name="cars_own_off">Igual a todos os carros</string>
+    <string name="cars_own_detail">Ativadas, este carro guarda sua própria cópia das configurações: as mudanças para todos os carros não o afetam. Desativadas, ele usa as configurações de todos os carros.</string>
+    <string name="cars_name">Nome</string>
+    <string name="cars_name_detail">Deixe vazio para o nome que o carro dá a si mesmo.</string>
+    <string name="cars_route_same">Igual a todos os carros (%1$s)</string>
+    <string name="cars_edit_screen">Mudar a tela deste carro</string>
+    <string name="cars_edit_screen_detail">Tamanho, aparência, plano de fundo, páginas, ao lado do mapa, apps, botão Jolly</string>
+    <string name="cars_edit_busy">Durante uma viagem, você muda as configurações do carro conectado.</string>
+    <string name="cars_clear">Recomeçar das configurações de todos os carros</string>
+    <string name="cars_clear_detail">As configurações dele passam a ser uma cópia das de todos os carros, como estão agora</string>
+    <string name="cars_clear_confirm">Substituir as configurações de %1$s por uma cópia das de todos os carros?</string>
+    <string name="cars_clear_yes">Substituir</string>
+    <string name="cars_forget">Esquecer este carro</string>
+    <string name="cars_forget_detail">O nome, as configurações próprias e o áudio. O myCar lembra dele de novo na próxima viagem.</string>
+    <string name="cars_forget_confirm">Esquecer %1$s?</string>
+    <string name="cars_forget_yes">Esquecer</string>
+    <string name="cars_banner_editing">%1$s: o que você mudar aqui vale só para este carro.</string>
+    <string name="cars_banner_driving">%1$s está conectado e tem configurações próprias: o que você mudar aqui vale só para este carro.</string>
+    <string name="cars_banner_all">Para todos os carros, exceto os que têm configurações próprias: %1$s.</string>
+    <string name="settings_audio_my_cars">Os carros com configurações próprias em Meus carros mantêm o áudio deles.</string>
+    <string name="car_settings_this_car">Configurações deste carro</string>
+    <string name="car_settings_this_car_all">Igual a todos os carros</string>
+    <string name="car_settings_this_car_own">Próprias</string>
+    <string name="car_settings_this_car_note">%1$s: o que você mudar a partir de agora fica com este carro. No celular, Configurações &gt; Meus carros.</string>
+</resources>

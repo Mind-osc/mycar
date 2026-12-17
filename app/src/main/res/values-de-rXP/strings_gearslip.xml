@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Changes ported from Gearslip 0.3.32-0.3.40 -->
+<resources>
+    <!-- In the car, a button of AntennaPod in the full-screen player (media/CarMedia.kt,
+         withNextChapter): goes to the podcast episode's next chapter. Short: it is also
+         the button's description, and its text when AntennaPod's icon can't be shown -->
+    <string name="car_player_next_chapter">Kurs aufs nächste Kapitel</string>
+    <!-- Phone, Settings > Connection (ui/PhoneAddressRow.kt): the phone's own Bluetooth address,
+         written by hand (Android hides it from apps), sent to a car already paired with the phone.
+         The row's title, the line under it when none is written, the line under the field in its
+         dialog (where Android shows it: use the names Android gives these pages in your language),
+         and the error when what's written isn't an address. The line and the dialog's say who it's
+         for, and that other cars, told it, may stop taking the phone's music over Bluetooth -->
+    <string name="settings_phone_bt_address">Bluetooth-Adresse deines Telefons</string>
+    <string name="settings_phone_bt_address_off">Nicht festgelegt. Nur für ein Schiff, das dem Telefon das Bluetooth kappt oder die Leinen loswirft, wenn myCar es entert. Mit ihr nehmen andere Schiffe die Musik des Telefons vielleicht nicht mehr über Bluetooth an.</string>
+    <string name="settings_phone_bt_address_hint">In den Android-Einstellungen &gt; Über das Telefon (bei manchen Telefonen unter Status): Bluetooth-Adresse. myCar sagt sie einem Schiff, das schon mit dem Telefon gekoppelt ist. Nur für ein Schiff, das dem Telefon das Bluetooth kappt oder die Leinen loswirft, wenn myCar es entert: Andere Schiffe nehmen die Musik des Telefons dann vielleicht nicht mehr über Bluetooth an.</string>
+    <!-- Phone, Settings > Connection (ui/PhoneAddressRow.kt): the line under the row when the address
+         is written but myCar no longer tells it to some car, because told it, that car stopped taking
+         the phone's music over Bluetooth (car/PhoneAddressCheck.kt). %1$s is the address -->
+    <string name="settings_phone_bt_address_not_told">%1$s. myCar sagt sie Schiffen nicht, die mit ihr die Musik des Telefons nicht mehr über Bluetooth annahmen.</string>
+    <!-- Phone, a card on Home (ui/PhoneAddressCard.kt) once myCar stopped telling a car the phone's
+         Bluetooth address, until OK: its title and text. Settings > Connection as the app names them,
+         and "save" as its Save button says it -->
+    <string name="phone_address_not_told_title">myCar sagt dem Schiff die Adresse des Telefons nicht mehr</string>
+    <string name="phone_address_not_told_text">Das Schiff nahm die Musik des Telefons über Bluetooth an, hörte aber damit auf, als myCar ihm die Bluetooth-Adresse des Telefons sagte (Takelage &gt; Entern). myCar sagt sie ihm nicht mehr: Ab dem nächsten Törn kann das Schiff die Musik des Telefons wieder über Bluetooth annehmen. Kappt das Schiff danach das Bluetooth des Telefons oder wirft die Leinen los, bunkere die Adresse erneut.</string>
+    <!-- In the car, a toast once the car is stopped, at the drive where myCar found that telling the car
+         the phone's Bluetooth address took the phone's music over Bluetooth away. Like the card, it says
+         what the car can do again from the next drive, not where the music will go: the sound route
+         (Automatic) decides that -->
+    <string name="car_phone_address_not_told">Dieses Schiff nimmt die Musik des Telefons nicht mehr über Bluetooth an, seit es die Adresse des Telefons kennt. myCar sagt sie ihm nicht mehr: Ab dem nächsten Törn kann es die Musik wieder über Bluetooth annehmen.</string>
+</resources>

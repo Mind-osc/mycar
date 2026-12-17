@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.8.2-alpha -->
+    <string-array name="changelog_58">
+        <item>手机上的 Spotify 登录（设置 &gt; 音乐 &gt; “在手机上登录”）输入邮箱后不再停在“Oops! Something went wrong”：页面现在以手机浏览器的身份出现，Spotify 会放行。已经登录了？那就什么都不变。</item>
+    </string-array>
+    <!-- 0.8.1-alpha -->
+    <string-array name="changelog_57">
+        <item>Roger：气泡现在浮在地图和各页面上方，不再挤开任何东西：地图应用的卡片和按钮、地图旁的播放器和各页面都留在原处，就像没有气泡一样。气泡挡住了按钮？按住它再拖开即可。</item>
+        <item>地图旁的播放器：控件下方的玻璃更透明了；开启视频封面（Spotify Web）时，下面流动的是视频本身，不再是静止的封面。</item>
+        <item>“启动时显示地图建议”（设置，在车上或手机上的 车机屏幕 中）：关闭后，地图应用（例如 Vela）只显示地图；建议列表收在左上角的“建议”按钮后面。</item>
+    </string-array>
+    <!-- 0.8.0-alpha -->
+    <string-array name="changelog_56">
+        <item>我的汽车：myCar 会记住它连接过的每辆车，每辆车都可以有自己的设置（手机上在 设置 &gt; 我的汽车，车上在设置顶部）。开启后，这辆车会复制一份当前的设置，此后你为所有汽车做的更改不会影响它。它的音频也归它自己：一辆车用蓝牙，另一辆用自动。</item>
+        <item>停靠栏放在你想要的位置：车机屏幕的左侧或右侧，或者顶部或底部（设置 &gt; 停靠栏位置，在车上或手机上的 车机屏幕 中）。移动时地图和屏幕保持不变，每辆车都可以有自己的位置。</item>
+        <item>Roger：完全没有栏。停靠栏的每个按钮都变成屏幕上的一个气泡，由它的图标填满：按住一个，拖到任何地方，地图上也可以。离开主页面时，它们会聚成底部的一个大气泡，远离应用列表；回来时再飞回你放的位置。选择 Roger 会播放一段简短的欢迎动画。</item>
+        <item>手机上为 0.8 准备了全新的介绍，包含自 0.7 以来的新功能：你的车、停靠栏、Jolly 按钮、游戏、通话气泡、为其他应用服务的 Cinema 以及应用图标。</item>
+    </string-array>
+    <!-- 0.7.9-alpha -->
+    <string-array name="changelog_55">
+        <item>地图旁的页面上也能玩游戏：把页面的一部分设为“游戏”，或在“地图旁显示”中选择游戏（那里默认仍是音乐）。你上次玩的游戏就在那里直接玩，不用打开“游戏”，点它的箭头可以换一个。</item>
+        <item>游戏开始时，正在播放的音乐会继续：游戏在音乐之上保持静音，直到你用它栏上的按钮打开声音。</item>
+        <item>车上每个游戏旁边的“用手机操控”会把手机打开为游戏手柄（锁屏上也可以），车机屏幕只显示画面。在手机上点“在这里玩”，整个游戏就回到手机上。</item>
+        <item>“地图旁显示”现在也可以选“不显示，仅地图”。另外，如果车上的无线适配器结束了行程却保持蓝牙连接（例如显示倒车影像时），车不会再一直断开：打开“自动无线连接”后，myCar 会在 20 秒后重新等待它。</item>
+        <item>Jolly 按钮可以用你选的颜色和图标（在车上长按它，或在手机上的“设置 &gt; 车机屏幕 &gt; 颜色和图标”），点一下还会有个小动画。手机上 myCar 的图标也能换：经典、黑白、白色、Monokai 或 Roger，在“设置 &gt; 常规 &gt; 应用图标”。</item>
+    </string-array>
+    <!-- 0.7.8-alpha -->
+    <string-array name="changelog_54">
+        <item>新应用：游戏。在车机屏幕或手机上玩 Game Boy、Game Boy Color 和 Game Boy Advance 游戏，可以用屏幕上的按键、汽车的按键和旋钮，或手柄。游戏在 myCar 里用 mGBA 模拟器运行，每个游戏都会从你离开的地方继续。</item>
+        <item>一键获取免费游戏（车上的“免费游戏”，或手机上的“设置 &gt; 游戏”），也可以用“从手机添加游戏”加入你自己的 .gb、.gbc 和 .gba 文件。你不要求，就不会下载任何东西。</item>
+        <item>在手机上，“在车机屏幕上玩”会在两块屏幕上打开游戏，手机变成手柄。“仅停车时玩游戏”已开启：车辆行驶时游戏会等待，乘客可以在手机上玩。也可以用语音打开游戏。</item>
+    </string-array>
+
+    <!-- 0.7.7-alpha -->
+    <string-array name="changelog_53">
+        <item>车上的网页可以请求手机的位置，例如 Cinema 中的 ABRP 网站：你在车机屏幕上回答，手机上的“设置 &gt; Cinema”会列出你允许过的网站，可以撤回。</item>
+        <item>接受证书后立刻没了回应的车机（例如 2021 款起亚 Telluride 的车机）会换一种方式尝试：拔下数据线再插上。</item>
+        <item>无线连接：当 Android 不让 myCar 使用网络时（“屏蔽未使用 VPN 的所有连接”，或 GrapheneOS 上的“网络”权限），myCar 会在几秒内说明。</item>
+        <item>Audiobookshelf 等只把媒体库留给 Google 的应用，现在仍可控制，不会自行关闭。</item>
+        <item>语音：Canary 模型在可用内存较少的手机上也能加载，准备得更早，数据线或 WLAN 短暂断开时也会保留。</item>
+    </string-array>
+
+    <!-- 0.7.6-alpha -->
+    <string-array name="changelog_52">
+        <item>需要在仪表盘（方向盘后面的表盘）上显示每个转弯图片的车辆，现在能收到图片了，且只按它们要求的频率发送：MG ZS 2024 以前在路线一开始时就会断开连接。如果某辆车在路线开始时仍连续两次断开连接，myCar 将不再向它发送转弯，并会告诉你；可在车上的“设置 &gt; 连接”中重新发送。</item>
+        <item>Cinema 可以播放 NewPipe 及类似应用中的视频：把“myCar · Cinema”选为外部播放器，或把链接分享给 myCar。分享来的网页或家庭网络中的视频，只有在你于车机屏幕上同意后才会打开。</item>
+        <item>应用网格也可以作为一个列表上下滑动（“应用网格”，在车上的设置中或在手机的“设置 &gt; 车机屏幕”中），车上的设置在整个行程中都会停留在你离开时的位置，不再跳回顶部。</item>
+        <item>如果某辆车得知手机的蓝牙地址后就不再通过蓝牙播放手机的音乐，myCar 会停止把地址告诉这辆车，并告诉你。</item>
+    </string-array>
+
+    <!-- 0.7.5-alpha -->
+    <string-array name="changelog_51">
+        <item>无线连接：如果手机上的 VPN 让 myCar 连不上车辆的 Wi-Fi，myCar 现在会在几秒内于主屏和通知中说明，并告诉你如何解决。</item>
+        <item>拒绝 myCar 的应用（例如 ABRP）现在会用简单的话说明原因，显示红色 X，并且不再自行启动。</item>
+    </string-array>
+
+    <!-- 0.7.4-alpha -->
+    <string-array name="changelog_50">
+        <item>停靠栏的麦克风上方新增 Jolly 按钮：点一下即执行你选的操作：呼叫联系人、与 AI 对话、在 Home Assistant 中执行操作（场景、灯、大门）、前往某地、给助手下达指令或打开应用。长按即可更改，在车上或在手机的“设置 &gt; 车机屏幕”中都能改。用不着？在那里关闭它，停靠栏就和以前一样。</item>
+        <item>正在进行的通话现在会变成一个小气泡，显示在所有屏幕上方，直到通话结束，上面有对方的照片、通话时长和一个红色挂断按钮。点一下打开“电话”；按住可拖到任意位置，之后的通话也会停在那里。</item>
+        <item>Spotify Web：地图旁播放器封面上的按钮可开启视频封面：带 Canvas 的歌曲会用循环短视频代替封面，直到你再点一下这个按钮（也可在设置中更改）。如果没有出现视频，请在 Spotify 中打开一次“Now playing view”，并选择其中的 Canvas 视图。</item>
+        <item>分屏画面（地图和音乐、地图旁的应用、页面）现在是柔和的圆角面板，浮在壁纸之上。</item>
+        <item>无线启动：地址与车辆相近的家庭 Wi-Fi 不会再让启动拖上几分钟；车辆的无线适配器重启时，myCar 会立即重新开始；适配器的蓝牙连上几秒后，myCar 会再次呼叫它。</item>
+        <item>新增“在手机播放前保留车上的收音机”：通过 myCar 传输声音时，车辆会一直停留在自己的收音机（DAB+、FM）上，直到手机播放内容。</item>
+        <item>切换到车上的收音机后，地图的语音、网页或助手不会再把它抢走；语音导航、回答和聆听提示音只会暂时调低收音机音量，之后再交还，和 Android Auto 一样。</item>
+        <item>通过 myCar 传输声音时，如果车辆暂时占用扬声器（播报自己的语音或通知），手机的音乐会暂停，之后再继续播放，而不是在没人听到的情况下播放。</item>
+        <item>Spotify Web 会在行程开始时自动开始播放，即使页面还在加载时车机再次按下播放也不例外。</item>
+        <item>手机的语音无法出声时，myCar 会显示回答，并在几秒内恢复音乐；手机上 myCar 设置里的“语音”会告诉你缺少哪种语音。大型语音模型只在较长的行程中加载，而且只在手机内存足够时加载。</item>
+        <item>如果 Home Assistant 的语音助手丢失了它的对话代理，myCar 会改问一个仍然存在的语音助手，或告诉你需要修复什么。</item>
+        <item>屏幕共享会让手机屏幕保持常亮，让手机的方向与车上的画面一致，让音乐在车上继续播放，并告诉你如何回到 myCar。</item>
+        <item>使用数据线时：手机正在充电却没有车辆响应时，myCar 主屏会告诉你该检查什么（在 GrapheneOS 上是 USB-C port 设置），首次设置也会说明每种车载音频选项的含义。</item>
+        <item>屏幕竖置的车辆在提供竖向画面时会得到竖向画面，“屏幕适配”也不再显示“没有匹配的车辆配置”。</item>
+        <item>用 Morphe 修改过、但不接受 myCar 的 Waze 会显示红色 X，车上也会告诉你要在补丁中添加什么。</item>
+        <item>来自 Gearslip：车载应用在车机屏幕上的提醒（Waze 会询问危险是否仍在）、启动时会停住的较老款 Hyundai、语音没有启动时会恢复的语音导航、让行程结束后自行重新播放的音乐再次暂停、Metrolist 的“喜欢”按钮和 AntennaPod 的“下一章”按钮，以及你在蓝牙设置中给车辆起的名字。</item>
+        <item>音乐走蓝牙时屏幕一直黑屏的车辆（例如 Mitsubishi Mirage 2024）会在 5 秒后获得画面，myCar 认识的车辆则会立即获得；无线启动前会停住的 Toyota 车机会收到它们等待的回应；对于有需要的车辆，可以在“设置 &gt; 连接”中填写手机的蓝牙地址。</item>
+        <item>会话报告会说明车辆是否已关闭、是否停止了响应，或是否在行驶中断开了它的 Wi-Fi。</item>
+    </string-array>
+
+    <!-- 0.7.3-alpha -->
+    <string-array name="changelog_49">
+        <item>myCar 内置的 Xonos 现在使用 Xonos 0.1.55 的引擎：打开艺人时不再先加载其全部歌曲（打开“全部歌曲”时才加载），车上的菜单会等待 Music Assistant，而不是显示空文件夹。</item>
+        <item>当 Music Assistant 在你的手机上（Xonos 应用中）运行时：播放、切歌和选歌会等待它重新启动，最多一分钟，而不是提示未连接。</item>
+        <item>Xonos 更稳定：出故障的音频解码器会被替换，登录会在过期前续期；Spotify 若因一段已无人收听的播放而在 Music Assistant 中被占用，在没有其他播放器使用时会被释放（需管理员账户）。</item>
+        <item>如果在没有网络时或通话期间关闭了车辆，网络恢复或通话结束后 Xonos 不再从手机扬声器开始播放。</item>
+        <item>在车上选择专辑或播放列表后，播放器不再一直显示它们的名称，而会显示正在播放的歌曲。没有封面的歌曲现在显示 Xonos 的歌曲图标。</item>
+    </string-array>
+
+    <!-- 0.7.2-alpha -->
+    <string-array name="changelog_48">
+        <item>当车辆的蓝牙音乐尚未连接时，自动播放不再从你口袋里手机的扬声器播放：它最多等待一分钟，期间你选择的暂停或歌曲会被保留。</item>
+    </string-array>
+
+    <!-- 0.7.1-alpha -->
+    <string-array name="changelog_47">
+        <item>行驶中车辆的 Wi-Fi 断开又恢复时，或车辆连接时 myCar 仍在锁定的手机上开着，地图不再一片漆黑、没有你的位置。</item>
+        <item>使用海盗腔时，语音和电话号码重新跟随你手机所在的国家或地区。</item>
+    </string-array>
+
+    <!-- 0.7.0-alpha -->
+    <string-array name="changelog_46">
+        <item>修复了一个会关闭 myCar 并断开连接的崩溃：在 Plancia 页面上点一下后切换到地图或应用网格、由 Plancia 应用接替它，或更换主题时出现。</item>
+        <item>海盗腔：在“设置 &gt; 语言”中，myCar 的每段文字都用海盗的说法，仍是你的语言。航向由我们自己决定。</item>
+        <item>新的动态壁纸 myCar · 叛逆：海浪之中，一艘挂着骷髅旗的帆船熬过每一场风暴。</item>
+        <item>如果 myCar 自行关闭，下次启动时会在日志中写明 Android 关闭它的原因（崩溃、内存、无响应），以便修复。</item>
+        <item>语音模型一次只加载一个，行程结束后不再加载；在第一条指令之前，只有内存充裕时才预先加载。</item>
+        <item>迷你播放器：在小屏幕上会出现在避开地图按钮的位置，放在按钮下方时会自动挪开一点，地图上变淡的按钮也不再抢走本该给地图的点按。</item>
+        <item>歌词：每首歌都从第一行开始，另一首歌的现场版也不再带来它的歌词。</item>
+        <item>Spotify 和其他音乐服务：“播放……”最多等待页面 25 秒；如果你在此期间换了音乐，仍在等待的播放不会开始。</item>
+        <item>选择车上的收音机会停止 Cinema 或浏览器中正在播放的视频或电台，它们也不会自行重新开始。自动播放只在声音有通往汽车的途径时才开始播放音乐。</item>
+        <item>助手：较长问题中的“下一首”“暂停”或“停止”不再切换歌曲；回复消息时能听到“不要发送”和“取消”；紧接在另一条音乐指令之前的暂停不再取消那条指令。</item>
+        <item>“新功能”会等通话结束后再出现；通话期间，地图旁的页面及其菜单位于通话栏下方。</item>
+        <item>在行程中更改 myCar 的语言，车机屏幕会立即改变；在 Android 12 和 13 上，行程中打开 myCar 会让地图重新获得位置。</item>
+    </string-array>
+    <!-- 0.6.9-alpha -->
+    <string-array name="changelog_45">
+        <item>全屏地图上的迷你播放器：关闭地图旁的播放器后，地图上会浮现一个小播放器，带封面、上一首、播放或暂停和下一首。按住它并拖到任意位置；点 X 可在本次行程中隐藏（点按停靠栏中的歌曲可找回播放器），也可以在设置中关闭。</item>
+        <item>歌词找到的次数多得多：去掉标题中的“Remastered”“feat.”“Live”以及电台和视频添加的名称，并逐一核对结果，绝不会显示别的歌的歌词。纯音乐会注明；myCar 内的 Xonos 优先使用 Music Assistant 的歌词。</item>
+        <item>没有歌词的歌曲会显示一行简短提示，而不是空白面板；在地图旁，播放器会自动回来。</item>
+        <item>手机锁屏放在口袋里时，地图也能获得你的位置：车辆一连接，myCar 就会获取位置。如果 Android 仍然拒绝，车辆会在停车时告诉你。</item>
+        <item>地图一开始就是最终宽度：从行程开始就为音乐预留栏位，地图不会绘制两次。</item>
+        <item>自动播放默认开启，地图旁的播放器还新增了“特大”尺寸（大 40%）。</item>
+        <item>切歌时不会再出现“Spotify 正在其他设备上播放”。</item>
+    </string-array>
+    <string-array name="changelog_44">
+        <item>从车机应用网格中隐藏应用：长按它并选择“从应用网格中隐藏”。可在“设置”&gt;“隐藏的应用”中恢复，也可在手机上恢复（“车机屏幕”&gt;“车机应用网格中的应用”）。</item>
+        <item>在 myCar 中使用 Spotify 或其他音乐服务时，“隐藏手机上的 Spotify 应用”让网格中只保留一个 Spotify；它的固定图标和地图旁的选择都会转到 myCar 中的那个。</item>
+        <item>地图旁的播放器有三种大小：小、中、大（分别大 10% 和 20%），可在车机设置和手机上选择。</item>
+        <item>通话期间各屏幕会移到通话栏下方，返回、标签页和停止按钮都能点到；来电响铃时会关闭语音助手。</item>
+        <item>自动连接：手机放在口袋里时，行程结束后 myCar 仍会继续等待汽车；重新尝试时不再显示红色卡片；关闭 myCar 会停止正在进行的启动。</item>
+        <item>说明真实原因的消息：无线连接时的证书或汽车日期问题、卡住的数据线启动（并说明该怎么做），以及无法绘制的车机屏幕（myCar 会关闭连接并说明原因，而不是黑屏）。</item>
+        <item>声音：语音导航跟随每辆车的音频方式，通话时保持安静；汽车切换到收音机时 Cinema 会暂停，通话结束后再开始播放。</item>
+        <item>语音：只有在所需的模型都下载完毕后，手机才会显示助手已就绪；首次设置会再次提供下载语音。</item>
+        <item>音乐变化时地图保持不动：播放器栏会等几秒再关闭，这样 Vela 和其他地图能保留它们的画面，在播放器旁边它们绘制的区域也正确了。</item>
+        <item>myCar 里的 Spotify 和其他音乐服务：打开后播放其播放栏里的歌曲，自动播放会等页面准备好，汽车屏幕重建后音乐继续播放，Spotify 在其他设备上播放时 myCar 会告诉你。</item>
+        <item>助手：从提问到回答只暂停一次，来电响铃时不聆听，手机的语音引擎停止后下次行程声音会恢复，共享屏幕时按语音键会回到 myCar。</item>
+        <item>另外：歌词的 X 会恢复播放器，地图旁的新选择会立即显示，汽车的返回键会关闭“新功能”和蓝牙卡片，登录音乐服务后会显示“完成”。即使手机使用其他语言，汽车屏幕也会使用为 myCar 选择的语言。</item>
+    </string-array>
+    <string-array name="changelog_43">
+        <item>手机上的 Spotify 登录页不再是黑屏：页面能正常显示和填写，所有音乐服务都一样。</item>
+        <item>车机键盘的粘贴可以用了：键盘保持打开，你在手机上复制的内容会进入输入框。</item>
+        <item>浏览器和 Cinema 按页面的真实高度显示：YouTube 底部栏、Cookie 提示和整窗页面都像在浏览器里一样显示。</item>
+        <item>自动连接：手机放在口袋里等车时保持唤醒，会用整整一分钟尝试连接汽车，没有作答就关闭的“允许”不再永久关闭它。</item>
+        <item>手机的 WLAN 关闭时，myCar 会立即说明；在 Android 17 上会请求汽车 WLAN 所需的本地网络权限。</item>
+        <item>对 Android 的询问说了“不”之后音乐到不了车上：播放器和手机主屏会提示，并提供“重新询问”。</item>
+        <item>Xonos 作为车上音乐时，助手的回答和朗读的消息在车上播放；Xonos 之后开始的内容从第一秒就能听到。</item>
+        <item>驾驶时：整个通话期间下一个转弯都留在停靠栏中，新功能介绍会等车停下再显示，返回键在音乐列表中返回上一级文件夹，方向盘上的播放键不再打断电影。</item>
+        <item>连接失败不再暂停手机音乐，语音模型在车上出现第一张画面之后才加载，启动更轻快。</item>
+        <item>myCar 内的 Plancia 和 Xonos 在长隧道之后仍然保留，不再交给各自的应用；即使 GPS 失去信号，行驶中 Cinema 也会继续遮住视频。</item>
+    </string-array>
+    <string-array name="changelog_42">
+        <item>手机设置中新增“音乐”部分：Xonos 和 Spotify 各有一个开关，“添加服务”提供 YouTube Music、Apple Music、Amazon Music、Deezer、TIDAL、SoundCloud 和 Qobuz。车上只显示已开启的服务；如果你已在使用 Xonos，它会保持开启。</item>
+        <item>Spotify 和其他服务在 myCar 中通过各自的网页播放器播放，布局与电脑版相同：声音经由 myCar 传到车上，即使该服务的应用不允许其他应用录制。</item>
+        <item>它们像任何音乐应用一样工作：歌曲显示在地图旁和停靠栏中，可用方向盘按键和语音助手：说出想听的内容，它会在该服务中搜索并播放第一个结果。</item>
+        <item>在手机上登录一次，用手机的键盘和密码管理器：车上会保持登录。</item>
+        <item>车机键盘可以粘贴你在手机上复制的内容，也能从网页复制，适用于浏览器、Cinema 和音乐服务。</item>
+        <item>车机屏幕的所有设置现在也都在手机上：设置 &gt; 车机屏幕，数值与车上相同；在一边修改，另一边立即同步，行车途中也一样。</item>
+        <item>地图旁的页面也能在手机上修改：布局、每个部分显示的内容、顺序、新页面，或恢复预设页面。</item>
+        <item>车机预览现在位于手机设置的最上方。</item>
+    </string-array>
+    <string-array name="changelog_41">
+        <item>自动无线连接：手机等待车辆时，现在每 8 秒会再次呼叫车辆自己的 Android Auto。仍在启动的车辆不会回应第一次呼叫，而 myCar 之后就只是一直等待。</item>
+        <item>如果后面的步骤失败（车辆的 Wi-Fi、连接），由车辆蓝牙发起的尝试会自动从头再来，最多三次，就像你手动点按“断开连接”和“无线连接”一样。</item>
+        <item>卡住的启动（车辆占用了蓝牙通道却什么也不说，或在中途停下）不会再一直停着：它会关闭并重新开始，回来的车辆也不会再被当作仍在进行的行程。</item>
+        <item>行程结束后，即使车辆是等待被呼叫的那一种，myCar 也会再次聆听它，并在它的蓝牙断开时停止。</item>
+        <item>仍在等待画面的车辆会再次收到画面：不会再黑屏到有东西动起来为止。</item>
+    </string-array>
+    <string-array name="changelog_40">
+        <item>助手遇到无法执行的话不会再卡住：它总会自动关闭（Home Assistant 反问之后也一样），麦克风也会立即重新开始。Home Assistant 有 15 秒来回答。</item>
+        <item>用中文和其他语言时，你还在说话时句子不会再被截断：要等麦克风重新安静下来才结束。</item>
+        <item>如果手机上缺少 myCar 当前语言的语音模型，助手会在聆听时提示，并说明要下载哪个模型。</item>
+        <item>当 myCar 已在锁屏后面打开时，自动无线连接不再需要先解锁手机。myCar 一出现在屏幕上，Android 的“允许”就会弹出，设置中也会显示已允许的车辆。</item>
+    </string-array>
+    <string-array name="changelog_39">
+        <item>与会主动呼叫手机的车辆完成无线行程后，myCar 会继续等待它十分钟：短暂停车后，即使车辆的蓝牙从未断开，也会自动重新连接。</item>
+        <item>手机放在口袋里时的无线连接：myCar 现在会在加入车辆 Wi-Fi 前切换到前台，因为 Android 不允许后台应用加入。</item>
+        <item>在“自动”模式下，通话结束后，音乐会等待车辆蓝牙恢复，再决定是否改为通过 myCar。</item>
+    </string-array>
+    <string-array name="changelog_38">
+        <item>通过 myCar 播放时，车辆为自己的语音占用扬声器后忘记归还，音乐不会再一直无声：过一会儿 myCar 会重新请求扬声器。</item>
+        <item>在“自动”模式下，音乐的蓝牙连接因通话或短暂中断时，不会再在行程中途把声音切到 myCar：myCar 会等它恢复。</item>
+        <item>播放器新增声音按钮：显示声音是通过蓝牙还是通过 myCar 传到车上，点按一下即可切换。</item>
+        <item>myCar 会为每辆车记住这个选择：一辆车可以通过 myCar，其他车辆仍保持“自动”。</item>
+        <item>自动无线连接：会主动呼叫手机的车辆会立即找到准备就绪的 myCar，myCar 会在车辆的 Android Auto 启动期间最多等待五分钟。</item>
+    </string-array>
+    <string-array name="changelog_37">
+        <item>在手机上，状态栏下方的那条区域也会使用主题的颜色，适用于浅色、深色、纯黑和 Monokai。</item>
+    </string-array>
+    <string-array name="changelog_36">
+        <item>myCar 会说你的语言，手机上和车机屏幕上都是：中文、英语、意大利语、西班牙语、德语、法语、葡萄牙语、希腊语或俄语。</item>
+        <item>默认跟随手机语言；要选择其他语言，请在手机上进入“设置 &gt; 语言”。</item>
+        <item>语音助手九种语言都会说。希腊语和俄语由多语言 Parakeet 模型识别，中文由 Whisper 识别：“设置 &gt; 语音”会告诉你下载哪一个。</item>
+        <item>myCar 内置的 Xonos 也使用你的语言，并向 Music Assistant 获取该语言的文字。</item>
+        <item>手机上的设置已分组，应用还有主题：跟随手机、浅色、深色、纯黑 (AMOLED) 或 Monokai（“设置 &gt; 常规”）。</item>
+    </string-array>
+    <string-array name="changelog_35">
+        <item>在手机上设置好 Home Assistant（设置 &gt; Plancia）后，语音助手自己做不到的事会交给你在 Home Assistant 中选择的语音助手：Claude、Gemini、ChatGPT、家中运行的模型，或 Home Assistant 自带的助手，它能控制家里的设备。</item>
+        <item>“打开大门”、“今天几号？”、“那明天呢？”：它会用你的语言回答，需要时还会反问你。</item>
+        <item>手机锁定且选择了手机助手时：myCar 自己聆听，由 Home Assistant 回答，无需解锁。</item>
+    </string-array>
+    <string-array name="changelog_34">
+        <item>语音助手会说你手机的语言：意大利语、西班牙语、法语、德语或葡萄牙语。它会用这种语言聆听、回答，并显示文字。</item>
+        <item>这需要该语言的语音模型：在手机上，“设置 &gt; 语音”会告诉你需要哪一个，并提供下载按钮。</item>
+        <item>为最新车型新增第三个证书：CarService，即 Android Auto 自己的证书。在手机上：“设置 &gt; 证书”。</item>
+        <item>离开 Cinema 后，看电影前正在播放的音乐会自动继续播放。</item>
+        <item>在手机上，每次更新后海盗旗都会带着新版本号飘扬。重大版本还会带来一艘船。</item>
+    </string-array>
+    <string-array name="changelog_33">
+        <item>电话：新增“最近通话”标签页，显示你最近的通话；未接来电的弹窗中可以“回电”。</item>
+        <item>语音：“读消息”、“回复…”、“回拨”、“重拨”，说“给妈妈的手机打电话”就会拨打那个号码。</item>
+        <item>说“播放”或按方向盘上的播放键时，如果没有打开音乐应用，会启动你上次使用的那个。</item>
+        <item>快速回复会用你手机的语言发出。来电响铃时，下一个转弯仍显示在停靠栏中。</item>
+        <item>网页上的下拉菜单会在车上以列表形式打开，方便点按；汽车的返回键可以在应用内返回。</item>
+        <item>“停止导航”需要点按两次；停在错误页面的界面现在都有继续的办法。</item>
+        <item>Cinema：“继续”会重新打开你上次在看的内容；网络中断后，电影会从停下的地方继续播放。</item>
+        <item>“特大”尺寸显示更合适：设置中的词语不再被拆开，页面栏中的“完成”始终可见，应用菜单可以滚动。</item>
+    </string-array>
+    <string-array name="changelog_32">
+        <item>新功能：Cinema。你的视频网站（YouTube、RaiPlay、Twitch，以及你在手机上添加的任何网站）、手机上的视频，以及 IPTV 列表中的电视频道。只有停车时才显示视频；声音会继续播放。</item>
+        <item>地图旁的页面支持新布局：整页、一半加两个四分之一、上方或下方的横条加两个四分之一。点按铅笔，然后点按“布局”。</item>
+        <item>Vela 的转弯箭头又会随着转弯变化了，在路线卡片和停靠栏中都是如此。</item>
+        <item>网页上的下拉菜单不会再导致 myCar 关闭。</item>
+        <item>从不确认音频的汽车，在音乐开头、通话之后以及语音导航播报中途，不会再丢失两秒声音。</item>
+        <item>无线：重新建立连接的汽车会自动回来，而且只有你允许过的汽车才能让 myCar 连接。</item>
+        <item>已在响铃的来电也能“拒接”；在 Android 的权限询问中按返回，不会再让设置无法再次询问。</item>
+    </string-array>
+    <string-array name="changelog_31">
+        <item>无线自动连接：第一次不用数据线行车后，Android 会询问一次，之后每次启动那辆车，myCar 都会自动连接。可在“设置 &gt; 连接”中关闭。</item>
+        <item>通过蓝牙播放的音乐会继续留在蓝牙上：myCar 连接时，汽车不会再立即切换到 Android Auto 音源。</item>
+        <item>车载音频更稳定：中断更少，只接受 AAC 的汽车也能收到它们预期的开头数据。</item>
+        <item>汽车自身的边距在各种大小下都保持正确，包括“小”和“大”。</item>
+        <item>在车上的“电话”界面中，“在手机上询问”会在手机上请求缺少的权限。</item>
+        <item>地图应用的路线选项会显示时间和距离；从不响应的车载应用会如实说明，而不是一直显示“正在启动…”。</item>
+    </string-array>
+    <string-array name="changelog_30">
+        <item>家里没有 Music Assistant？Xonos 应用现在可以在手机上运行一个：myCar 中的 Xonos 可以从它播放，无线连接时也可以。</item>
+        <item>行程开始时，myCar 会唤醒 Xonos 应用及其服务器。第一次启动需要几秒钟，汽车上会有提示。</item>
+    </string-array>
+    <string-array name="changelog_29">
+        <item>现在用 Tailscale 时，Plancia 和 Xonos 也能无线使用：myCar 被排除在 Tailscale 之外时，它们会通过手机上的 Plancia 和 Xonos 应用访问你的服务器，而这两个应用留在 Tailscale 内。</item>
+        <item>请更新 Plancia 和 Xonos 应用，并让它们设置为与 myCar 相同的地址。它们只为 myCar 建立连接，而且只连接到它们自己的服务器。</item>
+        <item>如果连这些应用也无法访问你的服务器，它们会像以前一样，在本次行程中代替 myCar 内的 Plancia 和 Xonos。</item>
+    </string-array>
+    <string-array name="changelog_28">
+        <item>通过 Tailscale 无线连接时，Plancia 和 Xonos 也能继续使用：myCar 内的 Plancia 和 Xonos 无法访问你的服务器时，手机上的 Plancia 和 Xonos 应用会在本次行程中自动接替它们。</item>
+        <item>myCar 中设置的地址或令牌有误时也是如此：由应用接替，而不是显示错误。</item>
+        <item>Xonos 会在行程开始时连接，打开时就已准备好。</item>
+    </string-array>
+    <string-array name="changelog_27">
+        <item>设置变成了手机上的一个列表，用一个按钮完成下一步。“如何连接”和“设置”都可以重新打开它，不会重置任何内容。</item>
+        <item>备用证书：如果你的汽车拒绝了第一个，myCar 会改用另一个，手机会提示你重新连接。</item>
+        <item>现在能识别时钟设置错误的汽车：手机会提示你检查汽车的日期。</item>
+    </string-array>
+    <string-array name="changelog_26">
+        <item>Plancia 和 Xonos 会说明无法连接的原因：Tailscale 把 myCar 排除在外、找不到 Tailscale 名称，或 Android 17 不让 myCar 访问你的家庭网络。</item>
+        <item>手机锁定时行程也能继续：myCar 保持在前台，让手机保持唤醒；无线连接时，还让 WLAN 保持全速。</item>
+        <item>汽车结束会话时，myCar 也会结束：手机的声音会恢复，Xonos 会停止，而不是继续对着空车播放。</item>
+        <item>关闭的音乐应用不会再让播放器卡住；手机上已在播放的歌曲就是汽车显示的歌曲。</item>
+        <item>语音：“打电话”会选对联系人，“结束导航”会结束路线，myCar 说完话后音乐不会再一直暂停。</item>
+        <item>屏幕共享结束后，汽车的音乐会恢复：Android 会再次询问车载音频，一次只问一个问题。</item>
+        <item>几十项小修复：通话、消息、屏幕共享、Plancia、浏览器和无线连接。</item>
+    </string-array>
+    <string-array name="changelog_25">
+        <item>Plancia 和 Xonos 又能在家中访问你的 Home Assistant 和 Music Assistant 了，包括普通的 http 地址。在 Android 17 上，myCar 需要“附近的设备”权限才能访问你的家庭网络，现在会主动请求。</item>
+        <item>如果缺少这项权限，汽车会如实说明，而不是说 Home Assistant 或 Music Assistant 没有响应。</item>
+    </string-array>
+    <string-array name="changelog_24">
+        <item>Xonos 现在成为 myCar 的一部分：你的 Music Assistant 音乐库出现在车上的音乐应用中。可以在手机上设置，也可以一键从 Xonos 应用导入账户。</item>
+        <item>车载音频设为“通过 myCar”时，Xonos 会直接播放到车上，收听时 Android 也不会请求共享音频。</item>
+    </string-array>
+    <string-array name="changelog_23">
+        <item>Plancia 现在成为 myCar 的一部分：你的 Home Assistant 仪表盘一打开就能用，可以从应用网格、你的某个页面或地图旁打开。</item>
+        <item>在手机上的 myCar 设置中设置 Plancia，或一键从 Plancia 应用导入账户。</item>
+        <item>Home Assistant 的菜单按钮会打开 Plancia 的菜单：你的仪表盘、首先打开的仪表盘、大小和“重新加载”。</item>
+    </string-array>
+    <string-array name="changelog_22">
+        <item>通话或手机助手结束后，音乐会恢复。以前汽车只要短暂占用扬声器，音乐就会一直停到下次行车。</item>
+        <item>全新播放器：简洁的控件、用来调整进度的细线，背后是封面的颜色。浏览时封面也保持可见。</item>
+        <item>手机锁定时，麦克风会点亮手机并请你解锁；手机一打开，你的助手就开始聆听。</item>
+        <item>Android 对车载音频的询问只需点按一下：不用选择应用，所有应用的声音都能传到车上。</item>
+    </string-array>
+    <string-array name="changelog_21">
+        <item>地图旁的页面：在主页上左右滑动，或点按底部的圆点。预设页面：地图左边是天气和你的日程，右边是 Plancia 的仪表盘和浏览器。</item>
+        <item>圆点旁的铅笔可以修改页面：两半或四格，每一格可以是天气、日程、浏览器或 Plancia 等车载应用。也可以在那里添加、移动和删除页面。</item>
+    </string-array>
+    <string-array name="changelog_20">
+        <item>如果 myCar 在行车途中向汽车发送声音时被关闭，手机的音乐不会再一直静音。</item>
+        <item>汽车断开后再对 Android 的音频或屏幕共享询问选择同意，不会再让手机静音或一直处于共享状态。</item>
+        <item>不使用语音命令的行程占用更少内存，旧日志也不会再在手机上越积越多。</item>
+    </string-array>
+    <string-array name="changelog_19">
+        <item>手机锁定时，myCar 不会再有在行程结束时关闭的风险。</item>
+        <item>天气能直接找到你的位置，不用再等十二秒。</item>
+        <item>播放大量音乐的长途行车占用的内存少得多：封面会按车机屏幕的尺寸缩放。</item>
+    </string-array>
+    <string-array name="changelog_18">
+        <item>车载音频：“自动”现在是默认设置，汽车能通过蓝牙播放手机音乐时用蓝牙，否则通过 myCar，经数据线或 WLAN 传输。</item>
+        <item>USB 音频现在叫“通过 myCar”：它也能通过 WLAN 工作。</item>
+    </string-array>
+    <string-array name="changelog_17">
+        <item>地图旁显示：像以前一样，播放时显示音乐播放器；或者显示你选择的应用，例如 Plancia 或 Xonos，一直留在那里。在车机屏幕上的设置中选择。</item>
+        <item>无论打开了多少应用，麦克风都固定在停靠栏底部，就在应用网格按钮上方。</item>
+        <item>手机助手现在的唤醒方式，和在手机上从底部角落向上滑动一样。在车机屏幕上的“设置 &gt; 语音助手”中选择它。</item>
+        <item>动态壁纸：熔岩、极地、波浪和萤火虫。在车机屏幕上的设置中打开“壁纸”，它们位于静态壁纸下方。</item>
+        <item>全新的 myCar 图标。</item>
+        <item>Vela Maps 不再带有黄色的“部分兼容”标记：它可以用 myCar 导航。</item>
+    </string-array>
+    <string-array name="changelog_16">
+        <item>Gemini 打开时也会处于聆听状态：myCar 会请求 Google 应用（它会为 Gemini 聆听），只有在没有应用愿意聆听时才打开文字聊天。</item>
+        <item>在应用网格中，停靠栏底部的按钮会带你回到地图，旁边是音乐。</item>
+        <item>动态壁纸：在车机屏幕上的设置中把“壁纸动效”设为“动态”，颜色就会缓缓流动。</item>
+    </string-array>
+    <string-array name="changelog_15">
+        <item>车机屏幕新增两个更小的尺寸：“小”（90%）和“特小”（83%），位于车机屏幕上的设置中。</item>
+        <item>手机助手会以聆听状态打开，就像从手机屏幕角落唤起一样，而不是打开文字聊天。</item>
+        <item>屏幕共享会把手机转为横向，让应用填满汽车的宽屏。停止共享后会转回来。</item>
+    </string-array>
+    <string-array name="changelog_14">
+        <item>音乐和地图再次共享屏幕：一开始播放，播放器就会出现在地图旁。</item>
+        <item>点按停靠栏中的歌曲，可以收起或调出播放器。长按可打开完整播放器。</item>
+    </string-array>
+    <string-array name="changelog_13">
+        <item>应用网格和仪表盘后面有了壁纸，停靠栏像玻璃一样覆盖在上面。在车机屏幕上的设置中选择一张，或不用壁纸。</item>
+        <item>玻璃质感的图标：边缘有光，带柔和的光泽。</item>
+        <item>地图旁的播放器用封面填满它那一侧，控件位于磨砂玻璃上。</item>
+        <item>选择语音助手：myCar 自带的、手机的，或其他助手应用。</item>
+        <item>与 myCar 只部分兼容的应用会带有黄色标记。</item>
+    </string-array>
+    <string-array name="changelog_12">
+        <item>全新外观：左侧是带时钟和应用的停靠栏，应用网格分页显示。</item>
+        <item>应用图标位于圆角方形框中，车机屏幕使用 Inter 字体。</item>
+        <item>默认使用深色。可在车机屏幕上的设置中选择浅色或跟随手机。</item>
+        <item>点按停靠栏中的歌曲，播放器就会出现在地图旁。长按可打开完整播放器。</item>
+        <item>无论是否使用 USB 音频，通话都只通过蓝牙传到车上。现在手机未连接、或通话在手机上进行时，myCar 会告诉你。</item>
+        <item>车载应用再次显示自己的图标，而不是其他应用的图标。</item>
+    </string-array>
+    <string-array name="changelog_11">
+        <item>Gearslip 现在叫 myCar，有了新名称和新图标。更新来自 github.com/sirionero/mycar。</item>
+        <item>来自联系人的来电会显示在车机屏幕上，你可以在那里接听或拒接。</item>
+        <item>拒接后或对方挂断时，来电卡片不会再留在屏幕上。</item>
+        <item>可以在车机屏幕或方向盘上结束通话。</item>
+    </string-array>
+    <string-array name="changelog_9">
+        <item>无线 Android Auto：手机与汽车配对一次，就可以把数据线留在家里。</item>
+        <item>内置语音控制。说“导航到加油站”、“播放”某首歌或某位艺人，或说出应用名称来打开它。</item>
+        <item>“导航到”会选择最近的地点，并停在地图应用的开始界面，你只需点按“开始”。</item>
+        <item>myCar 在手机上把语音转成文字，无需 Google 账户。在设置时下载一次语音模型即可。</item>
+        <item>汽车的旋钮可以在按钮之间移动，所以没有触摸屏的汽车也能使用。</item>
+        <item>选择音乐如何传到车上：蓝牙，或无延迟的 USB。myCar 会在第一次时提议与汽车配对。</item>
+        <item>汽车会播报地图应用的每个转弯，并在可以的时候把导航指示显示在它自己的显示屏上。</item>
+        <item>汽车会显示正在播放的内容，音乐应用也有了自己的喜欢、随机播放和重复按钮。</item>
+        <item>选择车机按钮的样式。随时可以在车机屏幕上的设置中更改。</item>
+        <item>途中设置新目的地会替换旧路线，切换地图应用会结束旧应用的路线。</item>
+        <item>手机的位置信息关闭时，汽车会提醒你。</item>
+        <item>myCar 会查找新版本并为你安装。</item>
+        <item>更多汽车可以通过 USB 播放音乐，画面更清晰，点按位置也更准确。</item>
+        <item>在 GrapheneOS 上，myCar 不再需要“漏洞利用防护兼容模式”。</item>
+        <item>应用大小只有原来的一半。</item>
+    </string-array>
+    <string-array name="changelog_8">
+        <item>“退出”会带你回到汽车自己的界面。点按汽车上的 Android Auto 即可返回。</item>
+        <item>汽车有麦克风时，myCar 会通过汽车的麦克风聆听，所以手机放在口袋里也能用语音。</item>
+        <item>语音回复会在进度条走完时发送，即使有路噪或收音机声音也一样。在此之前说“取消”或“修改”即可。</item>
+        <item>汽车切换到夜间模式时，地图也会变暗。</item>
+        <item>移动中的地图不会再让车机屏幕跟不上你的点按。</item>
+        <item>一连接，myCar 就会请求向汽车发送声音，所以网页浏览器中的视频也能在车上播放。</item>
+        <item>提供多种音乐音频的汽车（例如 2022 款 Dacia Jogger）又能播放声音了。</item>
+        <item>汽车显示键盘时，你可以改为在手机上输入。汽车的键盘也更高了。</item>
+        <item>每个车机界面都有返回按钮。</item>
+        <item>应用图标会显示应用能否在 myCar 中使用。Metrolist 可以使用，显示绿色对勾。</item>
+        <item>LIVI 又能连接了，带第二块屏幕的汽车也能使用触摸。</item>
+        <item>手机的设置界面采用了新布局，顶部是新功能和设置指南。</item>
+        <item>你可以选择发送简短的使用报告来帮助这个项目。报告不含姓名、账户或位置信息，除非你开启，否则不会发送。</item>
+        <item>在媒体应用内搜索的功能已移到“设置 &gt; 实验性功能”。</item>
+        <item>在“设置 &gt; 媒体音频”中，选项现在是“手机音频”和“车载音频”。</item>
+        <item>日志不再记录你的位置和汽车的序列号。</item>
+    </string-array>
+    <string-array name="changelog_7">
+        <item>启动器会对应用分组：电话、地图、音乐、消息、网页、屏幕共享和设置。</item>
+        <item>要移动应用，请在启动器上长按它，然后点按“左移”或“右移”。</item>
+        <item>MapQuest 和 Flitsmeister 可以在 myCar 中使用，并显示绿色对勾。</item>
+        <item>Spotify 只有一个图块。如果手机上没有打开 Spotify，点按“打开 Spotify”即可启动它。</item>
+        <item>轻扫地图后它会继续滑动，就像在 Android Auto 中一样。</item>
+        <item>从其他界面回来时，地图会停在你离开时的位置。</item>
+        <item>地图应用中的搜索框更大，也更易阅读。</item>
+        <item>地图应用更新后，按钮上的图标仍然正确。</item>
+        <item>当 myCar 询问“要回复吗？”时，会有一个进度条显示它会听多久。你说话时进度条会暂停。</item>
+        <item>myCar 会让画面适配宽屏车机屏幕，并避开汽车裁掉的边缘。</item>
+        <item>myCar 能正确回应汽车的连接检查。以前一些汽车（包括奥迪）会在一秒后断开连接。</item>
+        <item>Google 地图不再显示为消息应用。</item>
+    </string-array>
+    <string-array name="changelog_6">
+        <item>Signal 和 Molly 等消息应用会打开你最近的聊天。</item>
+        <item>myCar 会朗读消息，你可以用语音回复。在发送前说“取消”或“修改”，或者点按快速回复，例如你的到达时间。</item>
+        <item>语音可以在任何手机上使用，包括 GrapheneOS。myCar 自己把语音转成文字，所以无需 Google 账户。</item>
+        <item>新消息会以小卡片的形式显示在右上角，即使在行驶中也是如此。一个进度条会显示卡片关闭或回复发送前还剩多久。</item>
+        <item>只有消息、未接来电、闹钟和提醒会弹出。其他内容都会留在仪表盘上。</item>
+        <item>切换界面时地图会保持加载，不会再闪黑屏。</item>
+        <item>地图应用的绘制更可靠，手机锁定时也能保持连接。</item>
+        <item>主页按钮会显示你的地图应用，所以它不会再出现两次。</item>
+        <item>离开地图时，下一个转弯会显示在导航栏中。</item>
+        <item>方向盘按键、控制旋钮和方向键现在都能用了。如果你的不能用，请在 GitHub 上提交问题。</item>
+        <item>要在导航栏中看到完整的歌名和艺人，请选择“设置 &gt; 导航栏中的播放器 &gt; 歌曲标题”。</item>
+        <item>在“设置 &gt; 单位”中选择英里或公里。</item>
+        <item>在“设置 &gt; 实验性功能”中试用语音助手和车辆数据界面。</item>
+        <item>日志现在会说明汽车结束连接的原因。</item>
+        <item>Spotify、Waze 和 Google Messages 更新到了只接受 Android Auto 本身的 Google 车载库版本。它们自己的车机界面无法在 myCar 中打开。Spotify 仍可通过带绿色对勾的 myCar 播放器播放。</item>
+        <item>通话通过汽车的蓝牙进行，就像在 Android Auto 中一样。将手机与汽车配对，就能通过车内扬声器听到通话。</item>
+    </string-array>
+</resources>

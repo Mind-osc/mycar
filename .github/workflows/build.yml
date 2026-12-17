@@ -1,0 +1,62 @@
+name: Build
+
+# Compiles the debug app and runs the unit tests on every push, so a change that doesn't build
+# shows up at once. The APK is kept as an artifact, to install on the phone and try in the car.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # mGBA (third-party/mgba), compiled into the app for Games.
+          submodules: true
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # With the signing key in the repository's secrets, the debug app is signed with it too, so
+      # each new build installs over the last one. Without it (a fork, say), the debug key signs.
+      - name: Signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_STORE_PASSWORD: ${{ secrets.KEYSTORE_STORE_PASSWORD }}
+          KEYSTORE_KEY_ALIAS: ${{ secrets.KEYSTORE_KEY_ALIAS }}
+          KEYSTORE_KEY_PASSWORD: ${{ secrets.KEYSTORE_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "No signing key in the secrets: the debug key signs this build."
+            exit 0
+          fi
+          echo "$KEYSTORE_BASE64" | base64 -d > mycar-release.jks
+          printf 'storeFile=mycar-release.jks\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' \
+            "$KEYSTORE_STORE_PASSWORD" "$KEYSTORE_KEY_ALIAS" "$KEYSTORE_KEY_PASSWORD" > keystore.properties
+
+      - name: Build and test
+        run: ./gradlew :app:assembleDebug :app:testDebugUnitTest --no-daemon --stacktrace
+
+      # Games' native core (mGBA + app/src/main/cpp/games_core.c) on the runner, with the test
+      # ROMs of tools/test-roms: frames, keys, sound, save states, battery memory.
+      - name: Games core
+        run: sh tools/games-test/run.sh "$ANDROID_NDK_LATEST_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin"
+
+      # Every language has every text, with the same placeholders (tools/check_strings.py). After
+      # the build, so a missing translation doesn't hide a build error.
+      - name: Translations
+        run: python3 tools/check_strings.py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: myCar-debug-${{ github.sha }}
+          path: build/myCar-debug.apk
+          if-no-files-found: error

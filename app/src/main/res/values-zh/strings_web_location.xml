@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A page in the car asking for the phone's location (WebLocationCard), and the sites allowed it in the phone's Cinema settings. -->
+    <string name="web_location_ask">此网页想获取手机的位置</string>
+    <string name="web_location_allowed">可在车上使用手机的位置</string>
+    <string name="web_location_forget">不再向 %1$s 提供位置</string>
+</resources>

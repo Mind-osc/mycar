@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="car_settings_map_suggestions">Map suggestions at start</string>
+    <string name="car_settings_map_suggestions_detail">Off, the map app opens on the map alone: its list of suggestions waits behind a button over the map.</string>
+    <string name="car_map_suggestions_open">Suggestions</string>
+</resources>

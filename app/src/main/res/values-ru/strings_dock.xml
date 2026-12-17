@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Where the dock goes on the car's screen (car/DockPlace.kt): in the car's Settings and on the phone, Car screen -->
+    <string name="car_dock_place">Положение дока</string>
+    <string name="car_dock_place_left">Слева</string>
+    <string name="car_dock_place_right">Справа</string>
+    <string name="car_dock_place_top">Сверху</string>
+    <string name="car_dock_place_bottom">Снизу</string>
+    <!-- No bar: each of the dock's buttons a bubble over the screen, moved by holding it (car/DockBubbles.kt) -->
+    <string name="car_dock_place_bubbles">Roger</string>
+    <string name="car_dock_bubbles_note">Без панели: каждая кнопка дока — пузырь поверх экрана. Удерживайте пузырь и перетащите его куда угодно; если удержать и отпустить, он делает то же, что долгое нажатие в доке. Вне главных экранов пузыри собираются внизу в один большой пузырь.</string>
+    <!-- Every bubble back where it starts, down the left as the dock -->
+    <string name="car_dock_bubbles_reset">Вернуть пузыри на место</string>
+    <!-- Under the pictures on the phone -->
+    <string name="car_dock_place_detail">Док с часами, приложениями, голосовым помощником и сеткой приложений: сбоку экрана автомобиля, сверху, снизу или пузырями в любом месте поверх экрана. Автомобиль с собственными настройками сохраняет своё.</string>
+    <!-- Roger's welcome on the car screen, after picking Roger: two lines, the second in gold -->
+    <string name="car_roger_motto_top">Вы выбираете всё:</string>
+    <string name="car_roger_motto_bottom">ваша машина — ваш курс.</string>
+</resources>

@@ -1,0 +1,64 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # mGBA (third-party/mgba), compiled into the app for Games.
+          submodules: true
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Write signing key and properties
+        run: |
+          echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > mycar-release.jks
+          cat > keystore.properties <<EOF
+          storeFile=mycar-release.jks
+          storePassword=${{ secrets.KEYSTORE_STORE_PASSWORD }}
+          keyAlias=${{ secrets.KEYSTORE_KEY_ALIAS }}
+          keyPassword=${{ secrets.KEYSTORE_KEY_PASSWORD }}
+          EOF
+
+      - name: Build release APK
+        run: ./gradlew :app:assembleRelease
+
+      - name: Locate APK
+        id: apk
+        run: |
+          # The build moves its APKs to <root>/build/myCar-<variant>.apk (see renameApk).
+          apk=build/myCar-release.apk
+          test -f "$apk" || { echo "no APK at $apk"; ls -R build | head -50; exit 1; }
+          echo "path=$apk" >> "$GITHUB_OUTPUT"
+          # R8's map from the release's short names back to myCar's, so a crash in a driver's log
+          # (its stack has the release's names) can be read. The updater takes only the .apk.
+          map=$(find build -path '*mapping/release/mapping.txt' | head -1)
+          test -n "$map" || { echo "no R8 mapping"; exit 1; }
+          cp "$map" "build/myCar-${GITHUB_REF_NAME}-mapping.txt"
+          echo "mapping=build/myCar-${GITHUB_REF_NAME}-mapping.txt" >> "$GITHUB_OUTPUT"
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            ${{ steps.apk.outputs.path }}
+            ${{ steps.apk.outputs.mapping }}
+          # The hand-written notes go first; GitHub adds the full changelog link under them.
+          body_path: .github/release-notes.md
+          generate_release_notes: true
+          # A normal release, so Obtainium and the app's Stable update channel find it without
+          # extra settings. Tick pre-release on GitHub by hand for a build that needs testing first.
+          prerelease: false

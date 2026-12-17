@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Where the dock goes on the car's screen (car/DockPlace.kt): in the car's Settings and on the phone, Car screen -->
+    <string name="car_dock_place">Position du dock</string>
+    <string name="car_dock_place_left">À gauche</string>
+    <string name="car_dock_place_right">À droite</string>
+    <string name="car_dock_place_top">En haut</string>
+    <string name="car_dock_place_bottom">En bas</string>
+    <!-- No bar: each of the dock's buttons a bubble over the screen, moved by holding it (car/DockBubbles.kt) -->
+    <string name="car_dock_place_bubbles">Roger</string>
+    <string name="car_dock_bubbles_note">Pas de barre : chaque bouton du dock est une bulle sur l\'écran. Maintenez-en une, puis faites-la glisser où vous voulez ; maintenue puis relâchée, elle fait ce que fait un appui long dans le dock. Hors des tableaux de bord, elles se rassemblent en bas dans une grande bulle.</string>
+    <!-- Every bubble back where it starts, down the left as the dock -->
+    <string name="car_dock_bubbles_reset">Remettre les bulles en place</string>
+    <!-- Under the pictures on the phone -->
+    <string name="car_dock_place_detail">Le dock avec l\'horloge, les apps, l\'assistant vocal et la grille des apps : sur un côté de l\'écran de la voiture, en haut, en bas, ou en bulles où vous voulez sur l\'écran. Une voiture avec ses propres réglages garde la sienne.</string>
+    <!-- Roger's welcome on the car screen, after picking Roger: two lines, the second in gold -->
+    <string name="car_roger_motto_top">Vous choisissez tout :</string>
+    <string name="car_roger_motto_bottom">votre voiture est votre cap.</string>
+</resources>

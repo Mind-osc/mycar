@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_app_icon_title">Εικονίδιο εφαρμογής</string>
+    <string name="settings_app_icon_note">Ο εκκινητής του τηλεφώνου μπορεί να χρειαστεί λίγο χρόνο για να δείξει το νέο εικονίδιο. Αν το παλιό εικονίδιο του myCar μείνει στην αρχική οθόνη, αφαιρέστε το και προσθέστε ξανά το myCar από τη λίστα εφαρμογών.</string>
+    <string name="settings_app_icon_after_drive">Αλλάζει όταν το myCar δεν είναι συνδεδεμένο με το αυτοκίνητο</string>
+    <string name="app_icon_classic">Κλασικό</string>
+    <string name="app_icon_black_white">Ασπρόμαυρο</string>
+    <string name="app_icon_white">Λευκό</string>
+    <string name="app_icon_monokai">Monokai</string>
+    <string name="app_icon_roger">Roger</string>
+</resources>

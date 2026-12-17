@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- The projected WebView loads real pages; without this every load fails silently. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <!--
+      Phone mirroring. Android refuses to hand over a MediaProjection unless a foreground
+      service of this type is already running, so MirrorService exists purely to satisfy that
+      and to give the driver a way to stop the capture from the notification shade.
+    -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <!-- Xonos inside myCar plays on with the screen off: a media service, the CPU and Wi-Fi kept awake. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <!-- The drive itself, while a car is connected (SessionService). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+
+    <!--
+        Wireless Android Auto: Bluetooth reaches the paired car's Android Auto service, which
+        hands over its Wi-Fi details; myCar then joins that network to reach the car.
+    -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <!--
+        Wireless that starts by itself (WirelessAuto): Android tells myCar when a car it manages
+        connects, and lets it start the drive's service from the background then.
+    -->
+    <uses-permission android:name="android.permission.REQUEST_OBSERVE_COMPANION_DEVICE_PRESENCE" />
+    <uses-permission android:name="android.permission.REQUEST_COMPANION_START_FOREGROUND_SERVICES_FROM_BACKGROUND" />
+    <uses-feature android:name="android.software.companion_device_setup" android:required="false" />
+    <uses-permission
+        android:name="android.permission.NEARBY_WIFI_DEVICES"
+        android:usesPermissionFlags="neverForLocation" />
+    <!-- Android 17 drops an app's traffic to the car's Wi-Fi without this. -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+
+    <!-- The dashboard opened from the car clock: today's agenda and current weather. -->
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+
+    <!-- Cinema: the phone's videos, in the car under "On this phone" (all, or those picked). -->
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+
+    <!-- Capturing a media app's playback (to send to the car) is gated on this by the platform. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!--
+        Playback capture copies a stream rather than moving it, so the phone keeps playing the
+        music it is sending to the car. Silencing the phone's own speaker for the drive needs this.
+    -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+    <!--
+        Audio capture counts as a screen share, and Android hides notifications during one. The
+        protection can be switched off for the drive, but only with this, granted once over adb
+        (pm grant). Without it myCar works the same and notifications stay hidden.
+    -->
+    <uses-permission
+        android:name="android.permission.WRITE_SECURE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+
+    <!--
+        Phone calls on the car screen. READ_PHONE_STATE and READ_CALL_LOG together are what a
+        call's own state (ringing, in progress) and the incoming number need; READ_CONTACTS
+        turns that number into a name; ANSWER_PHONE_CALLS lets the driver pick up from here.
+        Declining a call, and the caller ID itself, need myCar set as the phone's caller ID
+        and spam app too - an on-device consent, not a permission declared here.
+    -->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />
+
+    <!-- Placing a call from the car screen's dial pad or contacts list needs this. -->
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+
+    <!--
+      Declared, not just requested. Templated apps decide whether to talk to a host by asking
+      whether it holds this permission (HostValidator.isValidHost checks it before falling back
+      to a signature allow-list containing Android Auto's). It is defined by the car framework
+      on Android Automotive, which does not exist on a phone, so nothing else defines it here
+      and myCar has to define it to be able to hold it.
+    -->
+    <permission
+        android:name="android.car.permission.TEMPLATE_RENDERER"
+        android:protectionLevel="normal" />
+    <uses-permission android:name="android.car.permission.TEMPLATE_RENDERER" />
+
+    <uses-feature android:name="android.hardware.usb.accessory" android:required="true" />
+
+    <queries>
+    <!-- Named directly: current builds have no launcher-category entry point for the MAIN/
+         LAUNCHER query below to find, so the setup guide's Android Auto check needs this to see
+         whether the package is installed at all. -->
+    <package android:name="com.google.android.projection.gearhead" />
+    <!-- The opt-in usage note names the OS: GrapheneOS's setup app and /e/OS's app store give
+         them away (UsageStats.osName). -->
+    <package android:name="app.grapheneos.setupwizard" />
+    <package android:name="foundation.e.apps" />
+    <!-- The Plancia app hands its Home Assistant account to Plancia inside myCar (HomeAssistant). -->
+    <provider android:authorities="it.plancia.ha.account" />
+    <!-- The Xonos app hands its Music Assistant account to Xonos inside myCar (XonosAccount). -->
+    <provider android:authorities="it.xonos.ma.account" />
+    <!-- The Plancia and Xonos apps' bridges: myCar left out of Tailscale reaches a Tailscale address
+         through them (bridge/AppBridge). -->
+    <intent>
+        <action android:name="io.github.sirionero.mycar.BRIDGE" />
+    </intent>
+    <intent>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent>
+    <!-- Templated apps are invisible to us without this, and the catalog comes back empty. -->
+    <intent>
+        <action android:name="androidx.car.app.CarAppService" />
+    </intent>
+    <!-- Media apps for the car: found by their browser service. -->
+    <intent>
+        <action android:name="android.media.browse.MediaBrowserService" />
+    </intent>
+    <!-- Speech: without these, Android hides the recognizer and the voice from us and
+         SpeechRecognizer reports none installed even when one is. -->
+    <intent>
+        <action android:name="android.speech.RecognitionService" />
+    </intent>
+    <intent>
+        <action android:name="android.intent.action.TTS_SERVICE" />
+    </intent>
+    <!-- Voice assistants the driver can pick instead of myCar's own (PhoneAssistants). -->
+    <intent>
+        <action android:name="android.intent.action.ASSIST" />
+    </intent>
+    <intent>
+        <action android:name="android.intent.action.VOICE_ASSIST" />
+    </intent>
+    <intent>
+        <action android:name="android.intent.action.VOICE_COMMAND" />
+    </intent>
+    <intent>
+        <action android:name="android.speech.action.VOICE_SEARCH_HANDS_FREE" />
+    </intent>
+</queries>
+
+<!--
+      Plain http allowed: Home Assistant at home is often http://homeassistant.local:8123, and
+      Plancia's page and connection go to the address the driver typed (the token to that one only).
+    -->
+    <application
+        android:name=".MyCarApplication"
+        android:localeConfig="@xml/locales_config"
+        android:allowBackup="false"
+        android:usesCleartextTraffic="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="${appLabel}"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.myCar">
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.logshare"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/share_paths" />
+        </provider>
+
+
+        <!--
+          singleTop: the head unit can re-attach while we are already foregrounded, which
+          arrives via onNewIntent rather than a fresh instance.
+        -->
+        <activity
+            android:name=".MyCarActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|touchscreen|uiMode|density|locale|layoutDirection|fontScale|fontWeightAdjustment|colorMode|mcc|mnc|grammaticalGender" />
+
+        <!--
+          myCar in the launcher, one entry per icon the driver can pick (ui/AppIconSettings.kt): only
+          one is enabled at a time, Classic to begin with. MyCarActivity itself stays exported, so the
+          car, the system and adb open it as before.
+        -->
+        <activity-alias
+            android:name=".IconClassic"
+            android:targetActivity=".MyCarActivity"
+            android:icon="@mipmap/ic_launcher"
+            android:roundIcon="@mipmap/ic_launcher"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconBlackWhite"
+            android:targetActivity=".MyCarActivity"
+            android:icon="@mipmap/ic_launcher_bw"
+            android:roundIcon="@mipmap/ic_launcher_bw"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconWhite"
+            android:targetActivity=".MyCarActivity"
+            android:icon="@mipmap/ic_launcher_white"
+            android:roundIcon="@mipmap/ic_launcher_white"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconMonokai"
+            android:targetActivity=".MyCarActivity"
+            android:icon="@mipmap/ic_launcher_monokai"
+            android:roundIcon="@mipmap/ic_launcher_monokai"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconRoger"
+            android:targetActivity=".MyCarActivity"
+            android:icon="@mipmap/ic_launcher_roger"
+            android:roundIcon="@mipmap/ic_launcher_roger"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- Android's permission dialog on the phone, for a car screen that can't show it (PermissionActivity). -->
+        <activity
+            android:name=".PermissionActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!--
+          See-through, up on the phone for a moment: Android lets myCar read the phone's clipboard,
+          for a Paste on the car's keyboard, only while one of its screens has the focus
+          (car/CarClipboard.kt). Its own task, so the app that was in front comes back after it.
+        -->
+        <activity
+            android:name=".car.CarClipboardActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!--
+          Nothing shown, gone at once: created as a car arrives with myCar's screen already open
+          behind the lock screen, so Android lets the car map's position service start
+          (host/LocationKeepAlive.kt, screenForArrival). Its own task, out of the recents.
+        -->
+        <activity
+            android:name=".host.LocationStartActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.NoDisplay" />
+
+        <!--
+          Answers the car's USB connection on MyCarActivity's behalf. Kept apart from the
+          activity so Settings can switch off just this (AppSettings.setMyCarEnabled) and leave
+          the head unit to Android Auto, without disabling the screen the switch is on.
+        -->
+        <activity-alias
+            android:name=".MyCarUsbAccessory"
+            android:targetActivity=".MyCarActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED"
+                android:resource="@xml/accessory_filter" />
+        </activity-alias>
+
+        <!--
+          Opens a locked phone for the assistant chosen in the car, then starts it: see-through,
+          over the lock screen, gone once that's done (car/AssistantUnlock.kt).
+        -->
+        <activity
+            android:name=".car.AssistantUnlockActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:launchMode="singleInstance"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!--
+          "myCar · Cinema" for other apps (car/OpenInCinemaActivity.kt): "Open with" a video stream - NewPipe
+          and its kin hand one to an outside player this way - and "Share" a link. Nothing shown on the phone
+          but a short message: the video plays, or the page opens, in Cinema on the car's screen. Web
+          addresses only. HLS is a type of its own, which NewPipe writes "application/x-mpegURL" for a live
+          stream: Android compares types letter for letter, so both spellings. Its name in Android's list is
+          made of names, the same in every language ("myCar Debug · Cinema" for the debug build).
+        -->
+        <activity
+            android:name=".car.OpenInCinemaActivity"
+            android:exported="true"
+            android:label="${appLabel} · Cinema"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="http" />
+                <data android:scheme="https" />
+                <data android:mimeType="video/*" />
+                <data android:mimeType="application/x-mpegURL" />
+                <data android:mimeType="application/x-mpegurl" />
+                <data android:mimeType="application/vnd.apple.mpegurl" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          A game on the phone (ui/GameActivity.kt): upright or sideways as the phone is held, and it
+          stays itself when the phone turns or a gamepad comes and goes.
+        -->
+        <activity
+            android:name=".ui.GameActivity"
+            android:exported="false"
+            android:screenOrientation="fullUser"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|density" />
+
+        <!-- The free games of Homebrew Hub, to download (ui/GameActivity.kt). -->
+        <activity
+            android:name=".ui.GamesCatalogActivity"
+            android:exported="false" />
+
+        <!-- Dev builds' test message: its Reply and Mark as read actions land here. -->
+        <receiver
+            android:name=".notify.TestMessageReceiver"
+            android:exported="false" />
+
+        <!--
+          The drive, in the foreground for as long as a car is connected: without it Android 17
+          silences and refuses audio to myCar in the background, and can freeze it.
+        -->
+        <service
+            android:name=".SessionService"
+            android:exported="false"
+            android:foregroundServiceType="connectedDevice" />
+
+        <service
+            android:name=".mirror.MirrorService"
+            android:exported="false"
+            android:foregroundServiceType="mediaProjection" />
+
+        <service
+            android:name=".host.LocationKeepAlive"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <!--
+          Holds the capture session that carries a media app's audio to the car. It also claims
+          the microphone, so voice replies can hear the driver with the phone locked.
+        -->
+        <service
+            android:name=".audio.AudioCaptureService"
+            android:exported="false"
+            android:foregroundServiceType="mediaProjection|microphone" />
+
+        <!--
+          Xonos inside myCar: Music Assistant's player, which the car's media screens open like
+          any music app's. Not exported: only myCar plays it. Its covers come from the provider
+          below, at addresses only myCar can sign (xonos/playback/Artwork.kt).
+        -->
+        <service
+            android:name=".xonos.playback.PlaybackService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+
+        <provider
+            android:name=".xonos.playback.ArtworkProvider"
+            android:authorities="${applicationId}.xonos.art"
+            android:exported="false" />
+
+        <!--
+          The music services' web players inside myCar (webmusic/), as the car's music apps: a player
+          each, which only myCar opens. No notification, and never in the foreground on their own: the
+          page plays in myCar, which the drive's own service keeps going.
+        -->
+        <service android:name=".webmusic.SpotifyMusicService" android:exported="false" />
+        <service android:name=".webmusic.YouTubeMusicService" android:exported="false" />
+        <service android:name=".webmusic.AppleMusicService" android:exported="false" />
+        <service android:name=".webmusic.AmazonMusicService" android:exported="false" />
+        <service android:name=".webmusic.DeezerMusicService" android:exported="false" />
+        <service android:name=".webmusic.TidalMusicService" android:exported="false" />
+        <service android:name=".webmusic.SoundCloudMusicService" android:exported="false" />
+        <service android:name=".webmusic.QobuzMusicService" android:exported="false" />
+
+        <!--
+          A music service's sign-in on the phone, in a page of myCar's own: the same web engine as the
+          car's page, so that one is signed in too (webmusic/WebMusicSignIn.kt). Kept through a turn of
+          the phone, with what was typed.
+        -->
+        <activity
+            android:name=".webmusic.WebMusicSignInActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode" />
+
+        <!--
+          Touch on the car screen is replayed onto the phone through this service.
+          dispatchGesture is the only public way for an app to inject input into another app,
+          and it is unavailable until the user enables myCar under Settings > Accessibility.
+        -->
+        <service
+            android:name=".mirror.TouchRelayService"
+            android:exported="true"
+            android:label="@string/accessibility_touch_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/touch_relay" />
+        </service>
+
+        <!--
+          Reads the phone's notifications so the car can show and answer them. Inert until the
+          user grants Notification access to myCar in the phone's settings.
+        -->
+        <service
+            android:name=".notify.MyCarNotificationListener"
+            android:exported="true"
+            android:label="@string/listener_notifications_label"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!--
+          Sees incoming calls before they ring, so the car screen can show the caller and
+          decline it. Inert until the driver sets myCar as the phone's caller ID and spam
+          app, under Settings > Apps > Default apps - the same consent a call-blocking app asks
+          for, not a privileged one.
+        -->
+        <service
+            android:name=".call.MyCarCallScreening"
+            android:exported="true"
+            android:label="@string/service_calls_label"
+            android:permission="android.permission.BIND_SCREENING_SERVICE">
+            <intent-filter>
+                <action android:name="android.telecom.CallScreeningService" />
+            </intent-filter>
+        </service>
+
+        <!-- Told when a car allowed for wireless auto-connect comes up over Bluetooth. -->
+        <service
+            android:name=".wireless.CarPresenceService"
+            android:exported="true"
+            android:permission="android.permission.BIND_COMPANION_DEVICE_SERVICE">
+            <intent-filter>
+                <action android:name="android.companion.CompanionDeviceService" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

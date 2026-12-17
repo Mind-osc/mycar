@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Games (car/GamesApp.kt, ui/GamesSettings.kt, ui/GameActivity.kt). -->
+<resources>
+    <string name="car_apps_games">Παιχνίδια</string>
+    <string name="games_playing_now">Παίζει τώρα</string>
+    <string name="games_free_games">Δωρεάν παιχνίδια</string>
+    <string name="games_empty">Δεν υπάρχουν ακόμη παιχνίδια. Πατήστε Δωρεάν παιχνίδια ή προσθέστε τα δικά σας στο τηλέφωνο, στις Ρυθμίσεις &gt; Παιχνίδια.</string>
+    <string name="games_catalog_credit">Δωρεάν παιχνίδια από το Homebrew Hub (gbdev), που τα μοιράζονται όσοι τα έφτιαξαν, το καθένα με τη δική του άδεια.</string>
+    <string name="games_download_failed">Το %1$s δεν κατέβηκε. Ελέγξτε τη σύνδεση και δοκιμάστε ξανά.</string>
+    <string name="games_continue">Συνέχεια</string>
+    <string name="games_pause">Παύση</string>
+    <string name="games_restart">Επανεκκίνηση</string>
+    <string name="games_restart_confirm">Πατήστε ξανά για επανεκκίνηση του παιχνιδιού</string>
+    <string name="games_open_failed">Το παιχνίδι δεν άνοιξε: %1$s</string>
+    <string name="games_paused">Σε παύση</string>
+    <string name="games_sound_busy">Ο ήχος του τηλεφώνου είναι κατειλημμένος, ίσως από μια κλήση. Πατήστε για να δοκιμάσετε ξανά.</string>
+    <string name="games_tap_to_continue">Πατήστε για συνέχεια</string>
+    <string name="games_parked_title">Παιχνίδια μόνο σε στάθμευση</string>
+    <string name="games_parked_text">Το παιχνίδι περιμένει όσο το αυτοκίνητο κινείται. Ένας επιβάτης μπορεί να το παίξει στο τηλέφωνο.</string>
+    <string name="games_also_on_car">Και στο αυτοκίνητο</string>
+    <string name="games_licence">Άδεια: %1$s</string>
+    <string name="games_play">Παίξτε</string>
+    <string name="games_get">Λήψη</string>
+    <string name="games_size">Μέγεθος: %1$s</string>
+    <string name="games_project_page">Σελίδα του έργου</string>
+    <string name="settings_group_games_detail">Παιχνίδια Game Boy και Game Boy Advance, και δωρεάν για λήψη</string>
+    <string name="settings_games_footer">Τα παιχνίδια τρέχουν στο myCar με τον εξομοιωτή mGBA. Προσθέστε μόνο παιχνίδια που έχετε δικαίωμα να χρησιμοποιείτε: τα δωρεάν εδώ ή τα δικά σας.</string>
+    <string name="settings_games_add_files">Προσθήκη παιχνιδιών από το τηλέφωνο</string>
+    <string name="settings_games_add_files_detail">Αρχεία .gb, .gbc και .gba, ή ένα .zip που περιέχει ένα από αυτά</string>
+    <string name="settings_games_parked_only">Παιχνίδια μόνο σε στάθμευση</string>
+    <string name="settings_games_parked_only_on">Στο αυτοκίνητο ένα παιχνίδι περιμένει όσο αυτό κινείται. Στο τηλέφωνο παίζει πάντα</string>
+    <string name="settings_games_parked_only_off">Ανενεργό: τα παιχνίδια φαίνονται στην οθόνη του αυτοκινήτου και όσο αυτό κινείται</string>
+    <string name="settings_games_yours">Τα παιχνίδια σας</string>
+    <string name="settings_games_none">Δεν υπάρχουν ακόμη παιχνίδια</string>
+    <string name="settings_games_none_detail">Κατεβάστε ένα δωρεάν παιχνίδι ή προσθέστε τα δικά σας αρχεία</string>
+    <string name="settings_games_warning_title">Παιχνίδια ενώ οδηγείτε;</string>
+    <string name="settings_games_warning_text">Το myCar το αποθαρρύνει έντονα. Το να παίζετε ενώ οδηγείτε είναι επικίνδυνο για εσάς και για τους άλλους στον δρόμο, και σε πολλές χώρες είναι παράνομο.\n\nΜε την προστασία ανενεργή, τα παιχνίδια φαίνονται στην οθόνη του αυτοκινήτου και όσο αυτό κινείται, και η ευθύνη είναι αποκλειστικά του οδηγού.</string>
+    <string name="settings_games_play_here">Παίξτε στο τηλέφωνο</string>
+    <string name="settings_games_play_on_car">Παίξτε στην οθόνη του αυτοκινήτου</string>
+    <string name="settings_games_forget">Από την αρχή</string>
+    <string name="settings_games_forget_text">Διαγράφονται οι αποθηκεύσεις και το σημείο όπου το αφήσατε. Το παιχνίδι μένει στο τηλέφωνο.</string>
+    <string name="settings_games_remove_text">Το παιχνίδι, οι αποθηκεύσεις του και το σημείο όπου το αφήσατε διαγράφονται από το τηλέφωνο.</string>
+    <string name="games_phone_keys">Χειριστήριο στο τηλέφωνο</string>
+    <string name="games_keys_on_phone">Παίζετε με τα πλήκτρα του τηλεφώνου</string>
+    <string name="games_keys_show_here">Πλήκτρα και εδώ</string>
+    <string name="games_phone_keys_look">Κοιτάξτε το τηλέφωνο: παίζετε με τα πλήκτρα του</string>
+    <string name="games_music_goes_on">Η μουσική συνεχίζει, το παιχνίδι μένει σιωπηλό</string>
+    <string name="games_sound_on">Ήχος παιχνιδιού ενεργός</string>
+    <string name="games_sound_off">Ήχος παιχνιδιού ανενεργός</string>
+    <string name="games_pick">Επιλέξτε παιχνίδι</string>
+    <string name="games_full_screen">Πλήρης οθόνη</string>
+    <string name="games_part_empty">Δεν υπάρχουν ακόμη παιχνίδια στο τηλέφωνο.</string>
+    <string name="games_controller_title">%1$s · χειριστήριο</string>
+    <string name="games_play_here">Παίξτε εδώ</string>
+    <string name="games_controller_no_car">Το παιχνίδι δεν είναι στην οθόνη του αυτοκινήτου</string>
+    <string name="games_controller_no_car_text">Ανοίξτε το στην οθόνη του αυτοκινήτου ή παίξτε εδώ στο τηλέφωνο.</string>
+    <string name="games_on_car_title">Ένα παιχνίδι είναι στην οθόνη του αυτοκινήτου</string>
+    <plurals name="settings_games_catalog_detail">
+        <item quantity="one">%d δωρεάν παιχνίδι από το Homebrew Hub</item>
+        <item quantity="other">%d δωρεάν παιχνίδια από το Homebrew Hub</item>
+    </plurals>
+    <plurals name="games_added">
+        <item quantity="one">Προστέθηκε %d παιχνίδι</item>
+        <item quantity="other">Προστέθηκαν %d παιχνίδια</item>
+    </plurals>
+    <plurals name="games_already">
+        <item quantity="one">%d παιχνίδι υπήρχε ήδη</item>
+        <item quantity="other">%d παιχνίδια υπήρχαν ήδη</item>
+    </plurals>
+    <plurals name="games_not_games">
+        <item quantity="one">%d αρχείο δεν είναι παιχνίδι Game Boy</item>
+        <item quantity="other">%d αρχεία δεν είναι παιχνίδια Game Boy</item>
+    </plurals>
+    <string name="about_games_credits">Συντελεστές παιχνιδιών</string>
+    <string name="about_games_credits_detail">Εξομοίωση Game Boy και Game Boy Advance με το mGBA (MPL-2.0), με το blip_buf (LGPL-2.1) και το inih (BSD-3-Clause). Τα δωρεάν παιχνίδια προέρχονται από το Homebrew Hub της gbdev, το καθένα με τη δική του άδεια, και κατεβαίνουν μόνο όταν το ζητήσετε</string>
+</resources>

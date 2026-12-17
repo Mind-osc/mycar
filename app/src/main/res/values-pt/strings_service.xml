@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="session_idle">Não conectado</string>
+    <string name="session_idle_detail">Conecte o cabo na porta USB do carro, ou conecte sem fio. O myCar abre sozinho quando o carro responde.</string>
+    <string name="session_connecting">Conectando</string>
+    <string name="session_connected">Conectado</string>
+    <string name="session_connected_detail">O myCar está na tela do carro.</string>
+    <string name="session_disconnected">Desconectado</string>
+    <string name="session_disconnected_detail">O carro não está mais conectado.</string>
+    <string name="session_cert_turned_down">O carro recusou o certificado</string>
+
+    <string name="connection_stage_talking">Conversando com o carro</string>
+    <string name="connection_stage_securing">Protegendo a conexão</string>
+    <string name="connection_stage_accepted">Certificado aceito: preparando tudo</string>
+    <string name="connection_stage_picture">Iniciando a imagem</string>
+
+    <string name="connection_cert_tls_refused">O carro encerrou a conexão segura: ele não aceita o certificado do telefone.</string>
+    <string name="connection_cert_error">O carro recusou o certificado do telefone (erro de certificado).</string>
+    <string name="connection_cert_untrusted">O carro não confia no certificado em uso.</string>
+    <string name="connection_car_date">Confira a data do carro</string>
+    <string name="connection_car_date_detail">O carro diz que o certificado do telefone não é válido na data dele. Acerte o relógio do carro e conecte o cabo de novo.</string>
+    <string name="connection_unexpected">Resposta inesperada</string>
+    <string name="connection_unexpected_detail">O carro respondeu à verificação do certificado com o código %1$s.</string>
+    <string name="connection_picture_refused">O carro recusou a imagem</string>
+    <string name="connection_picture_refused_detail">O carro não quis abrir a tela dele para o myCar (código %1$s).</string>
+    <string name="connection_no_picture">Sem imagem para o carro</string>
+    <string name="connection_no_picture_detail">O codificador de vídeo do telefone não iniciou (%1$s). O myCar fechou a conexão: conecte de novo.</string>
+    <string name="connection_stage_stuck_cable">Ainda esperando o carro. Se a tela dele perguntar algo ou mostrar o Android Auto, responda ou toque nele; senão, desconecte o cabo e conecte de novo.</string>
+    <string name="connection_ui_failed_detail">O telefone não conseguiu desenhar a tela do carro (%1$s). O myCar encerrou a conexão: conecte de novo.</string>
+    <string name="connection_picture_stopped">A imagem do carro parou</string>
+    <string name="connection_picture_stopped_detail">O codificador de vídeo do telefone continua falhando (%1$s). O myCar fechou a conexão: conecte de novo.</string>
+    <string name="connection_no_answer">O carro não respondeu</string>
+    <string name="connection_no_answer_detail">A conexão abriu, mas o carro não enviou nada. Se o Android perguntar qual app abrir para o carro, escolha o myCar.</string>
+    <string name="connection_no_answer_wireless_detail">A conexão pelo Wi-Fi do carro abriu, mas o carro não enviou nada. Conecte de novo; se continuar acontecendo, desligue e ligue o carro.</string>
+    <string name="connection_hung_up_setup">O carro encerrou a conexão durante a configuração</string>
+    <string name="connection_hung_up_setup_detail">O carro encerrou a conexão enquanto ela era protegida. Isso geralmente significa que ele recusou o certificado.</string>
+    <string name="connection_hung_up_setup_link_detail">A conexão foi encerrada enquanto era protegida, mais provavelmente pelo cabo ou pelo Wi-Fi do carro do que pelo certificado. Conecte de novo.</string>
+    <string name="connection_hung_up_after_cert">O carro encerrou a conexão após o certificado</string>
+    <string name="connection_hung_up_after_cert_detail">O carro aceitou o certificado, mas encerrou a conexão antes do fim da configuração.</string>
+
+    <string name="wireless_link_bt_reaching">Bluetooth: contatando %1$s</string>
+    <string name="wireless_link_bt_talking">Bluetooth: conversando com %1$s</string>
+    <string name="wireless_link_bt_waiting">Aguardando %1$s. Se nada acontecer, desconecte o telefone no menu Bluetooth do carro e conecte de novo</string>
+    <string name="wireless_link_wifi_joining">Wi-Fi: entrando na rede de %1$s</string>
+    <string name="wireless_link_wifi_reaching">Wi-Fi: contatando %1$s</string>
+    <string name="wireless_link_failed">A conexão sem fio falhou</string>
+    <string name="wireless_link_bt_permission">Falta a permissão de Bluetooth</string>
+    <string name="wireless_link_bt_permission_detail">O myCar precisa da permissão Dispositivos por perto para alcançar %1$s. Permita nas configurações do app e tente de novo.</string>
+    <string name="wireless_link_bt_publish_failed">Não foi possível publicar o serviço do Android Auto</string>
+    <string name="wireless_link_bt_no_car">O carro não se conectou pelo Bluetooth</string>
+    <string name="wireless_link_bt_no_car_detail">%1$s não abriu o Android Auto com o telefone. Verifique se o Android Auto sem fio está ativado nas configurações do carro e reconecte o telefone pelo menu Bluetooth do carro.</string>
+    <string name="wireless_link_wifi_failed">Não foi possível entrar no Wi-Fi do carro</string>
+    <string name="wireless_link_wifi_failed_detail">O Android não se conectou à rede de %1$s. Se apareceu um aviso “Conectar ao dispositivo”, é preciso aceitá-lo.</string>
+    <string name="wireless_link_wifi_off">O Wi-Fi do telefone está desligado</string>
+    <string name="wireless_link_wifi_off_detail">Ligue o Wi-Fi do telefone: a conexão sem fio com o carro passa pelo Wi-Fi do carro.</string>
+    <string name="wireless_link_vpn">Uma VPN está bloqueando o carro</string>
+    <string name="wireless_link_vpn_detail">Uma VPN neste telefone mantém o myCar fora do Wi-Fi de %1$s. Deixe o myCar fora da VPN no app dela (apps excluídos, tunelamento dividido), desative a VPN durante a viagem ou conecte com o cabo. Com “Bloquear conexões sem VPN” ativado, o Android também bloqueia o myCar fora da VPN: desative isso nas configurações de VPN do Android.</string>
+    <string name="wireless_link_blocked_detail">O Android não deixa o myCar chegar ao Wi-Fi de %1$s (permissão negada). Com uma VPN ativa e “Bloquear conexões sem VPN” ativado, o Android também bloqueia os apps deixados fora da VPN: desative isso nas configurações de VPN do Android, ou deixe o myCar dentro da VPN e conecte com o cabo. No GrapheneOS, verifique também se o myCar tem a permissão Rede.</string>
+    <string name="wireless_link_tailscale_detail">O Tailscale mantém o myCar fora do Wi-Fi de %1$s. No Tailscale: Settings, App split tunneling, deixe o myCar de fora – aí o Plancia e o Xonos dentro do myCar passam pelos apps Plancia e Xonos, se estiverem no telefone. Ou desative o Tailscale durante a viagem, ou conecte com o cabo. Com “Bloquear conexões sem VPN” ativado, o Android também bloqueia o myCar fora do Tailscale: desative isso nas configurações de VPN do Android.</string>
+    <string name="wireless_link_no_connection">Na rede Wi-Fi do carro, mas sem conexão</string>
+    <string name="wireless_link_no_connection_detail">O myCar entrou na rede de %1$s, mas não conseguiu alcançar o Android Auto em %2$s.</string>
+    <string name="wireless_link_local_network_detail">O Android deixa o myCar fora das redes locais, e o Wi-Fi do carro é uma delas: no telefone, dê ao myCar a permissão Dispositivos próximos e conecte de novo.</string>
+
+    <string name="bridge_through">Pelo app %1$s: %2$s</string>
+    <string name="bridge_no_answer">ele não respondeu. Abra o app %1$s uma vez e tente de novo.</string>
+    <string name="bridge_unknown">ele não conhece a ponte deste myCar. Atualize o app %1$s.</string>
+    <string name="bridge_not_mycar">ele não aceita este myCar. Atualize o app %1$s.</string>
+    <string name="bridge_not_ours">ele está configurado com outro endereço. Use o mesmo endereço no myCar e no app %1$s.</string>
+    <string name="bridge_not_understood">a resposta dele não foi entendida. Atualize o app %1$s.</string>
+    <string name="bridge_closed">ele fechou. Tente de novo.</string>
+    <string name="bridge_server_starting">o %1$s neste telefone ainda está iniciando. O myCar continua tentando.</string>
+    <string name="bridge_server_silent">o %1$s também não responde a ele. Verifique se o Tailscale está ativado e se o %1$s está rodando.</string>
+    <string name="bridge_no_connection">sem conexão (%1$s).</string>
+
+    <string name="channel_session">Conectado ao carro</string>
+    <string name="channel_audio">Áudio no carro</string>
+    <string name="channel_mirror">Espelhamento do telefone</string>
+    <string name="session_notification_title">O myCar está conectado ao carro</string>
+    <string name="audio_notification_title">Tocando no carro</string>
+    <string name="audio_notification_text">O myCar está enviando o áudio do telefone para o carro.</string>
+    <string name="mirror_notification_title">Espelhando no carro</string>
+    <string name="mirror_notification_text">A tela do carro está mostrando este telefone.</string>
+    <string name="service_notification_stop">Parar</string>
+
+    <string name="accessibility_touch_label">Toque do myCar</string>
+    <string name="listener_notifications_label">Notificações do myCar</string>
+    <string name="service_calls_label">Chamadas do myCar</string>
+</resources>

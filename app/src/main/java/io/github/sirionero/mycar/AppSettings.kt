@@ -1,0 +1,104 @@
+package io.github.sirionero.mycar
+
+import android.content.ComponentName
+import android.content.Context
+import android.content.pm.PackageManager
+import io.github.sirionero.mycar.car.CarProfiles
+
+/** User-facing preferences. Read fresh on every session, so changes apply on the next connect. */
+object AppSettings {
+
+    private const val PREFS = "mycar_settings"
+    private const val KEY_STARTUP_URL = "startup_url"
+    private const val KEY_SKIPPED_CERT_SETUP = "skipped_cert_setup"
+    private const val KEY_SEEN_PERMISSIONS_SETUP = "seen_permissions_setup"
+    private const val KEY_MYCAR_ENABLED = "mycar_enabled"
+
+    private fun prefs(context: Context) =
+        context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+
+    // A car with settings of its own, while it's the drive's car or edited on the phone, has its own
+    // values for the car's settings (CarProfiles), never every car's; every other read and write is
+    // every car's.
+    fun getString(context: Context, key: String, default: String): String =
+        if (CarProfiles.owns(key)) CarProfiles.read(key) ?: default
+        else prefs(context).getString(key, default) ?: default
+
+    fun putString(context: Context, key: String, value: String) {
+        if (CarProfiles.write(key, value)) return
+        prefs(context).edit().putString(key, value).apply()
+    }
+
+    /** The setting [key] for every car, whichever car's own settings are in use now. */
+    fun everyCar(context: Context, key: String, default: String): String =
+        prefs(context).getString(key, default) ?: default
+
+    /** The settings among [keys] stored for every car (the others are at their default). */
+    fun everyCarValues(context: Context, keys: Set<String>): Map<String, String> =
+        prefs(context).all.filterKeys { it in keys }.mapNotNull { (k, v) -> (v as? String)?.let { k to it } }.toMap()
+
+    /** Blank means "use the built-in test page". */
+    fun startupUrl(context: Context): String =
+        prefs(context).getString(KEY_STARTUP_URL, "").orEmpty()
+
+    fun setStartupUrl(context: Context, value: String) {
+        prefs(context).edit().putString(KEY_STARTUP_URL, value.trim()).apply()
+    }
+
+    /** Whether the certificate setup screen has been deliberately skipped. */
+    fun hasSkippedCertSetup(context: Context): Boolean =
+        prefs(context).getBoolean(KEY_SKIPPED_CERT_SETUP, false)
+
+    fun setSkippedCertSetup(context: Context) {
+        prefs(context).edit().putBoolean(KEY_SKIPPED_CERT_SETUP, true).apply()
+    }
+
+    /** Whether the one-by-one permissions wizard has already run once. */
+    fun hasSeenPermissionsSetup(context: Context): Boolean =
+        prefs(context).getBoolean(KEY_SEEN_PERMISSIONS_SETUP, false)
+
+    fun setSeenPermissionsSetup(context: Context) {
+        prefs(context).edit().putBoolean(KEY_SEEN_PERMISSIONS_SETUP, true).apply()
+    }
+
+    /**
+     * Whether myCar is allowed to claim the USB accessory connection. Off leaves the app
+     * installed but disables the MyCarUsbAccessory alias that answers
+     * USB_ACCESSORY_ATTACHED, so a real Android Auto head unit (or Google's own app) gets the
+     * connection instead - the two fight over it otherwise, since only one app can win the
+     * accessory handoff. The alias is separate from MyCarActivity itself - the activity that
+     * shows this very switch - so turning it off can't disable the screen you're looking at.
+     * On by default.
+     */
+    fun myCarEnabled(context: Context): Boolean =
+        prefs(context).getBoolean(KEY_MYCAR_ENABLED, true)
+
+    fun setMyCarEnabled(context: Context, value: Boolean) {
+        prefs(context).edit().putBoolean(KEY_MYCAR_ENABLED, value).apply()
+        applyMyCarEnabled(context)
+        // Off: a wireless start-up under way stops too, not only the next ones.
+        if (!value) io.github.sirionero.mycar.wireless.WirelessLink.stopUnlessDriving(context)
+    }
+
+    /**
+     * Makes the USB alias match the saved switch. Called at every launch as well, so a switch
+     * saved without the alias following it (an older build crashed right there) heals itself.
+     * Only the alias changes: the driver's "always open with myCar" choice for the car is kept.
+     */
+    fun applyMyCarEnabled(context: Context) {
+        val value = myCarEnabled(context)
+        val appContext = context.applicationContext
+        // The class name comes from the code's namespace, not the package: a debug build installs
+        // as ".dev", but the alias is still io.github.sirionero.mycar.MyCarUsbAccessory.
+        val component = ComponentName(appContext.packageName, "${MyCarActivity::class.java.`package`!!.name}.MyCarUsbAccessory")
+        val state = if (value) {
+            PackageManager.COMPONENT_ENABLED_STATE_DEFAULT
+        } else {
+            PackageManager.COMPONENT_ENABLED_STATE_DISABLED
+        }
+        val pm = appContext.packageManager
+        if (pm.getComponentEnabledSetting(component) == state) return
+        runCatching { pm.setComponentEnabledSetting(component, state, PackageManager.DONT_KILL_APP) }
+            .onFailure { MyCarLog.e("could not switch the USB connection ${if (value) "on" else "off"}", it) }
+    }
+}

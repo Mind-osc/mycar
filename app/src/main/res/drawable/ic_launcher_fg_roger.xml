@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The "Roger" app icon: a Jolly Roger made of myCar's padlock (the shapes of
+     ic_launcher_monochrome). Crossed bones behind it, ending where the logo's feet are; the padlock a
+     skull, two eyes cut out above the keyhole; a ring of the flag's black keeps the body off the bones. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M33,42 L75,72"
+        android:strokeColor="#FFF2F2F2"
+        android:strokeWidth="5.2"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M30.59,39.11 a3.0,3.0 0 1 0 6.0,0 a3.0,3.0 0 1 0 -6.0,0 Z"
+        android:fillColor="#FFF2F2F2"/>
+    <path
+        android:pathData="M27.45,43.50 a3.0,3.0 0 1 0 6.0,0 a3.0,3.0 0 1 0 -6.0,0 Z"
+        android:fillColor="#FFF2F2F2"/>
+    <path
+        android:pathData="M74.55,70.50 a3.0,3.0 0 1 0 6.0,0 a3.0,3.0 0 1 0 -6.0,0 Z"
+        android:fillColor="#FFF2F2F2"/>
+    <path
+        android:pathData="M71.41,74.89 a3.0,3.0 0 1 0 6.0,0 a3.0,3.0 0 1 0 -6.0,0 Z"
+        android:fillColor="#FFF2F2F2"/>
+    <path
+        android:pathData="M75,42 L33,72"
+        android:strokeColor="#FFF2F2F2"
+        android:strokeWidth="5.2"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M74.55,43.50 a3.0,3.0 0 1 0 6.0,0 a3.0,3.0 0 1 0 -6.0,0 Z"
+        android:fillColor="#FFF2F2F2"/>
+    <path
+        android:pathData="M71.41,39.11 a3.0,3.0 0 1 0 6.0,0 a3.0,3.0 0 1 0 -6.0,0 Z"
+        android:fillColor="#FFF2F2F2"/>
+    <path
+        android:pathData="M30.59,74.89 a3.0,3.0 0 1 0 6.0,0 a3.0,3.0 0 1 0 -6.0,0 Z"
+        android:fillColor="#FFF2F2F2"/>
+    <path
+        android:pathData="M27.45,70.50 a3.0,3.0 0 1 0 6.0,0 a3.0,3.0 0 1 0 -6.0,0 Z"
+        android:fillColor="#FFF2F2F2"/>
+    <path
+        android:pathData="M39,44 H69 A8.5,8.5 0 0 1 77.5,52.5 V64 A8.5,8.5 0 0 1 69,72.5 H39 A8.5,8.5 0 0 1 30.5,64 V52.5 A8.5,8.5 0 0 1 39,44 Z"
+        android:fillColor="#FF141414"/>
+    <path
+        android:pathData="M45.5,46 V41.5 A8.5,8.5 0 0 1 62.5,41.5 V46"
+        android:strokeColor="#FFF2F2F2"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M40,46.5 H68 A6,6 0 0 1 74,52.5 V64 A6,6 0 0 1 68,70 H40 A6,6 0 0 1 34,64 V52.5 A6,6 0 0 1 40,46.5 Z M54,55 A3.4,3.4 0 0 0 51.8,61 L50.8,66.2 H57.2 L56.2,61 A3.4,3.4 0 0 0 54,55 Z M40.80,54.40 a3.7,3.7 0 1 0 7.4,0 a3.7,3.7 0 1 0 -7.4,0 Z M59.80,54.40 a3.7,3.7 0 1 0 7.4,0 a3.7,3.7 0 1 0 -7.4,0 Z"
+        android:fillType="evenOdd"
+        android:fillColor="#FFF2F2F2"/>
+</vector>

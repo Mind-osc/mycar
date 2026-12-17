@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cars_group">Τα αυτοκίνητά μου</string>
+    <string name="cars_group_detail">Δικές του ρυθμίσεις για κάθε αυτοκίνητο</string>
+    <string name="cars_intro">Το myCar θυμάται τα αυτοκίνητα στα οποία συνδέεται. Ενεργοποιήστε τις δικές του ρυθμίσεις για ένα αυτοκίνητο: παίρνει ένα αντίγραφο των τωρινών, και από εκεί και πέρα οι αλλαγές για όλα τα αυτοκίνητα δεν το επηρεάζουν, και ό,τι αλλάζετε για αυτό μένει σε αυτό: μέγεθος οθόνης, εμφάνιση, σελίδες, εφαρμογές, μουσική και ήχος.</string>
+    <string name="cars_none">Δεν υπάρχουν ακόμα αυτοκίνητα. Μετά από μια διαδρομή με το myCar, το αυτοκίνητο εμφανίζεται εδώ.</string>
+    <string name="cars_unnamed">Αυτοκίνητο χωρίς όνομα</string>
+    <string name="cars_connected_now">Συνδεδεμένο τώρα</string>
+    <string name="cars_last_drive">Τελευταία διαδρομή: %1$s</string>
+    <string name="cars_own_on">Δικές του ρυθμίσεις</string>
+    <string name="cars_own_off">Όπως όλα τα αυτοκίνητα</string>
+    <string name="cars_own_detail">Ενεργές: αυτό το αυτοκίνητο κρατά δικό του αντίγραφο των ρυθμίσεων, οι αλλαγές για όλα τα αυτοκίνητα δεν το επηρεάζουν. Ανενεργές: χρησιμοποιεί τις ρυθμίσεις όλων των αυτοκινήτων.</string>
+    <string name="cars_name">Όνομα</string>
+    <string name="cars_name_detail">Αφήστε το κενό για το όνομα που δίνει το ίδιο το αυτοκίνητο.</string>
+    <string name="cars_route_same">Όπως όλα τα αυτοκίνητα (%1$s)</string>
+    <string name="cars_edit_screen">Αλλαγή της οθόνης αυτού του αυτοκινήτου</string>
+    <string name="cars_edit_screen_detail">Μέγεθος, εμφάνιση, ταπετσαρία, σελίδες, δίπλα στον χάρτη, εφαρμογές, κουμπί Jolly</string>
+    <string name="cars_edit_busy">Κατά τη διάρκεια μιας διαδρομής αλλάζετε τις ρυθμίσεις του συνδεδεμένου αυτοκινήτου.</string>
+    <string name="cars_clear">Νέα αρχή από τις ρυθμίσεις όλων των αυτοκινήτων</string>
+    <string name="cars_clear_detail">Οι ρυθμίσεις του γίνονται αντίγραφο των ρυθμίσεων όλων των αυτοκινήτων, όπως είναι τώρα</string>
+    <string name="cars_clear_confirm">Να αντικατασταθούν οι ρυθμίσεις του %1$s με αντίγραφο των ρυθμίσεων όλων των αυτοκινήτων;</string>
+    <string name="cars_clear_yes">Αντικατάσταση</string>
+    <string name="cars_forget">Διαγραφή αυτού του αυτοκινήτου</string>
+    <string name="cars_forget_detail">Το όνομα, οι δικές του ρυθμίσεις και ο ήχος. Το myCar το θυμάται ξανά στην επόμενη διαδρομή.</string>
+    <string name="cars_forget_confirm">Να διαγραφεί το %1$s;</string>
+    <string name="cars_forget_yes">Διαγραφή</string>
+    <string name="cars_banner_editing">%1$s: ό,τι αλλάζετε εδώ ισχύει μόνο για αυτό το αυτοκίνητο.</string>
+    <string name="cars_banner_driving">Το %1$s είναι συνδεδεμένο και έχει δικές του ρυθμίσεις: ό,τι αλλάζετε εδώ ισχύει μόνο για αυτό το αυτοκίνητο.</string>
+    <string name="cars_banner_all">Για όλα τα αυτοκίνητα, εκτός από όσα έχουν δικές τους ρυθμίσεις: %1$s.</string>
+    <string name="settings_audio_my_cars">Τα αυτοκίνητα με δικές τους ρυθμίσεις στα Αυτοκίνητά μου κρατούν τον ήχο τους.</string>
+    <string name="car_settings_this_car">Ρυθμίσεις αυτού του αυτοκινήτου</string>
+    <string name="car_settings_this_car_all">Όπως όλα τα αυτοκίνητα</string>
+    <string name="car_settings_this_car_own">Δικές του</string>
+    <string name="car_settings_this_car_note">%1$s: ό,τι αλλάζετε από εδώ και πέρα μένει σε αυτό το αυτοκίνητο. Στο τηλέφωνο, Ρυθμίσεις &gt; Τα αυτοκίνητά μου.</string>
+</resources>

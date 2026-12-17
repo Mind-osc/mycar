@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cars_group">Мои автомобили</string>
+    <string name="cars_group_detail">Свои настройки для каждого автомобиля</string>
+    <string name="cars_intro">myCar запоминает автомобили, к которым подключается. Включите собственные настройки автомобиля: он получит копию текущих, после этого изменения для всех автомобилей его не затрагивают, а то, что вы меняете для него, остаётся за ним: размер экрана, вид, страницы, приложения, музыка и звук.</string>
+    <string name="cars_none">Автомобилей пока нет. После поездки с myCar автомобиль появится здесь.</string>
+    <string name="cars_unnamed">Автомобиль без названия</string>
+    <string name="cars_connected_now">Подключён сейчас</string>
+    <string name="cars_last_drive">Последняя поездка: %1$s</string>
+    <string name="cars_own_on">Собственные настройки</string>
+    <string name="cars_own_off">Как у всех автомобилей</string>
+    <string name="cars_own_detail">Включено: этот автомобиль хранит свою копию настроек, изменения для всех автомобилей его не затрагивают. Выключено: он использует настройки всех автомобилей.</string>
+    <string name="cars_name">Название</string>
+    <string name="cars_name_detail">Оставьте пустым, чтобы использовать название, которое даёт себе автомобиль.</string>
+    <string name="cars_route_same">Как у всех автомобилей (%1$s)</string>
+    <string name="cars_edit_screen">Изменить экран этого автомобиля</string>
+    <string name="cars_edit_screen_detail">Размер, вид, обои, страницы, рядом с картой, приложения, кнопка Jolly</string>
+    <string name="cars_edit_busy">Во время поездки вы меняете настройки подключённого автомобиля.</string>
+    <string name="cars_clear">Начать заново с настроек всех автомобилей</string>
+    <string name="cars_clear_detail">Его настройки станут копией настроек всех автомобилей в их нынешнем виде</string>
+    <string name="cars_clear_confirm">Заменить настройки %1$s копией настроек всех автомобилей?</string>
+    <string name="cars_clear_yes">Заменить</string>
+    <string name="cars_forget">Забыть этот автомобиль</string>
+    <string name="cars_forget_detail">Его название, собственные настройки и звук. myCar снова запомнит его в следующей поездке.</string>
+    <string name="cars_forget_confirm">Забыть %1$s?</string>
+    <string name="cars_forget_yes">Забыть</string>
+    <string name="cars_banner_editing">%1$s: то, что вы меняете здесь, относится только к этому автомобилю.</string>
+    <string name="cars_banner_driving">%1$s подключён и имеет собственные настройки: то, что вы меняете здесь, относится только к этому автомобилю.</string>
+    <string name="cars_banner_all">Для всех автомобилей, кроме тех, у которых собственные настройки: %1$s.</string>
+    <string name="settings_audio_my_cars">Автомобили с собственными настройками в разделе «Мои автомобили» сохраняют свой звук.</string>
+    <string name="car_settings_this_car">Настройки этого автомобиля</string>
+    <string name="car_settings_this_car_all">Как у всех автомобилей</string>
+    <string name="car_settings_this_car_own">Собственные</string>
+    <string name="car_settings_this_car_note">%1$s: то, что вы меняете с этого момента, остаётся за этим автомобилем. На телефоне: Настройки &gt; Мои автомобили.</string>
+</resources>

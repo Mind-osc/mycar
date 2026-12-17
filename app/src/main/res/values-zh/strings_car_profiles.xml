@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cars_group">我的汽车</string>
+    <string name="cars_group_detail">每辆车各自的设置</string>
+    <string name="cars_intro">myCar 会记住它连接过的汽车。打开某辆车的独立设置后，它会复制一份当前的设置，此后针对所有汽车的更改不会影响它，你为它做的更改也只属于它：屏幕大小、外观、页面、应用、音乐和声音。</string>
+    <string name="cars_none">还没有汽车。用 myCar 行驶一次后，汽车会出现在这里。</string>
+    <string name="cars_unnamed">未命名的汽车</string>
+    <string name="cars_connected_now">当前已连接</string>
+    <string name="cars_last_drive">上次行驶：%1$s</string>
+    <string name="cars_own_on">独立设置</string>
+    <string name="cars_own_off">与所有汽车相同</string>
+    <string name="cars_own_detail">打开时，这辆车保留自己的一份设置副本，针对所有汽车的更改不会影响它。关闭时，它使用所有汽车的设置。</string>
+    <string name="cars_name">名称</string>
+    <string name="cars_name_detail">留空则使用汽车自己的名称。</string>
+    <string name="cars_route_same">与所有汽车相同（%1$s）</string>
+    <string name="cars_edit_screen">更改这辆车的屏幕</string>
+    <string name="cars_edit_screen_detail">大小、外观、壁纸、页面、地图旁显示、应用、Jolly 按钮</string>
+    <string name="cars_edit_busy">行驶中你更改的是已连接汽车的设置。</string>
+    <string name="cars_clear">从所有汽车的设置重新开始</string>
+    <string name="cars_clear_detail">它的设置会变成所有汽车当前设置的副本</string>
+    <string name="cars_clear_confirm">用所有汽车设置的副本替换 %1$s 的设置？</string>
+    <string name="cars_clear_yes">替换</string>
+    <string name="cars_forget">忘记这辆车</string>
+    <string name="cars_forget_detail">它的名称、独立设置和音频。下次行驶时 myCar 会再次记住它。</string>
+    <string name="cars_forget_confirm">忘记 %1$s？</string>
+    <string name="cars_forget_yes">忘记</string>
+    <string name="cars_banner_editing">%1$s：你在这里做的更改只对这辆车有效。</string>
+    <string name="cars_banner_driving">%1$s 已连接并有独立设置：你在这里做的更改只对这辆车有效。</string>
+    <string name="cars_banner_all">适用于所有汽车，有独立设置的除外：%1$s。</string>
+    <string name="settings_audio_my_cars">在“我的汽车”中有独立设置的汽车保留各自的音频。</string>
+    <string name="car_settings_this_car">这辆车的设置</string>
+    <string name="car_settings_this_car_all">与所有汽车相同</string>
+    <string name="car_settings_this_car_own">独立</string>
+    <string name="car_settings_this_car_note">%1$s：从现在起你做的更改只属于这辆车。在手机上：设置 &gt; 我的汽车。</string>
+</resources>

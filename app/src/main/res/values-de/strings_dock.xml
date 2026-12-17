@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Where the dock goes on the car's screen (car/DockPlace.kt): in the car's Settings and on the phone, Car screen -->
+    <string name="car_dock_place">Position des Docks</string>
+    <string name="car_dock_place_left">Links</string>
+    <string name="car_dock_place_right">Rechts</string>
+    <string name="car_dock_place_top">Oben</string>
+    <string name="car_dock_place_bottom">Unten</string>
+    <!-- No bar: each of the dock's buttons a bubble over the screen, moved by holding it (car/DockBubbles.kt) -->
+    <string name="car_dock_place_bubbles">Roger</string>
+    <string name="car_dock_bubbles_note">Keine Leiste: Jede Taste des Docks ist eine Blase über dem Bildschirm. Halte eine gedrückt und zieh sie, wohin du willst; gehalten und losgelassen, tut sie, was langes Drücken im Dock tut. Außerhalb der Übersichten sammeln sie sich unten in einer großen Blase.</string>
+    <!-- Every bubble back where it starts, down the left as the dock -->
+    <string name="car_dock_bubbles_reset">Blasen zurücksetzen</string>
+    <!-- Under the pictures on the phone -->
+    <string name="car_dock_place_detail">Das Dock mit der Uhr, den Apps, dem Sprachassistenten und der App-Übersicht: an einer Seite des Bildschirms des Autos, oben, unten, oder als Blasen, wo du willst, über dem Bildschirm. Ein Auto mit eigenen Einstellungen behält seine.</string>
+    <!-- Roger's welcome on the car screen, after picking Roger: two lines, the second in gold -->
+    <string name="car_roger_motto_top">Du wählst alles:</string>
+    <string name="car_roger_motto_bottom">dein Auto ist dein Kurs.</string>
+</resources>

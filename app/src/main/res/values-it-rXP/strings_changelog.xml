@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.8.2-alpha -->
+    <string-array name="changelog_58">
+        <item>L\'arrembaggio a Spotify sul telefono (Timone &gt; Ballate &gt; «Arruolati sul telefono») non si arena più su «Oops! Something went wrong» dopo l\'indirizzo email: la pagina ora issa i colori del browser del telefono, e Spotify la lascia passare. Sei già a bordo? Non cambia niente.</item>
+    </string-array>
+    <!-- 0.8.1-alpha -->
+    <string-array name="changelog_57">
+        <item>Roger: le nuvolette ora veleggiano sopra la mappa e le pagine e non spingono via nessuno: schede e tasti dell\'app della mappa, il lettore accanto alla mappa e le pagine restano all\'ancora dove sono, come senza nuvolette. Una nuvoletta sopra un tasto? Tienila premuta e portala altrove.</item>
+        <item>Il lettore accanto alla mappa: il vetro sotto i comandi è più limpido, e con la copertina video (Spotify Web) sotto i comandi ondeggia il video, non più la copertina ferma.</item>
+        <item>«Suggerimenti della mappa in partenza» (Timone, a bordo o sul telefono in Schermo di bordo): ammainali e l\'app della mappa (Vela, per dire) salpa sulla mappa sola, con l\'elenco dei suggerimenti al riparo dietro il tasto «Suggerimenti» in alto a sinistra.</item>
+    </string-array>
+    <!-- 0.8.0-alpha -->
+    <string-array name="changelog_56">
+        <item>Le mie auto: myCar si ricorda di ogni nave che abborda, e ognuna può tenere il suo codice di bordo (sul telefono in Timone &gt; Le mie auto, o a bordo in cima al Timone). Quando lo issi, la nave prende una copia delle impostazioni come sono, e da lì quello che cambi per tutta la flotta non la sfiora. Anche l\'audio fa rotta per conto suo: Bluetooth su una nave, Automatico su un\'altra.</item>
+        <item>Il dock getta l\'ancora dove vuoi tu: lungo il fianco sinistro o destro, o in alto o in basso sullo schermo di bordo (Timone &gt; Posizione del dock, a bordo o sul telefono in Schermo di bordo). Mappa e schermo restano saldi mentre si sposta, e ogni nave può tenere il suo.</item>
+        <item>Roger: niente barra, niente catene. Ogni tasto del dock rompe gli ormeggi e diventa una nuvoletta sopra lo schermo, piena della sua icona: tienila premuta e portala dove vuoi, anche sopra la mappa. Fuori dalle plance la ciurma si raduna in una grande nuvoletta in basso, lontano dall\'elenco delle app, e al ritorno riprende il largo verso i posti che hai scelto. Scegli Roger e un benvenuto issa la bandiera.</item>
+        <item>Una nuova presentazione a bordo del telefono per la 0.8, con tutto il bottino dalla 0.7: le tue navi, il dock, il tasto Jolly Roger, Giochi, la nuvoletta della chiamata, Cinema per le altre app e i colori dell\'icona.</item>
+    </string-array>
+    <!-- 0.7.9-alpha -->
+    <string-array name="changelog_55">
+        <item>Giochi nelle pagine accanto alla mappa: scegli Giochi per una parte di una pagina, o in «Accanto alla mappa» (lì di guardia resta la musica). L\'ultimo gioco che hai giocato salpa lì, senza aprire Giochi, e la sua freccia ne arraffa un altro.</item>
+        <item>La musica che sta suonando tiene la rotta quando parte un gioco: il gioco tiene la bocca cucita sopra di lei finché non accendi il suo audio col tasto nella sua barra.</item>
+        <item>«Controlli sul telefono», accanto a ogni gioco a bordo, issa il telefono come controller del gioco (anche sopra il blocco schermo), e lo schermo di bordo mostra solo l\'immagine. Sul telefono, «Gioca qui» riporta lì tutto il gioco.</item>
+        <item>«Accanto alla mappa» ora può essere anche «Niente, solo la mappa». E una nave il cui adattatore senza fili chiude il viaggio ma tiene aperto il Bluetooth (per esempio mentre si vede la telecamera della retromarcia) non resta più alla deriva: con «Abbordaggio senza fili automatico» acceso, dopo 20 s myCar torna in ascolto.</item>
+        <item>Il Jolly Roger sventola coi colori e l\'emblema che scegli tu (tienilo premuto a bordo, o sul telefono in Timone &gt; Schermo di bordo &gt; Colori ed emblema) e fa un piccolo guizzo quando lo tocchi. E anche la bandiera di myCar sul telefono cambia colori: Classica, Bianco e nero, Bianca, Monokai o Roger, in Timone &gt; In coperta &gt; Icona dell\'app.</item>
+    </string-array>
+    <string-array name="changelog_54">
+        <item>Nuova stiva a bordo: Giochi. Giochi per Game Boy, Game Boy Color e Game Boy Advance sullo schermo di bordo o sul telefono, coi tasti sullo schermo, i tasti e la manopola di bordo o un gamepad. Navigano dentro myCar con l\'emulatore mGBA, e ogni gioco riparte da dove hai gettato l\'ancora.</item>
+        <item>Giochi gratuiti da arraffare con un tocco (Giochi gratuiti, a bordo o sul telefono in Timone &gt; Giochi), oppure i tuoi file .gb, .gbc e .gba con «Aggiungi giochi dal telefono». Non sale a bordo niente finché non lo chiedi.</item>
+        <item>Sul telefono, «Gioca sullo schermo dell\'auto» issa il gioco su tutti e due gli schermi e il telefono diventa il controller. «Giochi solo ad auto ferma» fa la guardia: mentre la nave naviga il gioco aspetta, e un compagno di ciurma può giocarlo sul telefono. Giochi si apre anche a voce.</item>
+    </string-array>
+
+    <string-array name="changelog_53">
+        <item>Le pagine web a bordo possono chiedere la posizione del telefono, come il sito di ABRP in Cinema: rispondi sullo schermo di bordo, e sul telefono Timone &gt; Cinema elenca i siti a cui l\'hai data, per riprendertela.</item>
+        <item>Le autoradio che ammutoliscono subito dopo aver accettato il certificato, come quella di una Kia Telluride 2021, vengono abbordate in un altro modo: stacca il cavo e riattaccalo.</item>
+        <item>Senza fili: quando Android tiene myCar fuori dalla rete («Blocca connessioni senza VPN», o il permesso Rete su GrapheneOS), myCar lo dice in pochi secondi.</item>
+        <item>Audiobookshelf e le altre app che tengono la loro stiva solo per Google restano ai tuoi ordini invece di affondarsi da sole.</item>
+        <item>Voce: il modello Canary si carica anche sui telefoni con meno memoria libera, è pronto prima e resta a bordo se il cavo o il Wi-Fi cadono per un momento.</item>
+    </string-array>
+
+    <string-array name="changelog_52">
+        <item>Le navi che vogliono un\'immagine di ogni svolta sul quadro strumenti (gli indicatori dietro il volante) ora la ricevono, non più spesso di quanto la chiedono: la MG ZS 2024 chiudeva la connessione appena si metteva in rotta. Se una nave chiude ancora la connessione due volte di fila quando si mette in rotta, myCar non le manda più svolte e te lo dice; a bordo si rimandano da Timone &gt; Abbordaggio.</item>
+        <item>Cinema riproduce i video di NewPipe e delle app simili: scegli «myCar · Cinema» come lettore esterno, oppure condividi un link con myCar. Una pagina web condivisa, o un video dalla rete di casa, si issa solo dopo il tuo sì sullo schermo di bordo.</item>
+        <item>La flotta può anche scorrere dalla coffa alla chiglia come un unico elenco (Formazione della flotta, nel Timone a bordo o sul telefono nel Timone &gt; Schermo di bordo), e a bordo il Timone resta dove l\'hai lasciato per tutta la traversata, invece di tornare in cima.</item>
+        <item>Se dire a una nave l\'indirizzo Bluetooth del telefono le fa smettere di suonare le ballate del telefono dal Bluetooth, myCar non lo dice più a quella nave e te lo fa sapere.</item>
+    </string-array>
+
+    <string-array name="changelog_51">
+        <item>Abbordaggio senza fili: se una VPN sul telefono tiene myCar fuori dal Wi-Fi della nave, ora myCar lo dice in pochi secondi, sulla Home e nella sua notifica, e spiega come rimettersi in rotta.</item>
+        <item>Le app che non accettano myCar a bordo, come ABRP, ora dicono perché in parole semplici, hanno la X rossa e non salpano più da sole.</item>
+    </string-array>
+
+    <string-array name="changelog_50">
+        <item>Nuova bandiera Jolly Roger sul molo, sopra il pappagallo di bordo: un tocco fa quello che scegli tu: chiamare un compare, parlamentare con un\'IA, avviare qualcosa in Home Assistant (una scena, una luce, il cancello), fare rotta verso un porto, dare un ordine al pappagallo o abbordare un\'app. Tienila premuta per cambiarla, a bordo o sul telefono nel Timone &gt; Schermo di bordo. Non ti serve? Ammainala lì e il molo torna com\'era.</item>
+        <item>Una chiamata in corso ora è una piccola nuvoletta che galleggia sopra ogni schermata finché non finisce, con la foto della persona con cui parli, da quanto dura e un tasto rosso per riattaccare. Toccala per aprire il Telefono; tienila premuta e trascinala dove vuoi: lì getta l\'àncora anche per le prossime chiamate.</item>
+        <item>Spotify Web: un tasto sulla copertina dell\'organetto accanto alla mappa issa le copertine video: le ballate con un Canvas mostrano il loro breve video in loop al posto della copertina, finché non tocchi di nuovo il tasto (anche nel Timone). Se non compare nessun video, apri una volta la «Now playing view» di Spotify e scegli la sua vista Canvas.</item>
+        <item>Gli schermi divisi (mappa e ballate, un\'app accanto alla mappa, le pagine) ora sono pannelli morbidi e arrotondati, che galleggiano sopra l\'orizzonte.</item>
+        <item>Abbordaggio senza fili: un Wi-Fi di casa con indirizzi come quelli della nave non lo tiene più in porto per minuti, myCar ricomincia subito quando l\'adattatore senza fili della nave si riavvia, e richiama l\'adattatore pochi secondi dopo che il suo Bluetooth è salito a bordo.</item>
+        <item>Nuova opzione «Lascia la radio della nave finché il telefono non intona»: con l\'audio tramite myCar, la nave resta sulla sua radio (DAB+, FM) finché sul telefono non suona qualcosa.</item>
+        <item>Quando passi alla radio di bordo, la voce di una mappa, una pagina web o il pappagallo non te la tolgono più, e le indicazioni a voce, le risposte e il bip del pappagallo in ascolto abbassano la radio e poi la lasciano tornare, come fa Android Auto.</item>
+        <item>Con l\'audio tramite myCar, quando la nave prende le casse per un momento (la sua voce, un annuncio), le ballate del telefono vanno in pausa e poi riprendono, invece di suonare senza che nessuno a bordo le senta.</item>
+        <item>Spotify Web salpa da solo all\'inizio della traversata, anche quando la radio di bordo preme di nuovo Play mentre la pagina si sta ancora caricando.</item>
+        <item>Quando la voce del telefono non riesce a parlare, myCar mostra la risposta e riporta le ballate in pochi secondi, e sul telefono, nel Timone &gt; Pappagallo, myCar ti dice quale voce manca. Il modello vocale grande sale a bordo solo nelle traversate più lunghe, e solo se il telefono ha la memoria che serve.</item>
+        <item>Se l\'assistente vocale di Home Assistant ha perso il suo agente di conversazione, myCar fa la domanda a uno ancora a galla, o ti dice cosa sistemare.</item>
+        <item>La condivisione schermo tiene acceso lo schermo del telefono, lo gira nel verso dell\'immagine della nave, lascia suonare le ballate a bordo e ti dice come tornare a bordo di myCar.</item>
+        <item>Col cavo: la Home di myCar ti dice cosa controllare quando il telefono si carica ma nessuna nave risponde all\'appello (su GrapheneOS, l\'impostazione USB-C port), e la prima configurazione spiega cosa vuol dire ogni scelta dell\'audio a bordo.</item>
+        <item>Una nave con lo schermo verticale riceve un\'immagine verticale quando ne offre una, e Assetto dello schermo non dice più «Nessun profilo per questa nave».</item>
+        <item>Una Waze modificata con Morphe che non accetta myCar a bordo ha una X rossa, e la nave ti dice cosa aggiungere alla patch.</item>
+        <item>Da Gearslip: gli avvisi delle app di bordo sullo schermo della nave (Waze chiede se un pericolo c\'è ancora), le Hyundai più attempate che si incagliavano all\'avvio, le indicazioni a voce che tornano quando la voce non era partita, le ballate ripartite da sole dopo la traversata rimesse in pausa, i tasti «Nel forziere» di Metrolist e «Rotta sul prossimo capitolo» di AntennaPod, e il nome che hai dato alla nave nel Bluetooth.</item>
+        <item>Le navi che tenevano lo schermo nero con le ballate in Bluetooth (come la Mitsubishi Mirage 2024) ricevono l\'immagine dopo 5 secondi, e subito quando myCar le conosce; le autoradio Toyota che si fermavano prima di un abbordaggio senza fili ricevono la risposta che aspettano; e per le navi che ne hanno bisogno, l\'indirizzo Bluetooth del telefono si può scrivere nel Timone &gt; Abbordaggio.</item>
+        <item>Il resoconto della traversata dice se la nave si è spenta, ha smesso di rispondere o ha perso il suo Wi-Fi in navigazione.</item>
+    </string-array>
+
+    <string-array name="changelog_49">
+        <item>Xonos dentro myCar ora naviga col motore di Xonos 0.1.55: un artista si apre senza imbarcare prima tutti i suoi brani (salgono a bordo quando apri «Tutte le ballate») e il menu di bordo aspetta Music Assistant invece di mostrare stive vuote.</item>
+        <item>Con Music Assistant sul telefono, nell\'app Xonos: play, salti e scelta di un brano aspettano fino a un minuto che rimetta le vele al vento, invece di gridare che non è collegato.</item>
+        <item>Xonos più robusto: un decoder audio che fa acqua viene sostituito, l\'accesso si rinnova prima che scada, e Spotify, rimasto incagliato in Music Assistant da un ascolto che nessuno sente più, si disincaglia se nessun altro lettore lo usa (con un account amministratore).</item>
+        <item>Se l\'auto si spegne mentre manca la rete o durante una chiamata, Xonos non riattacca più a suonare dall\'altoparlante del telefono quando la rete torna o la chiamata finisce.</item>
+        <item>Dopo aver scelto un album o una playlist a bordo, il lettore non mostra più il loro nome al posto della ballata che suona. Le ballate senza copertina ora issano l\'icona dei brani di Xonos.</item>
+    </string-array>
+
+    <string-array name="changelog_48">
+        <item>L\'Autoplay non intona più le ballate dall\'altoparlante del telefono, giù in tasca, quando il Bluetooth della musica di bordo non è ancora salito: lo aspetta fino a un minuto, e una pausa o un brano che scegli nel frattempo restano.</item>
+    </string-array>
+
+    <string-array name="changelog_47">
+        <item>La mappa non resta più nera e senza posizione quando il Wi-Fi dell\'auto cade e torna durante la navigazione, o quando sali a bordo con myCar rimasta aperta sul telefono bloccato. Barra dritta!</item>
+        <item>Col piratesco, la voce e i numeri di telefono seguono di nuovo il porto di casa del tuo telefono.</item>
+    </string-array>
+
+    <string-array name="changelog_46">
+        <item>Tappata una falla: un crash chiudeva myCar e il collegamento dopo un tocco nella pagina di Plancia, passando poi alla mappa o alla flotta, quando l\'app Plancia ne prendeva il posto o al cambio di tema.</item>
+        <item>Arrr, parla da pirata: nel Timone &gt; Parlata, ogni testo di myCar in termini pirateschi, nella tua lingua. La rotta la scegliamo noi, e al diavolo le imposizioni!</item>
+        <item>Un nuovo orizzonte in movimento, myCar · Ribelle: le onde e un veliero che resiste a ogni burrasca con la sua bandiera col teschio.</item>
+        <item>Se myCar si chiude da sola, all\'avvio successivo il diario di bordo dice perché Android l\'ha chiusa (un crash, la memoria, nessuna risposta), così si può tappare la falla.</item>
+        <item>I modelli della voce si caricano a bordo uno alla volta, mai dopo la fine della traversata, e prima del primo comando solo se avanza memoria.</item>
+        <item>Mini organetto: sugli schermi piccoli salpa lontano dai tasti della mappa, lasciato sotto di loro si sposta appena fuori, e i tasti sbiaditi della mappa non prendono più i tocchi destinati alla mappa.</item>
+        <item>Strofe: ogni ballata parte dalla prima riga, e la versione live di un\'altra ballata non porta più le sue parole.</item>
+        <item>Spotify e gli altri servizi musicali: «metti …» aspetta la pagina fino a 25 secondi, e un Play ancora in attesa non parte se nel frattempo hai cambiato ballata.</item>
+        <item>Scegliere la radio di bordo ferma un video o una radio in Cinema o nel browser, e non ripartono da soli. L\'Autoplay fa partire le ballate solo quando il suono ha una rotta verso la nave.</item>
+        <item>Pappagallo: «avanti», «pausa» o «stop» dentro una domanda più lunga non cambiano più la ballata; «non inviare» e «annulla» vengono sentiti mentre rispondi a un dispaccio; una pausa subito prima di un altro comando musicale non lo annulla più.</item>
+        <item>Il Bottino aspetta la fine di una chiamata, e durante una chiamata le pagine accanto alla mappa e il loro menu stanno sotto la barra della chiamata.</item>
+        <item>Cambiare la parlata di myCar durante la traversata cambia subito lo schermo di bordo; su Android 12 e 13 aprire myCar durante la traversata ridà la posizione alla mappa.</item>
+    </string-array>
+</resources>

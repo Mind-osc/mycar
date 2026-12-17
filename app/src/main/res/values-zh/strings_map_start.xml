@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="car_settings_map_suggestions">启动时显示地图建议</string>
+    <string name="car_settings_map_suggestions_detail">关闭后，地图应用只显示地图：建议列表收在地图上的一个按钮后面。</string>
+    <string name="car_map_suggestions_open">建议</string>
+</resources>

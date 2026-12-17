@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.8.2-alpha -->
+    <string-array name="changelog_58">
+        <item>El inicio de sesión de Spotify en el teléfono (Ajustes &gt; Música &gt; «Iniciar sesión en el teléfono») ya no se queda en «Oops! Something went wrong» tras el correo: la página ahora se presenta como el navegador del teléfono, que Spotify deja pasar. ¿Ya habías iniciado sesión? No cambia nada.</item>
+    </string-array>
+    <!-- 0.8.1-alpha -->
+    <string-array name="changelog_57">
+        <item>Roger: las burbujas ahora flotan sobre el mapa y sus páginas y no mueven nada: las tarjetas y botones de la app del mapa, el reproductor junto al mapa y las páginas se quedan donde están, como sin burbujas. ¿Una burbuja sobre un botón? Mantenla pulsada y muévela.</item>
+        <item>El reproductor junto al mapa: el cristal bajo sus controles es más transparente, y con la portada en vídeo (Spotify Web) debajo se mueve el propio vídeo, ya no la portada fija.</item>
+        <item>«Sugerencias del mapa al arrancar» (Ajustes, en el coche o en el teléfono en Pantalla del coche): desactívalas y la app del mapa (Vela, por ejemplo) se abre solo con el mapa; su lista de sugerencias espera tras el botón «Sugerencias» arriba a la izquierda.</item>
+    </string-array>
+    <!-- 0.8.0-alpha -->
+    <string-array name="changelog_56">
+        <item>Mis coches: myCar recuerda cada coche al que se conecta, y cualquiera puede tener sus propios ajustes (en el teléfono en Ajustes &gt; Mis coches, o en el coche arriba en Ajustes). Al activarlos, el coche toma una copia de los ajustes tal como están, y desde entonces lo que cambies para todos los coches no lo toca. Su audio también es suyo: Bluetooth en un coche, Automático en otro.</item>
+        <item>El dock va donde quieras: a la izquierda o a la derecha, o arriba o abajo de la pantalla del coche (Ajustes &gt; Posición del dock, en el coche o en el teléfono en Pantalla del coche). El mapa y la pantalla siguen como están mientras se mueve, y cada coche puede tener el suyo.</item>
+        <item>Roger: sin barra. Cada botón del dock se convierte en una burbuja sobre la pantalla, llena con su icono: mantén una pulsada y arrástrala adonde quieras, también sobre el mapa. Fuera de los paneles se juntan en una gran burbuja abajo, lejos de la lista de apps, y al volver vuelan adonde las pusiste. Al elegir Roger hay una breve bienvenida.</item>
+        <item>Una nueva presentación en el teléfono para la 0.8, con las novedades desde la 0.7: tus coches, el dock, el botón Jolly, Juegos, la burbuja de la llamada, Cinema para otras apps y el icono de la app.</item>
+    </string-array>
+    <!-- 0.7.9-alpha -->
+    <string-array name="changelog_55">
+        <item>Juegos en las páginas junto al mapa: elige Juegos para una parte de una página, o en «Junto al mapa» (allí la música sigue siendo la opción predeterminada). El último juego al que jugaste se juega ahí mismo, sin abrir Juegos, y su flecha elige otro.</item>
+        <item>La música que está sonando sigue cuando empieza un juego: el juego queda en silencio sobre ella hasta que activas su sonido con el botón de su barra.</item>
+        <item>«Controles en el teléfono», junto a cada juego en el coche, abre el teléfono como mando del juego (también sobre la pantalla de bloqueo), y el coche muestra solo la imagen. En el teléfono, «Jugar aquí» vuelve a traer todo el juego.</item>
+        <item>«Junto al mapa» ahora también puede ser «Nada, solo el mapa». Y un coche cuyo adaptador inalámbrico cierra el viaje pero deja abierto el Bluetooth (por ejemplo mientras se ve la cámara de marcha atrás) ya no se queda desconectado: con «Conectar sin cable automáticamente» activado, myCar vuelve a escucharlo tras 20 s.</item>
+        <item>El botón Jolly tiene el color y el icono que elijas (mantenlo pulsado en el coche, o en el teléfono en Ajustes &gt; Pantalla del coche &gt; Color e icono) y una pequeña animación al tocarlo. Y el icono de myCar en el teléfono también se puede cambiar: Clásico, Blanco y negro, Blanco, Monokai o Roger, en Ajustes &gt; General &gt; Icono de la app.</item>
+    </string-array>
+    <!-- 0.7.8-alpha -->
+    <string-array name="changelog_54">
+        <item>Nueva app: Juegos. Juegos de Game Boy, Game Boy Color y Game Boy Advance en la pantalla del coche o en el teléfono, con botones en la pantalla, los botones y el mando giratorio del coche, o un mando de juegos. Funcionan dentro de myCar con el emulador mGBA, y cada juego sigue donde lo dejaste.</item>
+        <item>Juegos gratis con un toque (Juegos gratis, en el coche o en el teléfono en Ajustes &gt; Juegos), o tus propios archivos .gb, .gbc y .gba con «Añadir juegos del teléfono». No se descarga nada hasta que lo pides.</item>
+        <item>En el teléfono, «Jugar en la pantalla del coche» abre el juego en las dos pantallas y el teléfono hace de mando. «Juegos solo con el coche aparcado» está activado: mientras el coche se mueve el juego espera, y un pasajero puede jugarlo en el teléfono. Juegos también se abre por voz.</item>
+    </string-array>
+
+    <!-- 0.7.7-alpha -->
+    <string-array name="changelog_53">
+        <item>Las páginas web en el coche pueden pedir la ubicación del teléfono, como la web de ABRP en Cinema: respondes en la pantalla del coche, y en el teléfono Ajustes &gt; Cinema muestra los sitios a los que se la diste, para quitársela.</item>
+        <item>Las radios que se quedan calladas justo después de aceptar el certificado, como la de un Kia Telluride 2021, se prueban de otra forma: desconecta el cable y vuelve a conectarlo.</item>
+        <item>Inalámbrico: cuando Android deja a myCar sin red («Bloquear conexiones sin VPN», o el permiso Red en GrapheneOS), myCar lo dice en pocos segundos.</item>
+        <item>Audiobookshelf y las demás apps que reservan su biblioteca para Google siguen pudiéndose controlar en vez de cerrarse.</item>
+        <item>Voz: el modelo Canary se carga también en teléfonos con menos memoria libre, está listo antes y sigue ahí si el cable o el Wi-Fi se caen un momento.</item>
+    </string-array>
+
+    <!-- 0.7.6-alpha -->
+    <string-array name="changelog_52">
+        <item>Los coches que quieren una imagen de cada giro en el cuadro de instrumentos (los indicadores detrás del volante) ahora la reciben, solo con la frecuencia que piden: el MG ZS 2024 colgaba en cuanto empezaba una ruta. Si aun así un coche cuelga dos veces seguidas al empezar una ruta, myCar ya no le envía giros y te lo dice; en el coche se vuelven a enviar desde Ajustes &gt; Conexión.</item>
+        <item>Cinema reproduce vídeos de NewPipe y apps similares: elige «myCar · Cinema» como reproductor externo, o comparte un enlace con myCar. Una página web compartida, o un vídeo de tu red de casa, solo se abre después de que digas que sí en la pantalla del coche.</item>
+        <item>La cuadrícula de apps también puede desplazarse de arriba abajo como una sola lista (Cuadrícula de apps, en los Ajustes del coche o en el teléfono en Ajustes &gt; Pantalla del coche), y los Ajustes del coche se quedan donde los dejaste durante todo el viaje, en vez de volver arriba del todo.</item>
+        <item>Si decirle a un coche la dirección Bluetooth del teléfono hace que deje de reproducir la música del teléfono por Bluetooth, myCar deja de decírsela a ese coche y te avisa.</item>
+    </string-array>
+
+    <!-- 0.7.5-alpha -->
+    <string-array name="changelog_51">
+        <item>Inalámbrico: si una VPN del teléfono deja a myCar fuera del Wi-Fi del coche, ahora myCar lo dice en pocos segundos, en su pantalla principal y en su notificación, y explica cómo arreglarlo.</item>
+        <item>Las apps que rechazan myCar, como ABRP, ahora dicen por qué con palabras sencillas, llevan una X roja y ya no se abren solas.</item>
+    </string-array>
+
+    <!-- 0.7.4-alpha -->
+    <string-array name="changelog_50">
+        <item>Nuevo botón Jolly en el dock, encima del micrófono: un toque hace lo que elijas: llamar a un contacto, hablar con una IA, activar algo en Home Assistant (una escena, una luz, el portón), ir a un lugar, dar una orden al asistente o abrir una app. Mantenlo pulsado para cambiarlo, en el coche o en el teléfono en Ajustes &gt; Pantalla del coche. ¿No lo necesitas? Desactívalo ahí y el dock queda como antes.</item>
+        <item>Una llamada en curso ahora es una pequeña burbuja sobre todas las pantallas hasta que termina, con la foto de la persona con la que hablas, el tiempo que lleva y un botón rojo para colgar. Tócala para abrir el Teléfono; mantenla pulsada y arrástrala adonde quieras: se queda ahí también en las próximas llamadas.</item>
+        <item>Spotify Web: un botón en la portada del reproductor junto al mapa activa las portadas en vídeo: las canciones con un Canvas muestran su vídeo corto en bucle en lugar de la portada, hasta que vuelvas a tocar el botón (también en Ajustes). Si no aparece ningún vídeo, abre una vez la «Now playing view» de Spotify y elige su vista Canvas.</item>
+        <item>Las pantallas divididas (mapa y música, una app junto al mapa, las páginas) ahora son paneles suaves y redondeados, elevados sobre el fondo de pantalla.</item>
+        <item>Arranque inalámbrico: un Wi-Fi de casa con direcciones como las del coche ya no lo retrasa durante minutos, myCar vuelve a empezar al instante cuando el adaptador inalámbrico del coche se reinicia, y vuelve a llamar al adaptador unos segundos después de que se conecte su Bluetooth.</item>
+        <item>Nueva opción «Mantener la radio del coche hasta que suene el teléfono»: con el sonido a través de myCar, el coche se queda en su propia radio (DAB+, FM) hasta que suene algo en el teléfono.</item>
+        <item>Cuando pasas a la radio del coche, la voz de un mapa, una página web o el asistente ya no te la quitan, y las indicaciones por voz, las respuestas y el pitido de escucha bajan la radio y luego la dejan volver, como hace Android Auto.</item>
+        <item>Con el sonido a través de myCar, cuando el coche toma los altavoces un momento (su propia voz, un aviso), la música del teléfono se pausa y vuelve a sonar después, en vez de sonar sin que nadie la oiga.</item>
+        <item>Spotify Web arranca solo al inicio del viaje, incluso cuando la radio del coche vuelve a pulsar Play mientras la página aún se está cargando.</item>
+        <item>Cuando la voz del teléfono no puede hablar, myCar muestra la respuesta y devuelve la música en pocos segundos, y Voz en los ajustes de myCar en el teléfono te dice qué voz falta. El modelo de voz grande solo se carga en los viajes más largos, y solo si el teléfono tiene memoria suficiente.</item>
+        <item>Si el asistente de voz de Home Assistant ha perdido su agente de conversación, myCar le pregunta a uno que aún existe, o te dice qué arreglar.</item>
+        <item>Compartir pantalla mantiene encendida la pantalla del teléfono, pone el teléfono en la misma orientación que la imagen del coche, mantiene la música sonando en el coche y te dice cómo volver a myCar.</item>
+        <item>Con el cable: la pantalla principal de myCar te dice qué comprobar cuando el teléfono se carga pero ningún coche responde (en GrapheneOS, el ajuste USB-C port), y la primera configuración explica qué significa cada opción de audio en el coche.</item>
+        <item>Un coche con pantalla vertical recibe una imagen vertical cuando la ofrece, y Ajuste de pantalla ya no dice «Ningún perfil de vehículo coincide».</item>
+        <item>Un Waze modificado con Morphe que no acepta myCar lleva una X roja, y el coche te dice qué añadir al parche.</item>
+        <item>De Gearslip: avisos de las apps para coche en la pantalla del coche (Waze pregunta si un peligro sigue ahí), los Hyundai más antiguos que se paraban al arrancar, indicaciones por voz que vuelven cuando la voz no había arrancado, la música que vuelve a sonar sola después del viaje, pausada de nuevo, los botones Me gusta de Metrolist y Siguiente capítulo de AntennaPod, y el nombre que le diste a tu coche en Bluetooth.</item>
+        <item>Los coches que dejaban la pantalla negra con la música por Bluetooth (como el Mitsubishi Mirage 2024) reciben la imagen a los 5 segundos, y al instante cuando myCar ya los conoce; las unidades principales de Toyota que se paraban antes de un arranque inalámbrico reciben la respuesta que esperan; y para los coches que lo necesitan, la dirección Bluetooth del teléfono se puede escribir en Ajustes &gt; Conexión.</item>
+        <item>El informe de la sesión dice si el coche se apagó, dejó de responder o perdió su Wi-Fi en marcha.</item>
+    </string-array>
+
+    <!-- 0.7.3-alpha -->
+    <string-array name="changelog_49">
+        <item>Xonos dentro de myCar ahora tiene el motor de Xonos 0.1.55: un artista se abre sin cargar antes todas sus canciones (se cargan cuando abres «Todas las canciones») y el menú del coche espera a Music Assistant en lugar de mostrar carpetas vacías.</item>
+        <item>Con Music Assistant en tu teléfono, en la app Xonos: reproducir, saltar y elegir una canción esperan hasta un minuto a que vuelva a arrancar, en lugar de decir que no está conectado.</item>
+        <item>Xonos más estable: un decodificador de audio que falla se sustituye, el inicio de sesión se renueva antes de caducar y Spotify, ocupado en Music Assistant por una escucha que ya nadie oye, se libera si ningún otro reproductor lo usa (con una cuenta de administrador).</item>
+        <item>Si el coche se apaga mientras no hay red o durante una llamada, Xonos ya no vuelve a sonar por el altavoz del teléfono cuando vuelve la red o termina la llamada.</item>
+        <item>Después de elegir un álbum o una playlist en el coche, el reproductor ya no sigue mostrando su nombre en lugar de la canción que suena. Las canciones sin portada ahora muestran el icono de canciones de Xonos.</item>
+    </string-array>
+
+    <!-- 0.7.2-alpha -->
+    <string-array name="changelog_48">
+        <item>La reproducción automática ya no suena por el altavoz del teléfono, en tu bolsillo, cuando el Bluetooth de música del coche aún no está conectado: lo espera hasta un minuto, y una pausa o una canción que elijas mientras tanto se respetan.</item>
+    </string-array>
+
+    <!-- 0.7.1-alpha -->
+    <string-array name="changelog_47">
+        <item>El mapa ya no se queda negro, sin tu ubicación, cuando el Wi-Fi del coche se cae y vuelve durante el viaje, o cuando el coche se conecta con myCar abierta en el teléfono bloqueado.</item>
+        <item>Con el habla pirata, la voz y los números de teléfono vuelven a seguir el país de tu teléfono.</item>
+    </string-array>
+
+    <!-- 0.7.0-alpha -->
+    <string-array name="changelog_46">
+        <item>Corregido un fallo que cerraba myCar y cortaba la conexión: llegaba tras tocar la página de Plancia y pasar luego al mapa o a la cuadrícula de apps, cuando la app Plancia ocupaba su lugar o al cambiar el tema.</item>
+        <item>Habla pirata: en Ajustes &gt; Idioma, cada texto de myCar en jerga pirata, en tu idioma. Nuestro rumbo lo elegimos nosotros.</item>
+        <item>Un nuevo fondo en movimiento, myCar · Rebelde: las olas y un velero que resiste cada tormenta con su bandera de calavera.</item>
+        <item>Si myCar se cierra de repente, el siguiente inicio escribe en el registro por qué se cerró (un fallo, la memoria, sin respuesta), para poder corregirlo.</item>
+        <item>Los modelos de voz se cargan de uno en uno, nunca después de acabar el viaje, y antes de la primera orden solo si sobra memoria.</item>
+        <item>Minirreproductor: en pantallas pequeñas aparece lejos de los botones del mapa, si lo sueltas debajo de ellos se aparta lo justo, y los botones atenuados del mapa ya no se quedan con los toques destinados al mapa.</item>
+        <item>Letras: cada canción empieza por su primera línea, y la versión en directo de otra canción ya no trae su letra.</item>
+        <item>Spotify y los demás servicios de música: «pon …» espera la página hasta 25 segundos, y un Play que seguía esperando no arranca si mientras tanto has cambiado la música.</item>
+        <item>Elegir la radio del coche detiene un vídeo o una radio en Cinema o en el navegador, y no vuelven a empezar solos. La reproducción automática pone la música solo cuando el sonido tiene camino hacia el coche.</item>
+        <item>Asistente: «siguiente», «pausa» o «para» dentro de una pregunta más larga ya no cambian la canción; «no envíes» y «cancelar» se oyen mientras respondes un mensaje; una pausa justo antes de otra orden de música ya no la anula.</item>
+        <item>Novedades espera a que acabe una llamada, y durante una llamada las páginas junto al mapa y su menú quedan debajo de la barra de la llamada.</item>
+        <item>Cambiar el idioma de myCar durante un viaje cambia al instante la pantalla del coche; en Android 12 y 13, abrir myCar durante un viaje devuelve la posición al mapa.</item>
+    </string-array>
+    <!-- 0.6.9-alpha -->
+    <string-array name="changelog_45">
+        <item>Minirreproductor sobre el mapa completo: al cerrar el reproductor junto al mapa, un pequeño reproductor flota sobre el mapa con la portada, atrás, reproducir o pausa y siguiente. Mantenlo pulsado y arrástralo adonde quieras; su X lo oculta durante el viaje (la canción del dock recupera el reproductor), y se puede desactivar en Ajustes.</item>
+        <item>Letras encontradas mucho más a menudo: títulos limpios de «Remastered», «feat.», «Live» y de los nombres que añaden radios y vídeos, y cada resultado comprobado, para que nunca aparezca la letra de otra canción. Las pistas instrumentales lo indican; con Xonos dentro de myCar, primero las letras de Music Assistant.</item>
+        <item>Una canción sin letra muestra una línea breve en vez de un panel vacío, y junto al mapa el reproductor vuelve solo.</item>
+        <item>El mapa tiene tu ubicación con el teléfono bloqueado en el bolsillo: myCar la toma cuando llega el coche. Si Android aun así la rechaza, el coche te lo dice, solo con el coche parado.</item>
+        <item>El mapa empieza con su ancho final: la columna de la música se reserva desde el inicio del viaje, así el mapa no se dibuja dos veces.</item>
+        <item>La reproducción automática está activada por defecto, y el reproductor junto al mapa también viene en Muy grande (40% más grande).</item>
+        <item>Se acabó «Spotify está sonando en otro dispositivo» en cada cambio de canción.</item>
+    </string-array>
+    <string-array name="changelog_44">
+        <item>Oculta una app de la cuadrícula del coche: mantenla pulsada y elige «Ocultar de la cuadrícula de apps». Vuelve desde Ajustes, Apps ocultas, o desde el teléfono (Pantalla del coche, Apps en la cuadrícula del coche).</item>
+        <item>Con Spotify u otro servicio de música dentro de myCar, «Ocultar la app Spotify del teléfono» deja un solo Spotify en la cuadrícula; su icono fijado y la elección junto al mapa pasan al de dentro de myCar.</item>
+        <item>El reproductor junto al mapa en tres tamaños, Pequeño, Mediano y Grande (un 10% y un 20% más grande), en los ajustes del coche y en el teléfono.</item>
+        <item>Durante una llamada las pantallas quedan debajo de su barra, así Atrás, las pestañas y Detener siguen a mano, y una llamada que suena cierra el asistente.</item>
+        <item>Conexión automática: con el teléfono en el bolsillo myCar sigue escuchando al coche después del viaje, un intento que vuelve a empezar ya no muestra la tarjeta roja y apagar myCar detiene un inicio en curso.</item>
+        <item>Mensajes con la causa real: el certificado o la fecha del coche por Wi-Fi, un inicio por cable que se queda parado (con qué hacer) y una pantalla del coche que no se puede dibujar (myCar cierra y lo dice, en vez de la pantalla negra).</item>
+        <item>Sonido: las indicaciones siguen la ruta de cada coche y callan durante las llamadas; Cinema se pausa cuando el coche pasa a la radio y empieza al terminar una llamada.</item>
+        <item>Voz: el teléfono dice que el asistente está listo solo con todos los modelos que necesita, y la primera configuración vuelve a ofrecer la descarga de la voz.</item>
+        <item>El mapa no se mueve cuando cambia la música: la columna del reproductor espera unos segundos antes de cerrarse, así Vela y los demás mapas conservan su superficie, y junto al reproductor la zona en la que dibujan es la correcta.</item>
+        <item>Spotify y los demás servicios de música dentro de myCar: al abrir uno suena la canción de su barra, la reproducción automática espera a que la página esté lista, la música sigue tras rehacerse la pantalla del coche y myCar te avisa cuando Spotify suena en otro dispositivo.</item>
+        <item>Asistente: una sola pausa de la pregunta a la respuesta, no escucha mientras suena una llamada, su voz vuelve en el siguiente viaje si el motor de voz del teléfono se había parado, y la tecla de voz con la pantalla compartida vuelve a myCar.</item>
+        <item>Además: la X de la letra trae de vuelta el reproductor, una nueva elección junto al mapa se ve enseguida, el botón Atrás del coche cierra Novedades y las tarjetas del Bluetooth, y «Listo» tras iniciar sesión en un servicio de música. La pantalla del coche está en el idioma elegido para myCar aunque el teléfono use otro.</item>
+    </string-array>
+    <string-array name="changelog_43">
+        <item>El inicio de sesión de Spotify en el teléfono ya no sale en negro: la página se ve y se puede rellenar, como en todos los servicios de música.</item>
+        <item>Pegar en el teclado del coche funciona: el teclado se queda abierto y lo que copiaste en el teléfono entra en el campo.</item>
+        <item>El navegador y Cinema muestran las páginas a su altura real: la barra inferior de YouTube, los avisos de cookies y las páginas a ventana completa se ven como en un navegador.</item>
+        <item>Conexión automática: el teléfono en el bolsillo sigue despierto mientras espera al coche, intenta llegar al coche durante un minuto entero, y un «Permitir» cerrado sin respuesta ya no la desactiva para siempre.</item>
+        <item>Con el Wi-Fi del teléfono apagado, myCar lo dice al momento; en Android 17 pide el permiso de red local que necesita el Wi-Fi del coche.</item>
+        <item>Música que no llega al coche tras un «no» a la pregunta de Android: el reproductor y la pantalla principal del teléfono lo dicen, con «Volver a preguntar».</item>
+        <item>Con Xonos como música del coche, las respuestas del asistente y los mensajes leídos se oyen en el coche, y lo que empieza después de Xonos se oye desde el primer segundo.</item>
+        <item>Al volante: el próximo giro sigue en el dock durante toda la llamada, las Novedades esperan a que el coche se pare, Atrás sube una carpeta en la lista de música y el Play del volante ya no detiene una película.</item>
+        <item>Una conexión que falla ya no pausa la música del teléfono, y los modelos de voz se cargan después de la primera imagen del coche, para un arranque más ligero.</item>
+        <item>Plancia y Xonos dentro de myCar siguen tras un túnel largo en lugar de pasar a sus apps, y Cinema mantiene el vídeo tapado en marcha aunque el GPS pierda la señal.</item>
+    </string-array>
+    <string-array name="changelog_42">
+        <item>Nueva sección Música en los ajustes del teléfono: Xonos y Spotify tienen cada uno un interruptor, y «Añadir un servicio» ofrece YouTube Music, Apple Music, Amazon Music, Deezer, TIDAL, SoundCloud y Qobuz. En el coche solo están los servicios activados; Xonos está activado si ya lo usabas.</item>
+        <item>Spotify y los demás servicios suenan dentro de myCar desde su propio reproductor web, con el diseño de un ordenador: su sonido llega al coche a través de myCar, aunque la app del servicio no deje que otras apps lo graben.</item>
+        <item>Funcionan como cualquier app de música: la canción junto al mapa y en el dock, los botones del volante y el asistente: pide qué poner, lo busca en el servicio y reproduce el primer resultado.</item>
+        <item>Inicia sesión una vez en el teléfono, con su teclado y su gestor de contraseñas: en el coche sigues con la sesión iniciada.</item>
+        <item>El teclado del coche pega lo que copiaste en el teléfono, y copia de la página, en el navegador, en Cinema y en los servicios de música.</item>
+        <item>Todos los ajustes de la pantalla del coche están también en el teléfono, en Ajustes &gt; Pantalla del coche, con los mismos valores que en el coche: cambia uno en un lado y el otro lo sigue al momento, también durante un viaje.</item>
+        <item>Las páginas junto al mapa se cambian también desde el teléfono: el diseño, lo que muestra cada parte, su orden, páginas nuevas o volver a las predefinidas.</item>
+        <item>La vista previa del coche es lo primero arriba en los Ajustes del teléfono.</item>
+    </string-array>
+    <string-array name="changelog_41">
+        <item>Conexión inalámbrica automática: mientras el teléfono espera al coche, ahora vuelve a llamar al Android Auto del coche cada 8 segundos. Un coche que aún estaba arrancando no respondía a la primera llamada, y myCar luego solo esperaba.</item>
+        <item>Si falla un paso posterior (el Wi-Fi del coche, la conexión), el intento que empezó el Bluetooth del coche vuelve a empezar solo, hasta tres veces, como hacías a mano con «Desconectar» y «Conectar sin cable».</item>
+        <item>Un inicio que se atasca (el coche toma el canal Bluetooth y no dice nada, o se para a medias) ya no se queda parado: se cierra y vuelve a empezar, y el coche que vuelve ya no se toma por un viaje todavía en curso.</item>
+        <item>Tras un viaje, myCar vuelve a escuchar al coche también cuando es el coche el que espera a que lo llamen, y para cuando su Bluetooth se va.</item>
+        <item>Un coche que todavía espera la imagen la recibe de nuevo: se acabó la pantalla negra hasta que algo se mueve.</item>
+    </string-array>
+    <string-array name="changelog_40">
+        <item>El asistente ya no se queda colgado tras palabras que no sabe ejecutar: siempre se cierra solo (también tras una pregunta de Home Assistant) y el micrófono vuelve a empezar al momento. Home Assistant tiene 15 segundos para responder.</item>
+        <item>En español y en los demás idiomas la frase ya no se corta mientras sigues hablando: termina cuando el micrófono vuelve a quedar en silencio.</item>
+        <item>Si en el teléfono falta el modelo de voz para el idioma de myCar, el asistente lo dice mientras escucha, con el modelo que hay que descargar.</item>
+        <item>La conexión inalámbrica automática ya no espera a que desbloquees el teléfono cuando myCar ya está abierta detrás del bloqueo. El «Permitir» de Android aparece en cuanto myCar está en pantalla, y los ajustes muestran los coches permitidos.</item>
+    </string-array>
+    <string-array name="changelog_39">
+        <item>Tras un viaje inalámbrico con un coche que llama al teléfono, myCar sigue escuchando diez minutos: después de una parada corta el coche se vuelve a conectar solo, aunque su Bluetooth nunca se haya desconectado.</item>
+        <item>Conexión inalámbrica con el teléfono en el bolsillo: myCar ahora se pone en primer plano antes de unirse al Wi-Fi del coche, que Android niega a una app en segundo plano.</item>
+        <item>En Automático, tras una llamada la música espera a que vuelva el Bluetooth del coche antes de pasar a myCar.</item>
+    </string-array>
+    <string-array name="changelog_38">
+        <item>A través de myCar, la música ya no se queda apagada cuando el coche toma los altavoces para su propia voz y olvida devolverlos: al rato myCar los pide de nuevo.</item>
+        <item>En Automático, la conexión Bluetooth de la música que se corta por una llamada o un momento ya no pasa el sonido a myCar a mitad del viaje: espera a que vuelva.</item>
+        <item>El reproductor tiene un botón de sonido: muestra si el sonido llega al coche por Bluetooth o a través de myCar, y con un toque lo envía por el otro camino.</item>
+        <item>myCar recuerda esa elección para cada coche: un coche puede ir a través de myCar mientras los demás siguen en Automático.</item>
+        <item>Conexión inalámbrica automática: un coche que llama al teléfono encuentra myCar lista al instante, y myCar lo espera hasta cinco minutos mientras arranca el Android Auto del coche.</item>
+    </string-array>
+    <string-array name="changelog_37">
+        <item>En el teléfono, la franja bajo la barra de estado también toma el color del tema, con Claro, Oscuro, Negro y Monokai.</item>
+    </string-array>
+    <string-array name="changelog_36">
+        <item>myCar habla tu idioma, en el teléfono y en la pantalla del coche: español, inglés, italiano, alemán, francés, portugués, griego, ruso o chino.</item>
+        <item>Sigue el idioma del teléfono; para elegir otro, Ajustes &gt; Idioma en el teléfono.</item>
+        <item>El asistente de voz habla los nueve. El griego y el ruso los escucha el modelo Parakeet multilingüe, el chino Whisper: Ajustes &gt; Voz te dice cuál descargar.</item>
+        <item>Xonos dentro de myCar habla tu idioma, y también pide a Music Assistant sus textos en ese idioma.</item>
+        <item>En el teléfono, los Ajustes están agrupados en páginas, y la app tiene temas: como el teléfono, claro, oscuro, negro (AMOLED) o Monokai (Ajustes &gt; General).</item>
+    </string-array>
+    <string-array name="changelog_35">
+        <item>Con Home Assistant configurado en el teléfono (Ajustes &gt; Plancia), lo que el asistente de voz no sabe hacer por sí mismo va al asistente de voz que elegiste en Home Assistant: Claude, Gemini, ChatGPT, un modelo en casa o el propio de Home Assistant, que controla la casa.</item>
+        <item>«Abre el portón», «¿qué día es hoy?», «¿y mañana?»: responde en tu idioma, y te pregunta cuando lo necesita.</item>
+        <item>Teléfono bloqueado con el asistente del teléfono elegido: myCar escucha por sí mismo y responde Home Assistant, sin nada que desbloquear.</item>
+    </string-array>
+    <string-array name="changelog_34">
+        <item>El asistente de voz habla el idioma de tu teléfono: italiano, español, francés, alemán o portugués. Escucha, responde y muestra sus palabras en ese idioma.</item>
+        <item>Para eso necesita un modelo de voz de ese idioma: en el teléfono, Ajustes &gt; Voz te dice cuál, con un botón para descargarlo.</item>
+        <item>Un tercer certificado para los coches más nuevos: CarService, el propio de Android Auto. En el teléfono, Ajustes &gt; Certificado.</item>
+        <item>Al salir de Cinema, la música que sonaba antes de la película vuelve a sonar sola.</item>
+        <item>En el teléfono, después de cada actualización, la bandera pirata ondea con la nueva versión. Las versiones grandes traen un barco.</item>
+    </string-array>
+    <string-array name="changelog_33">
+        <item>Teléfono: una pestaña Recientes con tus últimas llamadas, y el botón Llamar en el aviso de una llamada perdida.</item>
+        <item>Voz: «lee mis mensajes», «responde a…», «devuelve la llamada», «vuelve a llamar», y «llama a mamá al móvil» llama a ese número.</item>
+        <item>«Pon música», o el botón de reproducir del volante, abre la última app de música que usaste cuando no hay ninguna abierta.</item>
+        <item>Las respuestas rápidas salen en el idioma de tu teléfono. Mientras suena una llamada, el próximo giro se queda en el dock.</item>
+        <item>Los menús desplegables de las páginas web se abren en el coche como una lista para tocar, y el botón Atrás del coche vuelve atrás dentro de las apps.</item>
+        <item>Dejar de navegar requiere dos toques; las pantallas que se quedaban en un error ahora ofrecen cómo seguir.</item>
+        <item>Cinema: Continuar vuelve a abrir lo que estabas viendo; una película sigue donde se quedó después de un corte de red.</item>
+        <item>Muy grande encaja mejor: los ajustes no cortan las palabras, la barra de la página deja Hecho a la vista y el menú de una app se desplaza.</item>
+    </string-array>
+    <string-array name="changelog_32">
+        <item>Novedad: Cinema. Tus sitios de vídeo (YouTube, RaiPlay, Twitch y los que añadas en el teléfono), los vídeos de tu teléfono y canales de TV de una lista IPTV. El vídeo solo se ve con el coche aparcado; el sonido sigue.</item>
+        <item>Las páginas junto al mapa admiten nuevos diseños: una página entera, una mitad junto a dos cuartos, una franja encima o debajo de dos cuartos. Lápiz y luego Diseño.</item>
+        <item>La flecha de giro de Vela vuelve a cambiar con cada giro, en la tarjeta de ruta y en el dock.</item>
+        <item>Un menú desplegable en una página web ya no cierra myCar.</item>
+        <item>Los coches que nunca confirman el audio ya no pierden dos segundos al empezar la música, después de una llamada ni en mitad de las indicaciones por voz.</item>
+        <item>Sin cable: un coche que reinicia su conexión vuelve solo, y solo los coches que has permitido pueden hacer que myCar se conecte.</item>
+        <item>Rechazar funciona en una llamada que ya está sonando, y Atrás en la pregunta de permisos de Android ya no impide que la configuración vuelva a preguntar.</item>
+    </string-array>
+    <string-array name="changelog_31">
+        <item>La conexión sin cable se hace sola: después de tu primer viaje sin cable, Android pregunta una vez y luego myCar se conecta a ese coche cada vez que lo arrancas. Se desactiva en Ajustes &gt; Conexión.</item>
+        <item>La música que suena por Bluetooth se queda ahí: el coche ya no cambia a la fuente de Android Auto en cuanto myCar se conecta.</item>
+        <item>Audio más estable en el coche: menos cortes, y los coches que solo admiten AAC reciben el inicio que esperan.</item>
+        <item>Los márgenes propios del coche se mantienen bien en todos los tamaños, Pequeño y Grande incluidos.</item>
+        <item>En la pantalla Teléfono del coche, «Preguntar en el teléfono» pide en el teléfono los permisos que faltan.</item>
+        <item>Las opciones de ruta de las apps de mapas muestran tiempo y distancia, y una app para coche que nunca responde lo dice, en lugar de «Iniciando…».</item>
+    </string-array>
+    <string-array name="changelog_30">
+        <item>¿No tienes Music Assistant en casa? Ahora la app Xonos puede serlo, en el propio teléfono: Xonos dentro de myCar suena desde él, también sin cable.</item>
+        <item>myCar despierta la app Xonos y su servidor al empezar el viaje. El primer inicio tarda unos segundos, y el coche lo dice.</item>
+    </string-array>
+    <string-array name="changelog_29">
+        <item>Plancia y Xonos ahora también funcionan sin cable con Tailscale: con myCar fuera de Tailscale, llegan a tus servidores a través de las apps Plancia y Xonos del teléfono, que se quedan dentro.</item>
+        <item>Actualiza las apps Plancia y Xonos y mantenlas con las mismas direcciones que myCar. Solo abren conexiones para myCar, y solo hacia su propio servidor.</item>
+        <item>Si ni siquiera las apps llegan a tu servidor, ocupan el lugar de los de dentro de myCar durante el viaje, como antes.</item>
+    </string-array>
+    <string-array name="changelog_28">
+        <item>Plancia y Xonos siguen funcionando con Tailscale sin cable: cuando los de dentro de myCar no llegan a tu servidor, las apps Plancia y Xonos del teléfono ocupan su lugar durante el viaje, solas.</item>
+        <item>Lo mismo cuando la dirección o el token puestos en myCar son incorrectos: las apps entran en su lugar, en vez de mostrar un error.</item>
+        <item>Xonos se conecta al empezar el viaje, así que está listo cuando lo abres.</item>
+    </string-array>
+    <string-array name="changelog_27">
+        <item>La configuración es una sola lista en el teléfono, con un botón para el siguiente paso. Cómo conectar y Ajustes te llevan de vuelta a ella, sin restablecer nada.</item>
+        <item>Un certificado de reserva: si tu coche rechaza el primero, myCar usa el otro, y el teléfono te dice que vuelvas a conectarte.</item>
+        <item>Ahora se distingue un coche con el reloj mal puesto: el teléfono te dice que compruebes la fecha del coche.</item>
+    </string-array>
+    <string-array name="changelog_26">
+        <item>Plancia y Xonos dicen por qué no pueden conectarse: Tailscale deja fuera a myCar, un nombre de Tailscale no se encuentra o Android 17 deja a myCar fuera de tu red de casa.</item>
+        <item>El viaje sigue con el teléfono bloqueado: myCar se queda en primer plano, mantiene el teléfono despierto y, sin cable, el Wi-Fi a toda velocidad.</item>
+        <item>Cuando el coche termina la sesión, myCar también: el sonido del teléfono vuelve y Xonos se detiene, en vez de seguir sonando para nadie.</item>
+        <item>Una app de música que se cierra ya no deja el reproductor atascado, y la canción que ya suena en el teléfono es la que muestra el coche.</item>
+        <item>Voz: «llama» elige el contacto correcto, «para la navegación» termina la ruta, y la música ya no se queda en pausa después de que hable myCar.</item>
+        <item>Después de compartir pantalla, la música del coche vuelve: Android vuelve a preguntar por el audio del coche, una pregunta cada vez.</item>
+        <item>Decenas de correcciones menores: llamadas, mensajes, compartir pantalla, Plancia, el navegador y la conexión sin cable.</item>
+    </string-array>
+    <string-array name="changelog_25">
+        <item>Plancia y Xonos vuelven a llegar a tu Home Assistant y tu Music Assistant en casa, también con direcciones http simples. En Android 17, myCar necesita el permiso Dispositivos cercanos para tu red de casa, y ahora lo pide.</item>
+        <item>Si falta ese permiso, el coche lo dice, en lugar de decir que Home Assistant o Music Assistant no responden.</item>
+    </string-array>
+    <string-array name="changelog_24">
+        <item>Xonos ya forma parte de myCar: tu biblioteca de Music Assistant entre las apps de música del coche. Configúralo en el teléfono o trae tu cuenta de la app Xonos con un toque.</item>
+        <item>Con el audio en el coche a través de myCar, Xonos suena directamente en el coche, y Android no pide compartir el audio mientras lo escuchas.</item>
+    </string-array>
+    <string-array name="changelog_23">
+        <item>Plancia ya forma parte de myCar: tus paneles de Home Assistant, listos en cuanto los abres, desde la cuadrícula de apps, una de tus páginas o junto al mapa.</item>
+        <item>Configura Plancia en los ajustes de myCar en el teléfono, o trae tu cuenta de la app Plancia con un toque.</item>
+        <item>El botón de menú de Home Assistant abre el menú de Plancia: tus paneles, el que se abre primero, el tamaño y Recargar.</item>
+    </string-array>
+    <string-array name="changelog_22">
+        <item>La música vuelve después de una llamada o del asistente del teléfono. Antes, cuando el coche tomaba sus altavoces un momento, la música no volvía hasta el viaje siguiente.</item>
+        <item>Un reproductor nuevo: controles sencillos, una línea fina para moverte por la canción y los colores de la portada detrás. La portada sigue a la vista mientras exploras.</item>
+        <item>Con el teléfono bloqueado, el micrófono enciende el teléfono y te pide que lo desbloquees; tu asistente empieza a escuchar en cuanto se abre.</item>
+        <item>La pregunta de Android para el audio del coche es un solo toque: ninguna app que elegir, y el sonido de todas las apps llega al coche.</item>
+    </string-array>
+    <string-array name="changelog_21">
+        <item>Páginas junto al mapa: desliza por Inicio o toca los puntos de abajo. Predefinidas: el tiempo y tu agenda a la izquierda del mapa, y el panel de Plancia junto al navegador a su derecha.</item>
+        <item>El lápiz junto a los puntos cambia una página: dos mitades o cuatro partes, cada una con el tiempo, la agenda, el navegador o una app para coche como Plancia. Ahí también puedes añadir, mover y eliminar páginas.</item>
+    </string-array>
+    <string-array name="changelog_20">
+        <item>La música del teléfono ya no se queda en silencio si myCar se cerró a mitad de viaje mientras enviaba el sonido al coche.</item>
+        <item>Decir que sí a la pregunta de Android sobre el audio o sobre compartir pantalla cuando el coche ya se ha ido ya no silencia el teléfono ni lo deja compartiendo.</item>
+        <item>Menos memoria en los viajes sin comandos de voz, y los registros antiguos ya no se acumulan en el teléfono.</item>
+    </string-array>
+    <string-array name="changelog_19">
+        <item>myCar ya no corre el riesgo de cerrarse al final de un viaje con el teléfono bloqueado.</item>
+        <item>El tiempo encuentra dónde estás sin la espera de doce segundos.</item>
+        <item>Los viajes largos con mucha música usan mucha menos memoria: las portadas se ajustan a la pantalla del coche.</item>
+    </string-array>
+    <string-array name="changelog_18">
+        <item>Audio en el coche: Automático, ahora el predeterminado, suena por Bluetooth cuando el coche recibe así la música del teléfono, y si no, a través de myCar, por cable o Wi-Fi.</item>
+        <item>El audio USB ahora se llama «A través de myCar»: también funciona por Wi-Fi.</item>
+    </string-array>
+    <string-array name="changelog_17">
+        <item>Junto al mapa: el reproductor de música mientras suena algo, como antes, o una app que elijas, como Plancia o Xonos, siempre ahí. Elígela en los ajustes del coche.</item>
+        <item>El micrófono se queda al pie del dock, justo encima del botón de la cuadrícula de apps, sean cuantas sean las apps abiertas.</item>
+        <item>El asistente del teléfono ahora se activa igual que al deslizar hacia arriba desde una esquina inferior del teléfono. Elígelo en Ajustes del coche &gt; Asistente de voz.</item>
+        <item>Fondos animados: Lava, Polar, Olas y Luciérnagas, en Fondo de pantalla, en los ajustes del coche, debajo de los fijos.</item>
+        <item>Un nuevo icono de myCar.</item>
+        <item>Vela Maps ya no lleva la marca amarilla de «funciona en parte»: navega con myCar.</item>
+    </string-array>
+    <string-array name="changelog_16">
+        <item>Gemini también se abre escuchando: myCar se lo pide a la app de Google, que escucha para Gemini, y solo abre un chat escrito si ninguna app quiere escuchar.</item>
+        <item>En la cuadrícula de apps, el botón al pie del dock te devuelve al mapa con la música al lado.</item>
+        <item>Fondos animados: en los ajustes del coche, pon Movimiento del fondo en Animado, y los colores se desplazan despacio.</item>
+    </string-array>
+    <string-array name="changelog_15">
+        <item>Dos tamaños más pequeños para la pantalla del coche: Pequeño (90%) y Muy pequeño (83%), en los ajustes del coche.</item>
+        <item>El asistente del teléfono se abre escuchando, como desde la esquina de la pantalla del teléfono, no en su chat escrito.</item>
+        <item>Compartir pantalla pone el teléfono en horizontal, para que las apps llenen la pantalla ancha del coche. Vuelve a su posición cuando terminas.</item>
+    </string-array>
+    <string-array name="changelog_14">
+        <item>La música y el mapa vuelven a compartir la pantalla: el reproductor se coloca junto al mapa en cuanto suena algo.</item>
+        <item>Toca la canción en el dock para quitar el reproductor o traerlo de vuelta. Mantenla pulsada para el reproductor completo.</item>
+    </string-array>
+    <string-array name="changelog_13">
+        <item>Fondos de pantalla detrás de la cuadrícula de apps y del panel, con el dock de cristal encima. Elige uno, o ninguno, en los ajustes del coche.</item>
+        <item>Iconos de cristal: luz en los bordes y un brillo suave.</item>
+        <item>El reproductor junto al mapa llena su lado con la portada, con los controles sobre cristal esmerilado.</item>
+        <item>Elige el asistente de voz: el de myCar, el del teléfono u otra app de asistente.</item>
+        <item>Las apps que solo funcionan en parte con myCar llevan una marca amarilla.</item>
+    </string-array>
+    <string-array name="changelog_12">
+        <item>Un aspecto nuevo: un dock a la izquierda con el reloj y tus apps, y la cuadrícula de apps en páginas.</item>
+        <item>Los iconos de las apps van en un marco cuadrado redondeado, y la pantalla del coche usa la tipografía Inter.</item>
+        <item>Oscuro de forma predeterminada. Elige claro, o como el teléfono, en los ajustes del coche.</item>
+        <item>Toca la canción en el dock para poner el reproductor junto al mapa. Mantenla pulsada para el reproductor completo.</item>
+        <item>Las llamadas solo llegan al coche por Bluetooth, con audio USB o sin él. myCar ahora avisa cuando el teléfono no está conectado y cuando una llamada suena en el teléfono.</item>
+        <item>Las apps para coche vuelven a mostrar sus propios iconos, en lugar de los de otra app.</item>
+    </string-array>
+    <string-array name="changelog_11">
+        <item>Gearslip ahora es myCar, con nuevo nombre e icono. Las actualizaciones llegan de github.com/sirionero/mycar.</item>
+        <item>Las llamadas de tus contactos aparecen en la pantalla del coche, y puedes contestarlas o rechazarlas ahí.</item>
+        <item>La tarjeta de una llamada ya no se queda en la pantalla después de rechazarla ni cuando quien llama cuelga.</item>
+        <item>Cuelga una llamada desde la pantalla del coche o desde el volante.</item>
+    </string-array>
+    <string-array name="changelog_9">
+        <item>Android Auto inalámbrico: vincula el teléfono con el coche una vez y deja el cable en casa.</item>
+        <item>El control por voz viene incluido. Di «llévame a una gasolinera», «pon» una canción o un artista, o abre una app por su nombre.</item>
+        <item>«Llévame a» elige el lugar más cercano y se detiene en la pantalla de inicio de la app de mapas, así que solo tienes que tocar Iniciar.</item>
+        <item>myCar convierte la voz en texto en el teléfono, sin cuenta de Google. Descarga los modelos de voz una vez en la configuración.</item>
+        <item>El mando giratorio del coche se mueve entre los botones, así que también funcionan los coches sin pantalla táctil.</item>
+        <item>Elige cómo llega la música al coche: Bluetooth o USB sin retraso. myCar te ofrece vincularte con el coche la primera vez.</item>
+        <item>El coche dice cada giro de tu app de mapas y muestra las indicaciones en su propia pantalla cuando puede.</item>
+        <item>El coche muestra lo que suena, y las apps de música tienen sus propios botones de me gusta, aleatorio y repetir.</item>
+        <item>Elige cómo se ven los botones del coche. Cámbialo cuando quieras en los ajustes del coche.</item>
+        <item>Un destino nuevo a mitad de ruta sustituye la ruta anterior, y cambiar de app de mapas termina la ruta de la app anterior.</item>
+        <item>El coche te avisa cuando la ubicación del teléfono está desactivada.</item>
+        <item>myCar encuentra las nuevas versiones y las instala por ti.</item>
+        <item>Más coches reproducen música por USB, muestran una imagen más nítida y ponen los toques donde pulsas.</item>
+        <item>En GrapheneOS, myCar ya no necesita el «exploit protection compatibility mode».</item>
+        <item>La app ocupa la mitad que antes.</item>
+    </string-array>
+    <string-array name="changelog_8">
+        <item>Salir te lleva a la pantalla propia del coche. Toca Android Auto en el coche para volver.</item>
+        <item>myCar escucha por el micrófono del coche cuando el coche tiene uno, así que la voz funciona con el teléfono en el bolsillo.</item>
+        <item>Una respuesta por voz se envía cuando se acaba su barra, incluso con el ruido de la carretera o la radio. Di «cancela» o «cambia» antes de eso.</item>
+        <item>Los mapas se oscurecen cuando el coche pasa al modo nocturno.</item>
+        <item>Un mapa en movimiento ya no hace que la pantalla del coche vaya por detrás de tus toques.</item>
+        <item>myCar pide enviar el sonido al coche en cuanto te conectas, así que los vídeos del navegador web también suenan en el coche.</item>
+        <item>Los coches que ofrecen más de un tipo de audio para música, como el Dacia Jogger de 2022, vuelven a tener sonido.</item>
+        <item>Cuando el coche muestra un teclado, puedes escribir en el teléfono. El teclado del coche también es más alto.</item>
+        <item>Todas las pantallas del coche tienen un botón Atrás.</item>
+        <item>Los iconos de las apps indican si una app funciona en myCar. Metrolist funciona y muestra la marca verde.</item>
+        <item>LIVI vuelve a conectarse, y los toques funcionan en los coches con una segunda pantalla.</item>
+        <item>La pantalla Ajustes del teléfono tiene un nuevo diseño, con Novedades y la guía de configuración arriba.</item>
+        <item>Puedes elegir enviar notas de uso breves que ayudan al proyecto. No llevan nombre, cuenta ni ubicación, y están desactivadas salvo que las actives.</item>
+        <item>La búsqueda dentro de una app multimedia se ha movido a Ajustes &gt; Funciones experimentales.</item>
+        <item>En Ajustes &gt; Audio multimedia, las opciones ahora son Audio del teléfono y Audio del coche.</item>
+        <item>Los registros omiten tu ubicación y el número de serie del coche.</item>
+    </string-array>
+    <string-array name="changelog_7">
+        <item>El lanzador agrupa tus apps: Teléfono, Mapas, Música, Mensajería, Web, Compartir pantalla y Ajustes.</item>
+        <item>Para mover una app, mantenla pulsada en el lanzador y luego toca A la izquierda o A la derecha.</item>
+        <item>MapQuest y Flitsmeister funcionan en myCar y muestran la marca verde.</item>
+        <item>Spotify tiene un solo recuadro. Si Spotify no está abierto en el teléfono, toca Abrir Spotify para iniciarlo.</item>
+        <item>Si lanzas un mapa con el dedo, sigue deslizándose, como en Android Auto.</item>
+        <item>El mapa sigue donde lo dejaste cuando vuelves de otra pantalla.</item>
+        <item>Los cuadros de búsqueda de las apps de mapas son más grandes y fáciles de leer.</item>
+        <item>Las apps de mapas mantienen los iconos correctos en sus botones después de actualizarse.</item>
+        <item>Cuando myCar pregunta «¿Quieres responder?», una barra muestra cuánto tiempo escuchará. La barra se detiene mientras hablas.</item>
+        <item>myCar ajusta su imagen a las pantallas anchas de los coches y la mantiene lejos de los bordes que el coche recorta.</item>
+        <item>myCar responde correctamente a las comprobaciones de conexión del coche. Algunos coches, entre ellos los Audi, colgaban al cabo de un segundo sin esto.</item>
+        <item>Google Maps ya no aparece como app de mensajería.</item>
+    </string-array>
+    <string-array name="changelog_6">
+        <item>Las apps de mensajería como Signal y Molly se abren con tus chats recientes.</item>
+        <item>myCar lee un mensaje en voz alta y respondes con la voz. Di «cancela» o «cambia» antes de que se envíe, o toca una respuesta rápida, como tu hora de llegada.</item>
+        <item>La voz funciona en cualquier teléfono, GrapheneOS incluido. myCar convierte la voz en texto por sí mismo, así que no necesita cuenta de Google.</item>
+        <item>Los mensajes nuevos aparecen como una pequeña tarjeta arriba a la derecha, incluso mientras conduces. Una barra muestra cuánto falta para que la tarjeta se cierre o se envíe la respuesta.</item>
+        <item>Solo aparecen los mensajes, las llamadas perdidas, las alarmas y los recordatorios. Todo lo demás espera en el panel.</item>
+        <item>El mapa sigue cargado cuando cambias de pantalla, así que ya no parpadea en negro.</item>
+        <item>Las apps de mapas se dibujan de forma más fiable y mantienen la conexión con el teléfono bloqueado.</item>
+        <item>El botón Inicio muestra tu app de mapas, así que ya no aparece dos veces.</item>
+        <item>El próximo giro aparece en la barra de navegación cuando sales del mapa.</item>
+        <item>Los botones del volante, los mandos y las crucetas ya funcionan. Si los tuyos no, abre una incidencia en GitHub.</item>
+        <item>Para ver el título completo de la canción y el artista en la barra de navegación, elige Ajustes &gt; Reproductor en la barra de navegación &gt; Título de la canción.</item>
+        <item>Elige millas o kilómetros en Ajustes &gt; Unidades.</item>
+        <item>Prueba el asistente de voz y la pantalla de datos del coche en Ajustes &gt; Funciones experimentales.</item>
+        <item>Los registros ahora dicen por qué un coche cerró la conexión.</item>
+        <item>Spotify, Waze y Google Messages se han actualizado a una versión de la biblioteca para coche de Google que solo acepta el propio Android Auto. Sus propias pantallas para coche no se abrirán en myCar. Spotify sigue sonando con el reproductor de myCar, que tiene la marca verde.</item>
+        <item>Las llamadas van por el Bluetooth del coche, como en Android Auto. Vincula tu teléfono con el coche para oír las llamadas por sus altavoces.</item>
+    </string-array>
+</resources>

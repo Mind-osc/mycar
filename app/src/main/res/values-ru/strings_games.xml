@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Games (car/GamesApp.kt, ui/GamesSettings.kt, ui/GameActivity.kt). -->
+<resources>
+    <string name="car_apps_games">Игры</string>
+    <string name="games_playing_now">Идёт сейчас</string>
+    <string name="games_free_games">Бесплатные игры</string>
+    <string name="games_empty">Игр пока нет. Нажмите «Бесплатные игры» или добавьте свои на телефоне в разделе «Настройки» &gt; «Игры».</string>
+    <string name="games_catalog_credit">Бесплатные игры из Homebrew Hub (gbdev), которыми поделились их авторы, каждая под своей лицензией.</string>
+    <string name="games_download_failed">«%1$s» не скачалась. Проверьте подключение и попробуйте ещё раз.</string>
+    <string name="games_continue">Продолжить</string>
+    <string name="games_pause">Пауза</string>
+    <string name="games_restart">Начать заново</string>
+    <string name="games_restart_confirm">Нажмите ещё раз, чтобы начать игру заново</string>
+    <string name="games_open_failed">Игра не открылась: %1$s</string>
+    <string name="games_paused">Пауза</string>
+    <string name="games_sound_busy">Звук телефона занят, возможно, звонком. Нажмите, чтобы попробовать ещё раз.</string>
+    <string name="games_tap_to_continue">Нажмите, чтобы продолжить</string>
+    <string name="games_parked_title">Игры только на стоянке</string>
+    <string name="games_parked_text">Игра ждёт, пока автомобиль едет. Пассажир может играть на телефоне.</string>
+    <string name="games_also_on_car">И в автомобиле</string>
+    <string name="games_licence">Лицензия: %1$s</string>
+    <string name="games_play">Играть</string>
+    <string name="games_get">Скачать</string>
+    <string name="games_size">Размер: %1$s</string>
+    <string name="games_project_page">Страница проекта</string>
+    <string name="settings_group_games_detail">Игры для Game Boy и Game Boy Advance, в том числе бесплатные</string>
+    <string name="settings_games_footer">Игры работают в myCar на эмуляторе mGBA. Добавляйте только игры, которыми вы вправе пользоваться: бесплатные отсюда или свои.</string>
+    <string name="settings_games_add_files">Добавить игры с телефона</string>
+    <string name="settings_games_add_files_detail">Файлы .gb, .gbc и .gba или .zip с одним из них</string>
+    <string name="settings_games_parked_only">Игры только на стоянке</string>
+    <string name="settings_games_parked_only_on">В автомобиле игра ждёт, пока он едет. На телефоне играть можно всегда</string>
+    <string name="settings_games_parked_only_off">Выкл.: игры показываются на экране автомобиля и во время движения</string>
+    <string name="settings_games_yours">Ваши игры</string>
+    <string name="settings_games_none">Игр пока нет</string>
+    <string name="settings_games_none_detail">Скачайте бесплатную игру или добавьте свои файлы</string>
+    <string name="settings_games_warning_title">Игры во время движения?</string>
+    <string name="settings_games_warning_text">myCar настоятельно не рекомендует этого делать. Играть за рулём опасно для вас и других участников движения, а во многих странах это запрещено законом.\n\nЕсли защита выключена, игры показываются на экране автомобиля и во время движения, и вся ответственность лежит только на водителе.</string>
+    <string name="settings_games_play_here">Играть на телефоне</string>
+    <string name="settings_games_play_on_car">Играть на экране автомобиля</string>
+    <string name="settings_games_forget">Начать сначала</string>
+    <string name="settings_games_forget_text">Сохранения и место, где вы остановились, будут удалены. Игра останется на телефоне.</string>
+    <string name="settings_games_remove_text">Игра, её сохранения и место, где вы остановились, будут удалены с телефона.</string>
+    <string name="games_phone_keys">Управление с телефона</string>
+    <string name="games_keys_on_phone">Вы играете кнопками на телефоне</string>
+    <string name="games_keys_show_here">Кнопки и здесь</string>
+    <string name="games_phone_keys_look">Посмотрите на телефон: играйте его кнопками</string>
+    <string name="games_music_goes_on">Музыка продолжает играть, игра молчит</string>
+    <string name="games_sound_on">Звук игры включён</string>
+    <string name="games_sound_off">Звук игры выключен</string>
+    <string name="games_pick">Выберите игру</string>
+    <string name="games_full_screen">На весь экран</string>
+    <string name="games_part_empty">На телефоне пока нет игр.</string>
+    <string name="games_controller_title">%1$s · геймпад</string>
+    <string name="games_play_here">Играть здесь</string>
+    <string name="games_controller_no_car">Игры нет на экране автомобиля</string>
+    <string name="games_controller_no_car_text">Откройте её на экране автомобиля или играйте здесь, на телефоне.</string>
+    <string name="games_on_car_title">На экране автомобиля идёт игра</string>
+    <plurals name="settings_games_catalog_detail">
+        <item quantity="one">%d бесплатная игра из Homebrew Hub</item>
+        <item quantity="few">%d бесплатные игры из Homebrew Hub</item>
+        <item quantity="many">%d бесплатных игр из Homebrew Hub</item>
+        <item quantity="other">%d бесплатной игры из Homebrew Hub</item>
+    </plurals>
+    <plurals name="games_added">
+        <item quantity="one">Добавлена %d игра</item>
+        <item quantity="few">Добавлены %d игры</item>
+        <item quantity="many">Добавлено %d игр</item>
+        <item quantity="other">Добавлено %d игры</item>
+    </plurals>
+    <plurals name="games_already">
+        <item quantity="one">%d игра уже была здесь</item>
+        <item quantity="few">%d игры уже были здесь</item>
+        <item quantity="many">%d игр уже были здесь</item>
+        <item quantity="other">%d игры уже были здесь</item>
+    </plurals>
+    <plurals name="games_not_games">
+        <item quantity="one">%d файл не является игрой Game Boy</item>
+        <item quantity="few">%d файла не являются играми Game Boy</item>
+        <item quantity="many">%d файлов не являются играми Game Boy</item>
+        <item quantity="other">%d файла не являются играми Game Boy</item>
+    </plurals>
+    <string name="about_games_credits">Авторы игр</string>
+    <string name="about_games_credits_detail">Эмуляция Game Boy и Game Boy Advance — mGBA (MPL-2.0), с blip_buf (LGPL-2.1) и inih (BSD-3-Clause). Бесплатные игры — из Homebrew Hub сообщества gbdev, у каждой своя лицензия; они загружаются, только когда вы об этом попросите</string>
+</resources>

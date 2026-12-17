@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Games (car/GamesApp.kt, ui/GamesSettings.kt, ui/GameActivity.kt). -->
+<resources>
+    <string name="car_apps_games">Spiele</string>
+    <string name="games_playing_now">Läuft gerade</string>
+    <string name="games_free_games">Kostenlose Spiele</string>
+    <string name="games_empty">Noch keine Spiele. Tippe auf Kostenlose Spiele oder füge deine eigenen auf dem Handy unter Einstellungen &gt; Spiele hinzu.</string>
+    <string name="games_catalog_credit">Kostenlose Spiele von Homebrew Hub (gbdev), geteilt von den Leuten, die sie gemacht haben, jedes mit seiner eigenen Lizenz.</string>
+    <string name="games_download_failed">%1$s wurde nicht heruntergeladen. Prüfe die Verbindung und versuche es noch einmal.</string>
+    <string name="games_continue">Weiter</string>
+    <string name="games_pause">Pause</string>
+    <string name="games_restart">Neu starten</string>
+    <string name="games_restart_confirm">Noch einmal tippen, um das Spiel neu zu starten</string>
+    <string name="games_open_failed">Das Spiel ließ sich nicht öffnen: %1$s</string>
+    <string name="games_paused">Pausiert</string>
+    <string name="games_sound_busy">Der Ton des Handys ist belegt, vielleicht durch einen Anruf. Tippe, um es noch einmal zu versuchen.</string>
+    <string name="games_tap_to_continue">Tippen zum Weiterspielen</string>
+    <string name="games_parked_title">Spiele nur im Stand</string>
+    <string name="games_parked_text">Das Spiel wartet, während das Auto fährt. Mitfahrende können es auf dem Handy spielen.</string>
+    <string name="games_also_on_car">Auch im Auto</string>
+    <string name="games_licence">Lizenz: %1$s</string>
+    <string name="games_play">Spielen</string>
+    <string name="games_get">Laden</string>
+    <string name="games_size">Größe: %1$s</string>
+    <string name="games_project_page">Projektseite</string>
+    <string name="settings_group_games_detail">Game-Boy- und Game-Boy-Advance-Spiele, auch kostenlose zum Herunterladen</string>
+    <string name="settings_games_footer">Die Spiele laufen in myCar mit dem Emulator mGBA. Füge nur Spiele hinzu, die du nutzen darfst: die kostenlosen hier oder deine eigenen.</string>
+    <string name="settings_games_add_files">Spiele vom Handy hinzufügen</string>
+    <string name="settings_games_add_files_detail">.gb-, .gbc- und .gba-Dateien oder eine .zip mit einer davon</string>
+    <string name="settings_games_parked_only">Spiele nur im Stand</string>
+    <string name="settings_games_parked_only_on">Im Auto wartet ein Spiel, während das Auto fährt. Auf dem Handy läuft es immer</string>
+    <string name="settings_games_parked_only_off">Aus: Spiele laufen auch während der Fahrt auf dem Bildschirm des Autos</string>
+    <string name="settings_games_yours">Deine Spiele</string>
+    <string name="settings_games_none">Noch keine Spiele</string>
+    <string name="settings_games_none_detail">Lade ein kostenloses Spiel oder füge deine eigenen Dateien hinzu</string>
+    <string name="settings_games_warning_title">Spiele während der Fahrt?</string>
+    <string name="settings_games_warning_text">myCar rät dringend davon ab. Beim Fahren zu spielen ist gefährlich für dich und für andere im Straßenverkehr und in vielen Ländern verboten.\n\nOhne diesen Schutz laufen Spiele auch während der Fahrt auf dem Bildschirm des Autos, und die Verantwortung liegt allein bei der Person am Steuer.</string>
+    <string name="settings_games_play_here">Auf dem Handy spielen</string>
+    <string name="settings_games_play_on_car">Auf dem Bildschirm des Autos spielen</string>
+    <string name="settings_games_forget">Von vorn beginnen</string>
+    <string name="settings_games_forget_text">Die Spielstände und die Stelle, an der du aufgehört hast, werden gelöscht. Das Spiel bleibt auf dem Handy.</string>
+    <string name="settings_games_remove_text">Das Spiel, seine Spielstände und die Stelle, an der du aufgehört hast, werden vom Handy gelöscht.</string>
+    <string name="games_phone_keys">Steuerung am Handy</string>
+    <string name="games_keys_on_phone">Du spielst mit den Tasten am Handy</string>
+    <string name="games_keys_show_here">Tasten auch hier</string>
+    <string name="games_phone_keys_look">Schau aufs Handy: Mit seinen Tasten spielst du</string>
+    <string name="games_music_goes_on">Die Musik läuft weiter, das Spiel bleibt stumm</string>
+    <string name="games_sound_on">Spielton an</string>
+    <string name="games_sound_off">Spielton aus</string>
+    <string name="games_pick">Wähle ein Spiel</string>
+    <string name="games_full_screen">Vollbild</string>
+    <string name="games_part_empty">Noch keine Spiele auf dem Handy.</string>
+    <string name="games_controller_title">%1$s · Controller</string>
+    <string name="games_play_here">Hier spielen</string>
+    <string name="games_controller_no_car">Das Spiel ist nicht auf dem Bildschirm des Autos</string>
+    <string name="games_controller_no_car_text">Öffne es auf dem Bildschirm des Autos oder spiel hier auf dem Handy.</string>
+    <string name="games_on_car_title">Ein Spiel läuft auf dem Bildschirm des Autos</string>
+    <plurals name="settings_games_catalog_detail">
+        <item quantity="one">%d kostenloses Spiel von Homebrew Hub</item>
+        <item quantity="other">%d kostenlose Spiele von Homebrew Hub</item>
+    </plurals>
+    <plurals name="games_added">
+        <item quantity="one">%d Spiel hinzugefügt</item>
+        <item quantity="other">%d Spiele hinzugefügt</item>
+    </plurals>
+    <plurals name="games_already">
+        <item quantity="one">%d Spiel war schon da</item>
+        <item quantity="other">%d Spiele waren schon da</item>
+    </plurals>
+    <plurals name="games_not_games">
+        <item quantity="one">%d Datei ist kein Game-Boy-Spiel</item>
+        <item quantity="other">%d Dateien sind keine Game-Boy-Spiele</item>
+    </plurals>
+    <string name="about_games_credits">Credits für die Spiele</string>
+    <string name="about_games_credits_detail">Game-Boy- und Game-Boy-Advance-Emulation mit mGBA (MPL-2.0), mit blip_buf (LGPL-2.1) und inih (BSD-3-Clause). Die kostenlosen Spiele kommen von Homebrew Hub von gbdev, jedes unter seiner eigenen Lizenz, und werden nur geladen, wenn du es willst</string>
+</resources>

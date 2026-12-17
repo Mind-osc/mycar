@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.8.2-alpha -->
+    <string-array name="changelog_58">
+        <item>Das Anheuern bei Spotify auf dem Telefon (Takelage &gt; Shantys &gt; „Auf dem Telefon anheuern“) läuft nach der E-Mail-Adresse nicht mehr bei „Oops! Something went wrong“ auf Grund: Die Seite hisst jetzt die Flagge des Telefon-Browsers, und Spotify lässt sie passieren. Schon an Bord? Dann ändert sich nichts.</item>
+    </string-array>
+    <!-- 0.8.1-alpha -->
+    <string-array name="changelog_57">
+        <item>Roger: Die Blasen segeln jetzt über der Karte und ihren Seiten und drängen niemanden beiseite: Kästen und Tasten der Karten-App, der Player neben der Karte und die Seiten bleiben vor Anker, wo sie sind, wie ohne Blasen. Eine Blase über einer Taste? Halte sie gedrückt und hol sie woandershin.</item>
+        <item>Der Player neben der Karte: Das Glas unter den Bedienelementen ist klarer, und mit einem Video-Cover (Spotify Web) wiegt sich darunter das Video selbst, nicht mehr das stehende Cover.</item>
+        <item>„Kartenvorschläge beim Start“ (Takelage, an Bord oder auf dem Telefon unter Bordbildschirm): Streich sie, und die Karten-App (zum Beispiel Vela) sticht nur mit der Karte in See; ihre Vorschlagsliste wartet hinter der Taste „Vorschläge“ oben links.</item>
+    </string-array>
+    <!-- 0.8.0-alpha -->
+    <string-array name="changelog_56">
+        <item>Meine Autos: myCar merkt sich jedes Schiff, das es entert, und jedes kann seinen eigenen Bordkodex haben (auf dem Telefon unter Takelage &gt; Meine Autos, oder an Bord oben in der Takelage). Hisst du ihn, nimmt das Schiff eine Kopie der Einstellungen, wie sie sind, und was du danach für die ganze Flotte änderst, lässt es unberührt. Auch sein Audio segelt seinen eigenen Kurs: Bluetooth auf dem einen Schiff, Automatisch auf dem anderen.</item>
+        <item>Das Dock wirft Anker, wo du willst: an Backbord oder Steuerbord, oder oben oder unten auf dem Bordbildschirm (Takelage &gt; Position des Docks, an Bord oder auf dem Telefon unter Bordbildschirm). Karte und Bildschirm halten Kurs, während es wandert, und jedes Schiff kann sein eigenes behalten.</item>
+        <item>Roger: keine Leiste, keine Ketten. Jede Taste des Docks kappt die Leinen und wird zur Blase über dem Bildschirm, ganz von ihrem Symbol gefüllt: Halte eine gedrückt und schlepp sie, wohin du willst, auch über die Karte. Außerhalb der Übersichten sammelt sich die Mannschaft unten in einer großen Blase, weg von der App-Liste, und segelt auf dem Rückweg dorthin, wo du sie hingesetzt hast. Wähl Roger, und eine Begrüßung hisst die Flagge.</item>
+        <item>Eine neue Vorstellung an Bord des Telefons für 0.8, mit der ganzen Beute seit 0.7: deine Schiffe, das Dock, die Jolly-Roger-Taste, Spiele, die Anrufblase, Cinema für andere Apps und die Farben des Symbols.</item>
+    </string-array>
+    <!-- 0.7.9-alpha -->
+    <string-array name="changelog_55">
+        <item>Spiele auf den Decks neben der Karte: Wähle Spiele für einen Teil eines Decks oder unter „Neben der Karte“ (dort hält die Musik ihren Posten). Das zuletzt gespielte Spiel segelt direkt dort los, ohne Spiele zu öffnen, und sein Pfeil kapert ein anderes.</item>
+        <item>Musik, die gerade läuft, hält Kurs, wenn ein Spiel startet: Das Spiel bleibt über ihr mucksmäuschenstill, bis du seinen Ton mit der Taste in seiner Leiste einschaltest.</item>
+        <item>„Steuerung am Handy“ neben jedem Spiel an Bord hisst das Handy als Controller des Spiels (auch über dem Sperrbildschirm), und der Bordbildschirm zeigt nur das Bild. Auf dem Handy holt „Hier spielen“ das ganze Spiel zurück.</item>
+        <item>„Neben der Karte“ kann jetzt auch „Nichts, nur die Karte“ sein. Und ein Schiff, dessen kabelloser Adapter die Fahrt beendet, aber sein Bluetooth offen hält (etwa während die Rückfahrkamera zu sehen ist), treibt nicht mehr ab: Mit „Von selbst kabellos entern“ horcht myCar nach 20 s wieder danach.</item>
+        <item>Der Jolly Roger weht in den Farben und mit dem Wappen, die du wählst (halte ihn an Bord gedrückt, oder auf dem Telefon unter Takelage &gt; Bordbildschirm &gt; Farben und Wappen), und tanzt kurz, wenn du ihn antippst. Auch die Flagge von myCar auf dem Telefon wechselt die Farben: Klassisch, Schwarz-Weiß, Weiß, Monokai oder Roger, unter Takelage &gt; Hauptdeck &gt; App-Symbol.</item>
+    </string-array>
+    <string-array name="changelog_54">
+        <item>Neuer Laderaum an Bord: Spiele. Spiele für Game Boy, Game Boy Color und Game Boy Advance auf dem Bordbildschirm oder auf dem Telefon, mit Tasten auf dem Bildschirm, den Tasten und dem Drehknopf an Bord oder einem Gamepad. Sie segeln in myCar mit dem Emulator mGBA, und jedes Spiel geht dort weiter, wo du den Anker geworfen hast.</item>
+        <item>Kostenlose Spiele als Beute mit einem Tippen (Kostenlose Spiele, an Bord oder auf dem Telefon in Spiele) oder deine eigenen .gb-, .gbc- und .gba-Dateien mit „Spiele vom Handy hinzufügen“. An Bord kommt nur, was du verlangst.</item>
+        <item>Auf dem Telefon hisst „Auf dem Bildschirm des Autos spielen“ das Spiel auf beiden Bildschirmen, und das Telefon wird zum Controller. „Spiele nur im Stand“ hält Wache: Während das Schiff segelt, wartet das Spiel, und ein Mitsegler kann es auf dem Telefon spielen. Spiele öffnet sich auch per Sprache.</item>
+    </string-array>
+
+    <string-array name="changelog_53">
+        <item>Webseiten an Bord können nach dem Standort des Telefons fragen, etwa die Website von ABRP in Cinema: Du antwortest auf dem Bordbildschirm, und auf dem Telefon listet Cinema die Seiten, denen du ihn gegeben hast, um ihn wieder einzuholen.</item>
+        <item>Autoradios, die direkt nach dem Annehmen des Zertifikats verstummen, etwa das eines Kia Telluride 2021, werden anders geentert: Zieh das Kabel ab und steck es wieder ein.</item>
+        <item>Kabellos: Wenn Android myCar vom Netz fernhält („Verbindungen ohne VPN blockieren“ oder die Berechtigung Netzwerk unter GrapheneOS), sagt myCar das innerhalb von Sekunden.</item>
+        <item>Audiobookshelf und andere Apps, die ihren Laderaum nur für Google öffnen, bleiben unter deinem Kommando, statt sich selbst zu versenken.</item>
+        <item>Sprache: Das Modell Canary lädt auch auf Telefonen mit weniger freiem Speicher, ist früher bereit und bleibt an Bord, wenn Kabel oder WLAN kurz wegfallen.</item>
+    </string-array>
+
+    <string-array name="changelog_52">
+        <item>Schiffe, die zu jeder Abbiegung ein Bild im Kombiinstrument (den Anzeigen hinter dem Lenkrad) wollen, bekommen jetzt eins, nur so oft, wie sie danach fragen: Der MG ZS 2024 kappte die Verbindung, sobald ein Kurs begann. Kappt ein Schiff beim Start eines Kurses trotzdem zweimal hintereinander die Verbindung, schickt myCar ihm keine Abbiegungen mehr und sagt es dir; an Bord lassen sie sich unter Takelage &gt; Entern wieder senden.</item>
+        <item>Cinema spielt Videos aus NewPipe und ähnlichen Apps ab: Wähle „myCar · Cinema“ als externen Player oder teile einen Link mit myCar. Eine geteilte Webseite oder ein Video aus deinem Heimnetz wird erst gehisst, wenn du auf dem Bordbildschirm Aye sagst.</item>
+        <item>Die Flotte lässt sich auch als eine einzige Liste vom Krähennest bis zum Kiel scrollen (Flottenformation, in der Takelage an Bord oder auf dem Telefon unter Takelage &gt; Bordbildschirm), und die Takelage an Bord bleibt den ganzen Törn über dort, wo du sie verlassen hast, statt wieder nach oben zu springen.</item>
+        <item>Hört ein Schiff auf, die Shantys des Telefons über Bluetooth zu spielen, sobald myCar ihm die Bluetooth-Adresse des Telefons verrät, sagt myCar sie diesem Schiff nicht mehr und gibt dir Bescheid.</item>
+    </string-array>
+
+    <string-array name="changelog_51">
+        <item>Kabelloses Entern: Hält ein VPN auf dem Telefon myCar vom WLAN des Schiffs fern, sagt myCar das jetzt innerhalb von Sekunden, auf dem Startbildschirm und in seiner Benachrichtigung, samt Kurs zur Lösung.</item>
+        <item>Apps, die myCar nicht an Bord lassen, etwa ABRP, sagen jetzt in einfachen Worten, warum, bekommen ein rotes X und stechen nicht mehr von selbst in See.</item>
+    </string-array>
+
+    <string-array name="changelog_50">
+        <item>Neue Flagge „Jolly Roger“ am Mast, über dem Bordpapagei: Ein Tippen macht, was du wählst: einen Maat anfunken, mit einer KI palavern, etwas in Home Assistant starten (eine Szene, ein Licht, das Tor), Kurs auf einen Hafen setzen, dem Papagei einen Befehl geben oder eine App entern. Halte sie gedrückt, um sie zu ändern, an Bord oder auf dem Telefon unter Takelage &gt; Bordbildschirm. Brauchst du sie nicht? Hol sie dort ein, und der Mast ist wie vorher.</item>
+        <item>Ein laufender Anruf ist jetzt eine kleine Blase, die über jedem Bildschirm treibt, bis er endet, mit dem Foto der Person, mit der du sprichst, seiner Dauer und einer roten Taste zum Auflegen. Tippe darauf, um „Telefon“ zu öffnen; halte sie gedrückt und zieh sie, wohin du willst: Dort wirft sie auch bei den nächsten Anrufen Anker.</item>
+        <item>Spotify Web: Eine Taste auf dem Cover der Drehorgel neben der Karte hisst Video-Cover: Shantys mit einem Canvas spielen ihr kurzes Video in Schleife statt des Covers, bis du noch einmal auf die Taste tippst (auch in der Takelage). Erscheint kein Video, öffne einmal die „Now playing view“ von Spotify und wähle dort die Canvas-Ansicht.</item>
+        <item>Die Splitscreen-Ansichten (Karte und Shantys, eine App neben der Karte, die Decks) sind jetzt weiche, abgerundete Flächen, die über dem Horizont schweben.</item>
+        <item>Kabelloses Entern: Ein Heim-WLAN mit Adressen wie denen des Schiffs hält es nicht mehr minutenlang im Hafen fest, myCar beginnt sofort neu, wenn der Wireless-Adapter des Schiffs neu startet, und funkt den Adapter ein paar Sekunden, nachdem sein Bluetooth an Bord gekommen ist, erneut an.</item>
+        <item>Neue Option „Schiffsradio behalten, bis das Telefon aufspielt“: Mit dem Ton über myCar bleibt das Schiff bei seinem eigenen Radio (DAB+, FM), bis auf dem Telefon etwas spielt.</item>
+        <item>Hast du zum Bordradio gewechselt, kapern es dir die Stimme einer Karten-App, eine Webseite oder der Papagei nicht mehr, und Kursansagen, Antworten und der Piepton des lauschenden Papageis senken das Radio ab und geben es danach zurück, wie es Android Auto tut.</item>
+        <item>Mit dem Ton über myCar: Nimmt das Schiff kurz die Lautsprecher (für seine eigene Stimme, eine Durchsage), pausieren die Shantys des Telefons und spielen danach weiter, statt für niemanden an Bord zu laufen.</item>
+        <item>Spotify Web sticht zu Beginn eines Törns von selbst in See, auch wenn das Bordradio erneut Play drückt, während die Seite noch lädt.</item>
+        <item>Kann die Stimme des Telefons nicht sprechen, zeigt myCar die Antwort und holt die Shantys in wenigen Sekunden zurück, und auf dem Telefon steht unter Takelage &gt; Papagei, welche Stimme fehlt. Das große Sprachmodell kommt nur bei längeren Törns an Bord und nur, wenn das Telefon genug Speicher dafür hat.</item>
+        <item>Hat der Sprachassistent von Home Assistant seinen Konversationsagenten verloren, fragt myCar einen, der sich noch über Wasser hält, oder sagt dir, was du beheben musst.</item>
+        <item>„Bildschirm teilen“ lässt den Bildschirm des Telefons an, dreht das Telefon so, wie das Bild des Schiffs ausgerichtet ist, lässt die Shantys an Bord weiterspielen und sagt dir, wie du zurück an Bord von myCar kommst.</item>
+        <item>Mit Kabel: Der Startbildschirm von myCar sagt dir, was du prüfen sollst, wenn das Telefon lädt, aber kein Schiff antwortet (unter GrapheneOS die Einstellung USB-C port), und die Ersteinrichtung erklärt, was jede Wahl für Ton an Bord bedeutet.</item>
+        <item>Ein Schiff mit Bildschirm im Hochformat bekommt ein Bild im Hochformat, wenn es eins anbietet, und Bildschirm trimmen zeigt nicht mehr „Kein passendes Schiffsprofil“.</item>
+        <item>Ein mit Morphe verändertes Waze, das myCar nicht an Bord lässt, bekommt ein rotes X, und das Schiff sagt dir, was du im Patch ergänzen musst.</item>
+        <item>Von Gearslip: Hinweise von Bord-Apps auf dem Bildschirm des Schiffs (Waze fragt, ob eine Gefahr noch da ist), ältere Hyundai, die beim Start auf Grund liefen, Kursansagen, die zurückkommen, wenn die Stimme nicht gestartet war, Shantys, die nach dem Törn von selbst wieder anlaufen und erneut pausiert werden, die Tasten „In die Truhe“ von Metrolist und „Kurs aufs nächste Kapitel“ von AntennaPod sowie der Name, den du deinem Schiff in den Bluetooth-Einstellungen gegeben hast.</item>
+        <item>Schiffe, die mit den Shantys über Bluetooth den Bildschirm schwarz ließen (etwa der Mitsubishi Mirage 2024), bekommen das Bild nach 5 Sekunden, und sofort, wenn myCar sie kennt; Toyota-Infotainmentsysteme, die vor einem kabellosen Entern stehen blieben, bekommen die Antwort, auf die sie warten; und für Schiffe, die sie brauchen, lässt sich die Bluetooth-Adresse des Telefons unter Takelage &gt; Entern eintragen.</item>
+        <item>Der Törnbericht sagt, ob sich das Schiff ausgeschaltet hat, verstummt ist oder auf See sein WLAN verloren hat.</item>
+    </string-array>
+
+    <string-array name="changelog_49">
+        <item>Xonos in myCar segelt jetzt mit der Engine von Xonos 0.1.55: Ein Künstler öffnet sich, ohne vorher alle seine Titel an Bord zu holen (sie kommen erst an Bord, wenn du „Alle Shantys“ öffnest), und das Bordmenü wartet auf Music Assistant, statt leere Laderäume zu zeigen.</item>
+        <item>Mit Music Assistant auf deinem Telefon, in der Xonos-App: Abspielen, Springen und das Wählen eines Titels warten bis zu einer Minute, bis er wieder die Segel setzt, statt zu rufen, dass er nicht verbunden ist.</item>
+        <item>Xonos ist seefester: Ein Audio-Decoder, der leckschlägt, wird ausgetauscht, die Anmeldung wird erneuert, bevor sie abläuft, und Spotify, in Music Assistant von einer Wiedergabe festgehalten, die niemand mehr hört, wird losgemacht, wenn kein anderer Player es nutzt (mit einem Administratorkonto).</item>
+        <item>Wird das Auto ausgeschaltet, während das Netz fehlt oder während eines Anrufs, stimmt Xonos nicht mehr über den Lautsprecher des Telefons an, wenn das Netz zurückkommt oder der Anruf endet.</item>
+        <item>Nachdem du an Bord ein Album oder eine Playlist gewählt hast, zeigt der Player nicht mehr deren Namen statt des Shantys, der läuft. Shantys ohne Cover hissen jetzt das Titel-Symbol von Xonos.</item>
+    </string-array>
+
+    <string-array name="changelog_48">
+        <item>Autoplay spielt die Shantys nicht mehr über den Lautsprecher des Telefons in deiner Tasche auf, wenn die Bluetooth-Musik an Bord noch fehlt: Es wartet bis zu einer Minute, und eine Pause oder ein Titel, den du inzwischen wählst, bleibt.</item>
+    </string-array>
+
+    <string-array name="changelog_47">
+        <item>Die Karte bleibt nicht mehr schwarz und ohne Standort, wenn das WLAN des Autos auf dem Törn abbricht und wiederkommt oder wenn du an Bord gehst, während myCar auf dem gesperrten Telefon offen geblieben ist. Kurs halten!</item>
+        <item>Mit der Piratensprache folgen die Stimme und die Telefonnummern wieder dem Heimathafen deines Telefons.</item>
+    </string-array>
+
+    <string-array name="changelog_46">
+        <item>Ein Absturz ist behoben, der myCar versenkte und den Törn beendete: Er kam nach einem Tippen in die Plancia-Seite und dem Wechsel zur Karte oder in die Flotte, wenn die Plancia-App ihren Platz einnahm, oder beim Wechsel des Anstrichs.</item>
+        <item>Piratensprache: unter Takelage &gt; Mundart jeder Text von myCar in Piratensprache, in deiner Sprache. Unseren Kurs bestimmen wir selbst – und zum Teufel mit jeder Bevormundung!</item>
+        <item>Ein neuer bewegter Horizont, myCar · Freibeuter: die Wellen und ein Piratensegler, der mit seiner Totenkopfflagge jedem Sturm trotzt.</item>
+        <item>Geht myCar einmal von selbst unter, schreibt der nächste Start ins Logbuch, warum Android myCar versenkt hat (Absturz, Speicher, keine Antwort), damit das Leck gestopft werden kann.</item>
+        <item>Die Sprachmodelle werden nacheinander verladen, nie nach dem Ende des Törns, und vor dem ersten Befehl an den Papagei nur, wenn reichlich Speicher frei ist.</item>
+        <item>Mini-Drehorgel: Auf kleinen Bildschirmen startet sie abseits der Kartentasten, unter ihnen losgelassen rückt sie knapp daneben, und die verblassten Tasten der Karte kapern keine Tipps mehr, die der Karte gelten.</item>
+        <item>Strophen: Jeder Shanty beginnt mit seiner ersten Zeile, und die Live-Version eines anderen Shantys bringt nicht mehr dessen Strophen.</item>
+        <item>Spotify und die anderen Musikdienste: „Spiele …“ wartet bis zu 25 Sekunden auf die Seite, und ein noch wartendes Play sticht nicht mehr in See, wenn du inzwischen andere Shantys gewählt hast.</item>
+        <item>Wählst du das Bordradio, stoppen ein Video oder ein Radio in Cinema oder im Browser und starten nicht von selbst wieder. Autoplay spielt die Shantys erst auf, wenn der Ton einen Weg an Bord hat.</item>
+        <item>Papagei: „weiter“, „Pause“ oder „Stopp“ in einer längeren Frage wechseln den Shanty nicht mehr; „nicht senden“ und „Abbrechen“ werden gehört, während du auf eine Flaschenpost antwortest; eine Pause direkt vor einem anderen Musikbefehl hebt ihn nicht mehr auf.</item>
+        <item>Neue Beute wartet das Ende eines Anrufs ab, und während eines Anrufs bleiben die Decks neben der Karte und ihr Menü unter der Anrufleiste.</item>
+        <item>Änderst du die Mundart von myCar mitten im Törn, ändert sich der Bordbildschirm sofort; unter Android 12 und 13 gibt das Öffnen von myCar mitten im Törn der Karte ihre Position zurück.</item>
+    </string-array>
+</resources>

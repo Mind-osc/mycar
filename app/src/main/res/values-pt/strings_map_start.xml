@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="car_settings_map_suggestions">Sugestões do mapa na partida</string>
+    <string name="car_settings_map_suggestions_detail">Desligadas, o app de mapa abre só com o mapa: a lista de sugestões espera atrás de um botão sobre o mapa.</string>
+    <string name="car_map_suggestions_open">Sugestões</string>
+</resources>

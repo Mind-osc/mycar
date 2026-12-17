@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="car_settings_map_suggestions">Suggerimenti della mappa in partenza</string>
+    <string name="car_settings_map_suggestions_detail">Spenti, l\'app della mappa si apre solo sulla mappa: l\'elenco dei suggerimenti aspetta dietro un tasto sopra la mappa.</string>
+    <string name="car_map_suggestions_open">Suggerimenti</string>
+</resources>

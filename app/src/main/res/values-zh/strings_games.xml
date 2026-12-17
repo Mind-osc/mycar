@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Games (car/GamesApp.kt, ui/GamesSettings.kt, ui/GameActivity.kt). -->
+<resources>
+    <string name="car_apps_games">游戏</string>
+    <string name="games_playing_now">正在玩</string>
+    <string name="games_free_games">免费游戏</string>
+    <string name="games_empty">还没有游戏。点按“免费游戏”，或在手机上的“设置 &gt; 游戏”里添加你自己的游戏。</string>
+    <string name="games_catalog_credit">来自 Homebrew Hub（gbdev）的免费游戏，由制作者分享，各自采用自己的许可协议。</string>
+    <string name="games_download_failed">%1$s 没有下载成功。请检查网络连接后重试。</string>
+    <string name="games_continue">继续</string>
+    <string name="games_pause">暂停</string>
+    <string name="games_restart">重新开始</string>
+    <string name="games_restart_confirm">再点按一次重新开始游戏</string>
+    <string name="games_open_failed">游戏没有打开：%1$s</string>
+    <string name="games_paused">已暂停</string>
+    <string name="games_sound_busy">手机的声音正被占用，可能是通话。点按重试。</string>
+    <string name="games_tap_to_continue">点按继续</string>
+    <string name="games_parked_title">仅停车时玩游戏</string>
+    <string name="games_parked_text">汽车行驶时游戏会等待。乘客可以在手机上玩。</string>
+    <string name="games_also_on_car">车机上也在显示</string>
+    <string name="games_licence">许可协议：%1$s</string>
+    <string name="games_play">开始玩</string>
+    <string name="games_get">下载</string>
+    <string name="games_size">大小：%1$s</string>
+    <string name="games_project_page">项目主页</string>
+    <string name="settings_group_games_detail">Game Boy 和 Game Boy Advance 游戏，还有可下载的免费游戏</string>
+    <string name="settings_games_footer">游戏在 myCar 中由 mGBA 模拟器运行。只添加你有权使用的游戏：这里的免费游戏，或你自己的游戏。</string>
+    <string name="settings_games_add_files">从手机添加游戏</string>
+    <string name="settings_games_add_files_detail">.gb、.gbc 和 .gba 文件，或包含其中之一的 .zip</string>
+    <string name="settings_games_parked_only">仅停车时玩游戏</string>
+    <string name="settings_games_parked_only_on">在车上，汽车行驶时游戏会等待。在手机上随时可以玩</string>
+    <string name="settings_games_parked_only_off">已关闭：汽车行驶时车机屏幕上也会显示游戏</string>
+    <string name="settings_games_yours">你的游戏</string>
+    <string name="settings_games_none">还没有游戏</string>
+    <string name="settings_games_none_detail">下载一个免费游戏，或添加你自己的文件</string>
+    <string name="settings_games_warning_title">要在驾驶时玩游戏吗？</string>
+    <string name="settings_games_warning_text">myCar 强烈建议不要这样做。驾驶时玩游戏会危及你和其他道路使用者的安全，在许多国家也是违法的。\n\n关闭这项保护后，汽车行驶时车机屏幕上也会显示游戏，一切责任由驾驶员自行承担。</string>
+    <string name="settings_games_play_here">在手机上玩</string>
+    <string name="settings_games_play_on_car">在车机屏幕上玩</string>
+    <string name="settings_games_forget">从头开始</string>
+    <string name="settings_games_forget_text">存档和你上次玩到的位置会被删除。游戏仍保留在手机上。</string>
+    <string name="settings_games_remove_text">游戏、它的存档和你上次玩到的位置都会从手机上删除。</string>
+    <string name="games_phone_keys">用手机操控</string>
+    <string name="games_keys_on_phone">你正在用手机上的按键玩</string>
+    <string name="games_keys_show_here">这里也显示按键</string>
+    <string name="games_phone_keys_look">请看手机：用它的按键玩</string>
+    <string name="games_music_goes_on">音乐继续播放，游戏保持静音</string>
+    <string name="games_sound_on">游戏声音已开启</string>
+    <string name="games_sound_off">游戏声音已关闭</string>
+    <string name="games_pick">选择游戏</string>
+    <string name="games_full_screen">全屏</string>
+    <string name="games_part_empty">手机上还没有游戏。</string>
+    <string name="games_controller_title">%1$s · 手柄</string>
+    <string name="games_play_here">在这里玩</string>
+    <string name="games_controller_no_car">游戏不在车机屏幕上</string>
+    <string name="games_controller_no_car_text">在车机屏幕上打开它，或在这台手机上玩。</string>
+    <string name="games_on_car_title">车机屏幕上正在显示游戏</string>
+    <plurals name="settings_games_catalog_detail">
+        <item quantity="other">来自 Homebrew Hub 的 %d 个免费游戏</item>
+    </plurals>
+    <plurals name="games_added">
+        <item quantity="other">已添加 %d 个游戏</item>
+    </plurals>
+    <plurals name="games_already">
+        <item quantity="other">%d 个游戏已经在这里</item>
+    </plurals>
+    <plurals name="games_not_games">
+        <item quantity="other">%d 个文件不是 Game Boy 游戏</item>
+    </plurals>
+    <string name="about_games_credits">游戏致谢</string>
+    <string name="about_games_credits_detail">Game Boy 和 Game Boy Advance 模拟由 mGBA（MPL-2.0）提供，并使用 blip_buf（LGPL-2.1）和 inih（BSD-3-Clause）。免费游戏来自 gbdev 的 Homebrew Hub，各有其许可证，只在你要求时下载</string>
+</resources>

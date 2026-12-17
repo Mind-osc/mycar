@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="car_settings_map_suggestions">Sugerencias del mapa al arrancar</string>
+    <string name="car_settings_map_suggestions_detail">Desactivadas, la app del mapa se abre solo con el mapa: su lista de sugerencias espera tras un botón sobre el mapa.</string>
+    <string name="car_map_suggestions_open">Sugerencias</string>
+</resources>

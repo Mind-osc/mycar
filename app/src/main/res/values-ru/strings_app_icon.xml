@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_app_icon_title">Значок приложения</string>
+    <string name="settings_app_icon_note">Лаунчеру телефона может понадобиться немного времени, чтобы показать новый значок. Если старый значок myCar остался на главном экране, уберите его и снова добавьте myCar из списка приложений.</string>
+    <string name="settings_app_icon_after_drive">Можно сменить, когда myCar не подключён к автомобилю</string>
+    <string name="app_icon_classic">Классический</string>
+    <string name="app_icon_black_white">Чёрно-белый</string>
+    <string name="app_icon_white">Белый</string>
+    <string name="app_icon_monokai">Monokai</string>
+    <string name="app_icon_roger">Roger</string>
+</resources>
