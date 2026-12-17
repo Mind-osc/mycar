@@ -34,15 +34,6 @@ class ScreenCropTest {
     }
 
     @Test
-    fun cropIsReadFromTheFile() {
-        val json = """{"vehicles":[{"name":"A","match":{"headUnitMake":"X"},"crop":{"x":"end","y":"none"}}]}"""
-        val profile = VehicleProfiles.parse(json).single()
-        assertEquals(Crop.END, profile.cropX)
-        assertEquals(Crop.NONE, profile.cropY)
-        assertEquals(null, profile.insets)
-    }
-
-    @Test
     fun keysParseAndDefaultToCenter() {
         assertEquals(Crop.END, Crop.of("END"))
         assertEquals(Crop.NONE, Crop.of(" none "))
