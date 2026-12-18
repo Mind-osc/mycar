@@ -28,6 +28,8 @@
     <string name="settings_help_preview">Προεπισκόπηση αυτοκινήτου</string>
     <string name="settings_help_preview_detail">Δείτε την οθόνη του αυτοκινήτου στο τηλέφωνό σας</string>
     <string name="settings_preview_busy">Διαθέσιμη όταν δεν είναι συνδεδεμένο αυτοκίνητο</string>
+    <string name="settings_phone_car">Οθόνη αυτοκινήτου στο κινητό</string>
+    <string name="settings_phone_car_detail">Πλήρης οθόνη, οριζόντια: χρησιμοποιήστε το myCar από το κινητό</string>
     <string name="settings_help_logs">Ζωντανά αρχεία καταγραφής</string>
     <string name="settings_help_logs_detail">Τι λένε μεταξύ τους το myCar και το αυτοκίνητο</string>
 

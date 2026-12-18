@@ -42,7 +42,7 @@ import io.github.sirionero.mycar.stats.UsageStats
 import io.github.sirionero.mycar.xonos.Xonos
 import io.github.sirionero.mycar.xonos.XonosAccount
 
-private enum class Screen { INTRO, HOME, LOGS, SETTINGS, CAR_PREVIEW, CERT_SETUP, SETUP_GUIDE, USAGE_NOTES, HELP, WHATS_NEW, RECOMMENDED_APPS, SETUP }
+private enum class Screen { INTRO, HOME, LOGS, SETTINGS, CAR_PREVIEW, PHONE_CAR, CERT_SETUP, SETUP_GUIDE, USAGE_NOTES, HELP, WHATS_NEW, RECOMMENDED_APPS, SETUP }
 
 /** Three screens and a back stack of depth one: no navigation library needed. */
 @Composable
@@ -80,7 +80,7 @@ fun MyCarApp(onDisconnect: () -> Unit, onRequestCallScreening: () -> Unit) {
     var setupReturn by rememberSaveable { mutableStateOf(Screen.HOME) }
     BackHandler(enabled = screen != Screen.HOME && screen != Screen.INTRO) {
         screen = when (screen) {
-            Screen.RECOMMENDED_APPS, Screen.LOGS, Screen.CAR_PREVIEW -> Screen.SETTINGS
+            Screen.RECOMMENDED_APPS, Screen.LOGS, Screen.CAR_PREVIEW, Screen.PHONE_CAR -> Screen.SETTINGS
             Screen.HELP, Screen.WHATS_NEW -> backTo
             else -> Screen.HOME
         }
@@ -146,7 +146,7 @@ fun MyCarApp(onDisconnect: () -> Unit, onRequestCallScreening: () -> Unit) {
             .windowInsetsPadding(WindowInsets.statusBars)
             .consumeWindowInsets(WindowInsets.statusBars),
     ) {
-        if (BuildConfig.DEBUG && screen != Screen.CAR_PREVIEW && screen != Screen.INTRO) DebugBuildBanner()
+        if (BuildConfig.DEBUG && screen != Screen.CAR_PREVIEW && screen != Screen.PHONE_CAR && screen != Screen.INTRO) DebugBuildBanner()
 
         Column(Modifier.weight(1f)) {
             when (screen) {
@@ -172,6 +172,7 @@ fun MyCarApp(onDisconnect: () -> Unit, onRequestCallScreening: () -> Unit) {
                     onOpenWhatsNew = { settingsAt = SettingsAt.ABOUT; backTo = Screen.SETTINGS; screen = Screen.WHATS_NEW },
                     onOpenHelp = { settingsAt = SettingsAt.HELP; backTo = Screen.SETTINGS; screen = Screen.HELP },
                     onOpenCarPreview = { settingsAt = SettingsAt.TOP; screen = Screen.CAR_PREVIEW },
+                    onOpenPhoneCar = { settingsAt = SettingsAt.TOP; screen = Screen.PHONE_CAR },
                     onOpenLogs = { settingsAt = SettingsAt.HELP; screen = Screen.LOGS },
                     onReplayTutorial = {
                         settingsAt = SettingsAt.ABOUT
@@ -184,6 +185,7 @@ fun MyCarApp(onDisconnect: () -> Unit, onRequestCallScreening: () -> Unit) {
                 )
                 Screen.RECOMMENDED_APPS -> RecommendedAppsScreen(onBack = { screen = Screen.SETTINGS })
                 Screen.CAR_PREVIEW -> CarPreviewScreen(onBack = { screen = Screen.SETTINGS })
+                Screen.PHONE_CAR -> PhoneCarScreen(onBack = { screen = Screen.SETTINGS })
                 Screen.HELP -> HelpScreen(
                     onBack = { screen = backTo },
                     onRequestCallScreening = onRequestCallScreening,
@@ -215,7 +217,7 @@ fun MyCarApp(onDisconnect: () -> Unit, onRequestCallScreening: () -> Unit) {
             }
         }
         // A car keyboard is open: offer the phone's own, for a passenger.
-        if (screen != Screen.CAR_PREVIEW) PhoneTypingBar()
+        if (screen != Screen.CAR_PREVIEW && screen != Screen.PHONE_CAR) PhoneTypingBar()
     }
 }
 

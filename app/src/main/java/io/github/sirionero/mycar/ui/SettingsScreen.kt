@@ -103,6 +103,7 @@ fun SettingsScreen(
     onOpenWhatsNew: () -> Unit,
     onOpenHelp: () -> Unit,
     onOpenCarPreview: () -> Unit,
+    onOpenPhoneCar: () -> Unit,
     onOpenLogs: () -> Unit,
     onReplayTutorial: () -> Unit,
     onReplayIntro: () -> Unit,
@@ -170,7 +171,7 @@ fun SettingsScreen(
                 Spacer(Modifier.height(0.dp))
                 when (page) {
                     null -> {
-                        CarPreviewCard(onOpenCarPreview)
+                        CarPreviewCard(onOpenCarPreview, onOpenPhoneCar)
                         SettingsCard {
                             SettingsPage.entries.forEachIndexed { i, group ->
                                 if (i > 0) SettingsDivider()
@@ -368,7 +369,7 @@ private fun ConnectionSection() {
  * phone. It waits until no car is using that screen, and says so.
  */
 @Composable
-private fun CarPreviewCard(onOpenCarPreview: () -> Unit) {
+private fun CarPreviewCard(onOpenCarPreview: () -> Unit, onOpenPhoneCar: () -> Unit) {
     val status by SessionStatus.state.collectAsState()
     val live = status.phase == SessionStatus.Phase.CONNECTING || status.phase == SessionStatus.Phase.PROJECTING
     val dim = MaterialTheme.colorScheme.onSurfaceVariant
@@ -377,6 +378,17 @@ private fun CarPreviewCard(onOpenCarPreview: () -> Unit) {
             stringResource(R.string.settings_help_preview),
             if (live) Modifier else Modifier.clickable(onClick = onOpenCarPreview),
             subtitle = stringResource(if (live) R.string.settings_preview_busy else R.string.settings_help_preview_detail),
+            icon = Icons.Filled.PlayArrow,
+            tint = if (live) dim else MaterialTheme.colorScheme.primary,
+            titleColor = if (live) dim else MaterialTheme.colorScheme.onSurface,
+            trailing = if (live) null else { { Arrow() } },
+        )
+        SettingsDivider()
+        // The car screen on the whole phone, landscape, to use myCar from the phone (PhoneCarScreen).
+        SettingsRow(
+            stringResource(R.string.settings_phone_car),
+            if (live) Modifier else Modifier.clickable(onClick = onOpenPhoneCar),
+            subtitle = stringResource(if (live) R.string.settings_preview_busy else R.string.settings_phone_car_detail),
             icon = Icons.Filled.PlayArrow,
             tint = if (live) dim else MaterialTheme.colorScheme.primary,
             titleColor = if (live) dim else MaterialTheme.colorScheme.onSurface,

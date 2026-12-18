@@ -28,6 +28,8 @@
     <string name="settings_help_preview">Предпросмотр экрана автомобиля</string>
     <string name="settings_help_preview_detail">Экран автомобиля на вашем телефоне</string>
     <string name="settings_preview_busy">Доступен, когда автомобиль не подключён</string>
+    <string name="settings_phone_car">Экран машины на телефоне</string>
+    <string name="settings_phone_car_detail">Во весь экран, горизонтально: пользуйтесь myCar с телефона</string>
     <string name="settings_help_logs">Журнал в реальном времени</string>
     <string name="settings_help_logs_detail">О чём myCar и автомобиль говорят друг с другом</string>
 

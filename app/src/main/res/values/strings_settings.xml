@@ -42,6 +42,8 @@
     <string name="settings_help_preview">Car preview</string>
     <string name="settings_help_preview_detail">See the car screen on your phone</string>
     <string name="settings_preview_busy">Available when no car is connected</string>
+    <string name="settings_phone_car">Car screen on the phone</string>
+    <string name="settings_phone_car_detail">Full screen, landscape: use myCar from the phone</string>
     <string name="settings_help_logs">Live logs</string>
     <string name="settings_help_logs_detail">What myCar and the car are saying to each other</string>
 

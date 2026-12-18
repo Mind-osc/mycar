@@ -28,6 +28,8 @@
     <string name="settings_help_preview">Prévia do carro</string>
     <string name="settings_help_preview_detail">Veja a tela do carro no seu telefone</string>
     <string name="settings_preview_busy">Disponível quando nenhum carro está conectado</string>
+    <string name="settings_phone_car">Tela do carro no celular</string>
+    <string name="settings_phone_car_detail">Tela cheia, horizontal: use o myCar pelo celular</string>
     <string name="settings_help_logs">Logs ao vivo</string>
     <string name="settings_help_logs_detail">O que o myCar e o carro estão dizendo um ao outro</string>
 

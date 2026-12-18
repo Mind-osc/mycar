@@ -28,6 +28,8 @@
     <string name="settings_help_preview">Aperçu de la voiture</string>
     <string name="settings_help_preview_detail">Voir l’écran de la voiture sur votre téléphone</string>
     <string name="settings_preview_busy">Disponible quand aucune voiture n’est connectée</string>
+    <string name="settings_phone_car">Écran de la voiture sur le téléphone</string>
+    <string name="settings_phone_car_detail">Plein écran, paysage : utilisez myCar depuis le téléphone</string>
     <string name="settings_help_logs">Journaux en direct</string>
     <string name="settings_help_logs_detail">Ce que myCar et la voiture se disent</string>
 
