@@ -77,6 +77,20 @@ object CarEnvironment {
 
     fun setMargins(width: Int, height: Int) {
         marginsFlow.value = Margins(width, height)
+        carMarginsFlow.value = null
+    }
+
+    private val carMarginsFlow = MutableStateFlow<io.github.sirionero.mycar.Insets?>(null)
+
+    /**
+     * Margins the car gave per side when its layout changed mid-session (UiConfigUpdate): the UI keeps
+     * clear of them and taps are measured from their top-left corner, in place of the crop's guess.
+     */
+    val carMargins: StateFlow<io.github.sirionero.mycar.Insets?> = carMarginsFlow
+
+    fun applyCarMargins(m: io.github.sirionero.mycar.Insets) {
+        carMarginsFlow.value = m
+        insetsFlow.value = m
     }
 
     private val cropFlow = MutableStateFlow(io.github.sirionero.mycar.Crop.CENTER to io.github.sirionero.mycar.Crop.CENTER)
@@ -87,6 +101,7 @@ object CarEnvironment {
     /** Live from the phone's Screen fit; the UI's insets follow the new crop of the car's margins. */
     fun setCrop(x: io.github.sirionero.mycar.Crop, y: io.github.sirionero.mycar.Crop) {
         cropFlow.value = x to y
+        carMarginsFlow.value = null
         val m = marginsFlow.value
         insetsFlow.value = io.github.sirionero.mycar.Crop.insets(m.width, m.height, x, y)
     }

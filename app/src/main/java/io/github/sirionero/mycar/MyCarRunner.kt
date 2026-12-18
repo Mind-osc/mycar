@@ -1046,9 +1046,10 @@ class MyCarRunner(
                 // Where the car crops (see Crop): the 2024 Ford Transit cuts its whole width margin off
                 // the right, so its taps start at the frame's own left edge and need no shift there.
                 val (cropX, cropY) = CarEnvironment.crop.value
-                val shift = config?.let {
-                    Insets(left = cropX.start(it.widthMargin), top = cropY.start(it.heightMargin))
-                } ?: Insets.NONE
+                // The car's own margins, once it has said them per side (a layout change), win over the guess.
+                val shift = CarEnvironment.carMargins.value?.let { Insets(left = it.left, top = it.top) }
+                    ?: config?.let { Insets(left = cropX.start(it.widthMargin), top = cropY.start(it.heightMargin)) }
+                    ?: Insets.NONE
                 val points = pointers.mapIndexedNotNull { index, pointer ->
                     val fields = Wire.fields(pointer)
                     val rawX = Wire.varint(fields, 1)?.toInt() ?: return@mapIndexedNotNull null
@@ -1197,8 +1198,33 @@ class MyCarRunner(
                 }
             }
 
+            UiConfigUpdate.MSG_REQUEST -> onUiConfigUpdate(body)
+
             else -> log.i("<- unhandled video message id=$messageId (${body.size} bytes)")
         }
+    }
+
+    /**
+     * The car's layout changed (UiConfigUpdate): the UI and the taps follow its new margins at once,
+     * and the car hears back with the same config, as Android Auto does.
+     */
+    private fun onUiConfigUpdate(body: ByteArray) {
+        log.i("<- UpdateUiConfigRequest (${body.size} bytes):\n" + Protobuf.describe(body))
+        val parsed = UiConfigUpdate.parse(body)
+        val margins = parsed?.margins
+        val frame = CarEnvironment.frame.value
+        when {
+            margins == null -> log.i("layout change: no margins in it - nothing changed")
+            !UiConfigUpdate.usable(margins, frame.width, frame.height) ->
+                log.w("layout change: margins $margins don't fit ${frame.width}x${frame.height} - nothing changed")
+            margins == CarEnvironment.carMargins.value -> log.i("layout change: margins $margins, as before")
+            else -> {
+                log.i("layout change: the car now keeps $margins clear - the UI and the taps follow")
+                CarEnvironment.applyCarMargins(margins)
+            }
+        }
+        send(UiConfigUpdate.MSG_REPLY, body, encrypted = true, channel = videoChannelId)
+        log.i("-> UpdateUiConfigReply (the same config back)")
     }
 
     // --- Phase B: encode and stream H.264 ----------------------------------------------
